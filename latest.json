@@ -1,11 +1,11 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-07T05:17:51+09:00",
+ "generated_at": "2026-12-07T11:24:36+09:00",
  "translation": {
-  "summary_en_count": 1125,
-  "summary_total": 1148,
-  "company_en_count": 452,
-  "company_total": 452,
+  "summary_en_count": 1129,
+  "summary_total": 1152,
+  "company_en_count": 453,
+  "company_total": 453,
   "engine": "gemini-flash-latest",
   "machine_translated": true
  },
@@ -22,8 +22,8 @@
   "判定不能"
  ],
  "data_quality": {
-  "rows_input": 1295,
-  "rows_used": 1148,
+  "rows_input": 1299,
+  "rows_used": 1152,
   "rows_rejected": 147,
   "rejected_reasons": {
    "tickerが日本株コード形式でない/空": 147
@@ -36,11 +36,11 @@
    "company": "キオクシアホールディングス",
    "company_en": "Kioxia Holdings Corporation",
    "company_en_source": "machine",
-   "mention_count": 14,
-   "post_count": 138,
+   "mention_count": 15,
+   "post_count": 139,
    "bullish_count": 3,
    "bearish_count": 2,
-   "neutral_count": 9,
+   "neutral_count": 10,
    "unknown_count": 0,
    "topics": [
     {
@@ -52,15 +52,15 @@
      "investor_count": 7
     },
     {
+     "topic": "その他",
+     "investor_count": 7
+    },
+    {
      "topic": "需給",
      "investor_count": 6
     },
     {
-     "topic": "その他",
-     "investor_count": 6
-    },
-    {
-     "topic": "配当",
+     "topic": "決算",
      "investor_count": 4
     },
     {
@@ -68,7 +68,7 @@
      "investor_count": 4
     },
     {
-     "topic": "決算",
+     "topic": "配当",
      "investor_count": 4
     },
     {
@@ -77,6 +77,25 @@
     }
    ],
    "investors": [
+    {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "nekonorintan",
+      "display_name": "りんたん",
+      "post_created_at": "2026-12-07T09:30:04+09:00",
+      "source_url": "https://x.com/nekonorintan/status/2129735154516287757",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "孤軍奮闘感を指摘",
+      "summary_en": "Pointed out a sense of fighting a lone battle."
+     }
+    },
     {
      "handle": "abc87791035",
      "display_name": "ABCトレーダー",
@@ -376,6 +395,16 @@
    ],
    "latest_posts": [
     {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "post_created_at": "2026-12-07T09:30:04+09:00",
+     "source_url": "https://x.com/nekonorintan/status/2129735154516287757",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "孤軍奮闘感を指摘",
+     "summary_en": "Pointed out a sense of fighting a lone battle."
+    },
+    {
      "handle": "abc87791035",
      "display_name": "ABCトレーダー",
      "post_created_at": "2026-12-05T13:48:22+09:00",
@@ -414,36 +443,51 @@
      "stance": "中立",
      "summary": "キオクシアがブラックフライデーでお買い得だったとの感想。",
      "summary_en": "Shared an impression that Kioxia was a bargain on Black Friday."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子（冬休み）🐣LINEしません",
-     "post_created_at": "2026-12-04T16:04:14+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2128747188511719861",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "キオクシアHDの自社株買い発表を共有。",
-     "summary_en": "Shared the announcement of Kioxia HD's share buyback."
     }
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
+     "mention_count": 1,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 0,
+     "neutral_count": 1,
      "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 2
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-07T09:30:04+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2129735154516287757",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "孤軍奮闘感を指摘",
+        "summary_en": "Pointed out a sense of fighting a lone battle."
+       }
+      }
+     ],
+     "prev_mention_count": 1
     },
     "7d": {
-     "mention_count": 7,
-     "post_count": 24,
+     "mention_count": 8,
+     "post_count": 22,
      "bullish_count": 2,
      "bearish_count": 0,
-     "neutral_count": 5,
+     "neutral_count": 6,
      "unknown_count": 0,
      "topics": [
       {
@@ -459,12 +503,12 @@
        "investor_count": 3
       },
       {
-       "topic": "バリュエーション",
+       "topic": "その他",
        "investor_count": 2
       },
       {
-       "topic": "その他",
-       "investor_count": 1
+       "topic": "バリュエーション",
+       "investor_count": 2
       },
       {
        "topic": "業績",
@@ -472,6 +516,25 @@
       }
      ],
      "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-07T09:30:04+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2129735154516287757",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "孤軍奮闘感を指摘",
+        "summary_en": "Pointed out a sense of fighting a lone battle."
+       }
+      },
       {
        "handle": "abc87791035",
        "display_name": "ABCトレーダー",
@@ -536,7 +599,7 @@
        "handle": "kabu_st0ck",
        "display_name": "ちょる子（冬休み）🐣LINEしません",
        "stance": "中立",
-       "post_count": 3,
+       "post_count": 2,
        "topics": [
         "売買",
         "材料"
@@ -556,7 +619,7 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "中立",
-       "post_count": 12,
+       "post_count": 10,
        "topics": [
         "その他",
         "バリュエーション",
@@ -617,11 +680,11 @@
      "prev_mention_count": 4
     },
     "30d": {
-     "mention_count": 11,
-     "post_count": 61,
+     "mention_count": 12,
+     "post_count": 62,
      "bullish_count": 2,
      "bearish_count": 1,
-     "neutral_count": 8,
+     "neutral_count": 9,
      "unknown_count": 0,
      "topics": [
       {
@@ -633,12 +696,12 @@
        "investor_count": 6
       },
       {
-       "topic": "需給",
+       "topic": "その他",
        "investor_count": 5
       },
       {
-       "topic": "その他",
-       "investor_count": 4
+       "topic": "需給",
+       "investor_count": 5
       },
       {
        "topic": "バリュエーション",
@@ -658,6 +721,25 @@
       }
      ],
      "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-07T09:30:04+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2129735154516287757",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "孤軍奮闘感を指摘",
+        "summary_en": "Pointed out a sense of fighting a lone battle."
+       }
+      },
       {
        "handle": "abc87791035",
        "display_name": "ABCトレーダー",
@@ -887,7 +969,7 @@
      "prev_mention_count": 12
     }
    },
-   "last_post_at": "2026-12-05T13:48:22+09:00"
+   "last_post_at": "2026-12-07T09:30:04+09:00"
   },
   {
    "ticker": "9984",
@@ -906,11 +988,11 @@
      "investor_count": 6
     },
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 4
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 4
     },
     {
@@ -1204,11 +1286,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 2
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 2
       },
       {
@@ -1779,40 +1861,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 1
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 2
     },
     "7d": {
      "mention_count": 4,
@@ -2211,17 +2268,13 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 2,
-     "post_count": 2,
+     "mention_count": 1,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 2,
+     "neutral_count": 1,
      "unknown_count": 0,
      "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      },
       {
        "topic": "材料",
        "investor_count": 1
@@ -2246,28 +2299,9 @@
         "summary": "アップガレージのIRを拝聴し、専務の話が面白かったと報告。",
         "summary_en": "Reported listening to Up Garage's IR and finding the Senior Managing Director's talk interesting."
        }
-      },
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 2,
@@ -2413,11 +2447,11 @@
      "investor_count": 4
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
@@ -2635,15 +2669,15 @@
      "unknown_count": 0,
      "topics": [
       {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
        "topic": "その他",
        "investor_count": 1
       },
       {
        "topic": "需給",
-       "investor_count": 1
-      },
-      {
-       "topic": "材料",
        "investor_count": 1
       },
       {
@@ -2947,11 +2981,11 @@
        "investor_count": 1
       },
       {
-       "topic": "バリュエーション",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "バリュエーション",
        "investor_count": 1
       }
      ],
@@ -3141,40 +3175,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -4149,40 +4158,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -4272,11 +4256,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -4617,40 +4601,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -5027,40 +4986,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -5228,40 +5162,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -5612,7 +5521,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6099,19 +6008,19 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
-     "investor_count": 1
-    },
-    {
      "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "バリュエーション",
+     "topic": "需給",
      "investor_count": 1
     },
     {
      "topic": "売買",
+     "investor_count": 1
+    },
+    {
+     "topic": "バリュエーション",
      "investor_count": 1
     }
    ],
@@ -6291,19 +6200,19 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
-       "investor_count": 1
-      },
-      {
        "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "バリュエーション",
+       "topic": "需給",
        "investor_count": 1
       },
       {
        "topic": "売買",
+       "investor_count": 1
+      },
+      {
+       "topic": "バリュエーション",
        "investor_count": 1
       }
      ],
@@ -6609,7 +6518,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6903,7 +6812,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -7280,22 +7189,22 @@
    "company_en": "Metaplanet Inc.",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 3,
+   "post_count": 4,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -7304,7 +7213,7 @@
      "handle": "nagoya_tyouki",
      "display_name": "名古屋の長期投資家（なごちょう）",
      "stance": "中立",
-     "post_count": 3,
+     "post_count": 4,
      "topics": [
       "その他",
       "材料",
@@ -7313,16 +7222,26 @@
      "latest_post": {
       "handle": "nagoya_tyouki",
       "display_name": "名古屋の長期投資家（なごちょう）",
-      "post_created_at": "2026-12-04T14:08:42+09:00",
-      "source_url": "https://x.com/Nagoya_Tyouki/status/2128718112908571047",
-      "topic": "材料",
+      "post_created_at": "2026-12-07T07:08:57+09:00",
+      "source_url": "https://x.com/Nagoya_Tyouki/status/2129699642594263210",
+      "topic": "その他",
       "stance": "中立",
-      "summary": "メタプラネット関連の買収で株価上昇も時価総額小さいとの指摘。批判の少なさに疑問。",
-      "summary_en": "Pointed out that although the stock price rose due to an acquisition related to Metaplanet, the market capitalization is small, questioning the lack of criticism."
+      "summary": "メタプラに関する過去の市場参加者の変遷についての回顧",
+      "summary_en": "A reflection on the past transition of market participants regarding Metapla."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "nagoya_tyouki",
+     "display_name": "名古屋の長期投資家（なごちょう）",
+     "post_created_at": "2026-12-07T07:08:57+09:00",
+     "source_url": "https://x.com/Nagoya_Tyouki/status/2129699642594263210",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "メタプラに関する過去の市場参加者の変遷についての回顧",
+     "summary_en": "A reflection on the past transition of market participants regarding Metapla."
+    },
     {
      "handle": "nagoya_tyouki",
      "display_name": "名古屋の長期投資家（なごちょう）",
@@ -7356,17 +7275,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -7375,7 +7283,7 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -7386,23 +7294,23 @@
        "stance": "中立",
        "post_count": 1,
        "topics": [
-        "材料"
+        "その他"
        ],
        "latest_post": {
         "handle": "nagoya_tyouki",
         "display_name": "名古屋の長期投資家（なごちょう）",
-        "post_created_at": "2026-12-04T14:08:42+09:00",
-        "source_url": "https://x.com/Nagoya_Tyouki/status/2128718112908571047",
-        "topic": "材料",
+        "post_created_at": "2026-12-07T07:08:57+09:00",
+        "source_url": "https://x.com/Nagoya_Tyouki/status/2129699642594263210",
+        "topic": "その他",
         "stance": "中立",
-        "summary": "メタプラネット関連の買収で株価上昇も時価総額小さいとの指摘。批判の少なさに疑問。",
-        "summary_en": "Pointed out that although the stock price rose due to an acquisition related to Metaplanet, the market capitalization is small, questioning the lack of criticism."
+        "summary": "メタプラに関する過去の市場参加者の変遷についての回顧",
+        "summary_en": "A reflection on the past transition of market participants regarding Metapla."
        }
       }
      ],
      "prev_mention_count": 0
     },
-    "30d": {
+    "7d": {
      "mention_count": 1,
      "post_count": 2,
      "bullish_count": 0,
@@ -7411,11 +7319,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -7426,25 +7334,71 @@
        "stance": "中立",
        "post_count": 2,
        "topics": [
+        "その他",
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "nagoya_tyouki",
+        "display_name": "名古屋の長期投資家（なごちょう）",
+        "post_created_at": "2026-12-07T07:08:57+09:00",
+        "source_url": "https://x.com/Nagoya_Tyouki/status/2129699642594263210",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "メタプラに関する過去の市場参加者の変遷についての回顧",
+        "summary_en": "A reflection on the past transition of market participants regarding Metapla."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 3,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "その他",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nagoya_tyouki",
+       "display_name": "名古屋の長期投資家（なごちょう）",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "その他",
         "材料",
         "需給"
        ],
        "latest_post": {
         "handle": "nagoya_tyouki",
         "display_name": "名古屋の長期投資家（なごちょう）",
-        "post_created_at": "2026-12-04T14:08:42+09:00",
-        "source_url": "https://x.com/Nagoya_Tyouki/status/2128718112908571047",
-        "topic": "材料",
+        "post_created_at": "2026-12-07T07:08:57+09:00",
+        "source_url": "https://x.com/Nagoya_Tyouki/status/2129699642594263210",
+        "topic": "その他",
         "stance": "中立",
-        "summary": "メタプラネット関連の買収で株価上昇も時価総額小さいとの指摘。批判の少なさに疑問。",
-        "summary_en": "Pointed out that although the stock price rose due to an acquisition related to Metaplanet, the market capitalization is small, questioning the lack of criticism."
+        "summary": "メタプラに関する過去の市場参加者の変遷についての回顧",
+        "summary_en": "A reflection on the past transition of market participants regarding Metapla."
        }
       }
      ],
      "prev_mention_count": 1
     }
    },
-   "last_post_at": "2026-12-04T14:08:42+09:00"
+   "last_post_at": "2026-12-07T07:08:57+09:00"
   },
   {
    "ticker": "3387",
@@ -7596,19 +7550,19 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "売買",
+     "investor_count": 1
+    },
+    {
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -7690,40 +7644,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -7738,11 +7667,11 @@
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -7780,19 +7709,19 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "決算",
-       "investor_count": 1
-      },
-      {
        "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "決算",
        "investor_count": 1
       },
       {
        "topic": "売買",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -8049,40 +7978,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -8383,40 +8287,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -8580,40 +8459,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -8777,40 +8631,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -8984,40 +8813,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -9244,11 +9048,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -9353,11 +9157,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -9401,7 +9205,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -9409,7 +9213,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -9571,7 +9375,7 @@
    "company_en": "Kobayashi Pharmaceutical Co., Ltd.",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 3,
+   "post_count": 4,
    "bullish_count": 0,
    "bearish_count": 1,
    "neutral_count": 0,
@@ -9587,23 +9391,33 @@
      "handle": "noatake1127",
      "display_name": "たけぞう",
      "stance": "弱気",
-     "post_count": 3,
+     "post_count": 4,
      "topics": [
       "材料"
      ],
      "latest_post": {
       "handle": "noatake1127",
       "display_name": "たけぞう",
-      "post_created_at": "2026-12-02T10:30:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2127938425634636192",
+      "post_created_at": "2026-12-07T09:36:30+09:00",
+      "source_url": "https://x.com/noatake1127/status/2129736774322974911",
       "topic": "材料",
       "stance": "弱気",
-      "summary": "非公開化案頓挫報道で売られる",
-      "summary_en": "Sold off on reports that the privatization plan fell through."
+      "summary": "非公開化の頓挫報道が嫌気され下落",
+      "summary_en": "Reports of the privatization falling through were disliked, leading to a decline."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-07T09:36:30+09:00",
+     "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+     "topic": "材料",
+     "stance": "弱気",
+     "summary": "非公開化の頓挫報道が嫌気され下落",
+     "summary_en": "Reports of the privatization falling through were disliked, leading to a decline."
+    },
     {
      "handle": "noatake1127",
      "display_name": "たけぞう",
@@ -9637,17 +9451,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -9672,12 +9475,48 @@
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-02T10:30:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2127938425634636192",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
         "topic": "材料",
         "stance": "弱気",
-        "summary": "非公開化案頓挫報道で売られる",
-        "summary_en": "Sold off on reports that the privatization plan fell through."
+        "summary": "非公開化の頓挫報道が嫌気され下落",
+        "summary_en": "Reports of the privatization falling through were disliked, leading to a decline."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 1,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "弱気",
+       "post_count": 2,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+        "topic": "材料",
+        "stance": "弱気",
+        "summary": "非公開化の頓挫報道が嫌気され下落",
+        "summary_en": "Reports of the privatization falling through were disliked, leading to a decline."
        }
       }
      ],
@@ -9685,7 +9524,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 1,
      "neutral_count": 0,
@@ -9701,26 +9540,26 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "弱気",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "材料"
        ],
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-02T10:30:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2127938425634636192",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
         "topic": "材料",
         "stance": "弱気",
-        "summary": "非公開化案頓挫報道で売られる",
-        "summary_en": "Sold off on reports that the privatization plan fell through."
+        "summary": "非公開化の頓挫報道が嫌気され下落",
+        "summary_en": "Reports of the privatization falling through were disliked, leading to a decline."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2026-12-02T10:30:00+09:00"
+   "last_post_at": "2026-12-07T09:36:30+09:00"
   },
   {
    "ticker": "5038",
@@ -9809,40 +9648,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -10270,40 +10084,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nagoya_tyouki",
-       "display_name": "名古屋の長期投資家（なごちょう）",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nagoya_tyouki",
-        "display_name": "名古屋の長期投資家（なごちょう）",
-        "post_created_at": "2026-12-06T10:14:40+09:00",
-        "source_url": "https://x.com/Nagoya_Tyouki/status/2129383990977286404",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "過去にフジミインコーポレーテッドを購入し約10倍になった経験を共有。IRエキスポで新たな企業に興味を持ち購入予定。",
-        "summary_en": "Sharing the experience of purchasing Fujimi Incorporated in the past and having it increase about 10 times, and planning to make a purchase after becoming interested in a new company at the IR Expo."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -10467,40 +10256,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -10639,40 +10403,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -10956,7 +10695,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -11034,98 +10773,123 @@
    "last_post_at": "2026-12-05T07:19:16+09:00"
   },
   {
-   "ticker": "667A",
-   "company": "ジャパンホームシールド",
-   "company_en": "Japan Home Shield Corporation",
+   "ticker": "6507",
+   "company": "シンフォニアテクノロジー",
+   "company_en": "Sinfonia Technology Co., Ltd.",
    "company_en_source": "machine",
    "mention_count": 1,
    "post_count": 1,
-   "bullish_count": 0,
+   "bullish_count": 1,
    "bearish_count": 0,
-   "neutral_count": 1,
+   "neutral_count": 0,
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
    "investors": [
     {
-     "handle": "cadillac600",
-     "display_name": "むらやん/村上直樹",
-     "stance": "中立",
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "強気",
      "post_count": 1,
      "topics": [
-      "材料"
+      "業績"
      ],
      "latest_post": {
-      "handle": "cadillac600",
-      "display_name": "むらやん/村上直樹",
-      "post_created_at": "2026-11-30T09:04:13+09:00",
-      "source_url": "https://x.com/cadillac600/status/2127191934972379434",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
-      "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-07T09:36:30+09:00",
+      "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+      "topic": "業績",
+      "stance": "強気",
+      "summary": "通期上方修正が好感され上昇要因に",
+      "summary_en": "The full-year upward revision was received favorably and became a factor in the rise."
      }
     }
    ],
    "latest_posts": [
     {
-     "handle": "cadillac600",
-     "display_name": "むらやん/村上直樹",
-     "post_created_at": "2026-11-30T09:04:13+09:00",
-     "source_url": "https://x.com/cadillac600/status/2127191934972379434",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
-     "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-07T09:36:30+09:00",
+     "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+     "topic": "業績",
+     "stance": "強気",
+     "summary": "通期上方修正が好感され上昇要因に",
+     "summary_en": "The full-year upward revision was received favorably and became a factor in the rise."
     }
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
      "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
      "investors": [
       {
-       "handle": "cadillac600",
-       "display_name": "むらやん/村上直樹",
-       "stance": "中立",
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "強気",
        "post_count": 1,
        "topics": [
-        "材料"
+        "業績"
        ],
        "latest_post": {
-        "handle": "cadillac600",
-        "display_name": "むらやん/村上直樹",
-        "post_created_at": "2026-11-30T09:04:13+09:00",
-        "source_url": "https://x.com/cadillac600/status/2127191934972379434",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
-        "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+        "topic": "業績",
+        "stance": "強気",
+        "summary": "通期上方修正が好感され上昇要因に",
+        "summary_en": "The full-year upward revision was received favorably and became a factor in the rise."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "業績",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "業績"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+        "topic": "業績",
+        "stance": "強気",
+        "summary": "通期上方修正が好感され上昇要因に",
+        "summary_en": "The full-year upward revision was received favorably and became a factor in the rise."
        }
       }
      ],
@@ -11134,41 +10898,41 @@
     "30d": {
      "mention_count": 1,
      "post_count": 1,
-     "bullish_count": 0,
+     "bullish_count": 1,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
      "investors": [
       {
-       "handle": "cadillac600",
-       "display_name": "むらやん/村上直樹",
-       "stance": "中立",
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "強気",
        "post_count": 1,
        "topics": [
-        "材料"
+        "業績"
        ],
        "latest_post": {
-        "handle": "cadillac600",
-        "display_name": "むらやん/村上直樹",
-        "post_created_at": "2026-11-30T09:04:13+09:00",
-        "source_url": "https://x.com/cadillac600/status/2127191934972379434",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
-        "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-07T09:36:30+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129736774322974911",
+        "topic": "業績",
+        "stance": "強気",
+        "summary": "通期上方修正が好感され上昇要因に",
+        "summary_en": "The full-year upward revision was received favorably and became a factor in the rise."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2026-11-30T09:04:13+09:00"
+   "last_post_at": "2026-12-07T09:36:30+09:00"
   },
   {
    "ticker": "7094",
@@ -11183,11 +10947,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -11292,11 +11056,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -11776,11 +11540,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -11865,40 +11629,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -11950,11 +11689,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "決算",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "決算",
        "investor_count": 1
       },
       {
@@ -12277,11 +12016,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -12780,7 +12519,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -13447,15 +13186,15 @@
      "investor_count": 5
     },
     {
-     "topic": "配当",
-     "investor_count": 3
-    },
-    {
      "topic": "売買",
      "investor_count": 3
     },
     {
      "topic": "業績",
+     "investor_count": 3
+    },
+    {
+     "topic": "配当",
      "investor_count": 3
     },
     {
@@ -13718,7 +13457,7 @@
     },
     "30d": {
      "mention_count": 8,
-     "post_count": 33,
+     "post_count": 31,
      "bullish_count": 1,
      "bearish_count": 2,
      "neutral_count": 5,
@@ -13729,15 +13468,11 @@
        "investor_count": 5
       },
       {
-       "topic": "配当",
+       "topic": "業績",
        "investor_count": 3
       },
       {
        "topic": "売買",
-       "investor_count": 3
-      },
-      {
-       "topic": "業績",
        "investor_count": 3
       },
       {
@@ -13746,6 +13481,10 @@
       },
       {
        "topic": "バリュエーション",
+       "investor_count": 2
+      },
+      {
+       "topic": "配当",
        "investor_count": 2
       },
       {
@@ -13758,13 +13497,12 @@
        "handle": "kabu_st0ck",
        "display_name": "ちょる子🐣LINEないよ",
        "stance": "弱気",
-       "post_count": 9,
+       "post_count": 7,
        "topics": [
         "その他",
         "売買",
         "材料",
-        "業績",
-        "配当"
+        "業績"
        ],
        "latest_post": {
         "handle": "kabu_st0ck",
@@ -14226,11 +13964,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -14659,11 +14397,11 @@
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "需給",
        "investor_count": 1
       },
       {
@@ -15440,7 +15178,7 @@
        }
       }
      ],
-     "prev_mention_count": 2
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-12T13:36:31+09:00"
@@ -15830,15 +15568,15 @@
      "investor_count": 2
     },
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "業績",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -16160,11 +15898,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
@@ -19331,15 +19069,15 @@
      "investor_count": 1
     },
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -19461,40 +19199,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子🐣LINEやっていません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子🐣LINEやっていません",
-        "post_created_at": "2026-11-07T08:40:31+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2118851051814363477",
-        "topic": "決算",
-        "stance": "中立",
-        "summary": "akippaの決算説明会を含む登壇予定を発表。投資論点あり。",
-        "summary_en": "Announced a schedule of speaking appearances, including akippa's earnings presentation; includes an investment thesis."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-07T08:40:31+09:00"
@@ -20574,7 +20287,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -21355,11 +21068,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -23190,11 +22903,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -23274,11 +22987,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -24347,11 +24060,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -24464,11 +24177,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -24945,7 +24658,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -26505,11 +26218,11 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "優待",
      "investor_count": 1
     },
     {
-     "topic": "優待",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -30685,11 +30398,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -30804,11 +30517,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -35301,11 +35014,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -35443,11 +35156,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -38423,11 +38136,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -38517,11 +38230,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -38634,7 +38347,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     }
    },
    "last_post_at": "2026-10-08T06:06:00+09:00"
@@ -39112,6 +38825,10 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "その他",
      "investor_count": 1
     },
@@ -39121,10 +38838,6 @@
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -39341,11 +39054,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -41286,11 +40999,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -41479,11 +41192,11 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -41693,40 +41406,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-11-07T10:30:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2118878602414715231",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "福岡での沖縄セルラー電話とクボタの会社説明会＋自身の講演会を告知した。",
-        "summary_en": "Announced company presentations in Fukuoka for Okinawa Cellular Telephone and Kubota, plus their own lecture."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-07T10:30:00+09:00"
@@ -41918,11 +41606,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -42378,11 +42066,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "配当",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "配当",
      "investor_count": 1
     }
    ],
@@ -42462,11 +42150,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "配当",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "配当",
        "investor_count": 1
       }
      ],
@@ -42571,40 +42259,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "業績",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-11-07T11:24:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2118892267356500122",
-        "topic": "業績",
-        "stance": "中立",
-        "summary": "竹内製作所（6432）の2026年関連ブログ記事を共有した。",
-        "summary_en": "Shared a blog post related to 2026 regarding Takeuchi Mfg. (6432)."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-07T11:24:00+09:00"
@@ -42908,11 +42571,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -43219,11 +42882,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -44640,6 +44303,118 @@
    "last_post_at": "2026-11-29T17:25:38+09:00"
   },
   {
+   "ticker": "667A",
+   "company": "ジャパンホームシールド",
+   "company_en": "Japan Home Shield Corporation",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "cadillac600",
+     "display_name": "むらやん/村上直樹",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "cadillac600",
+      "display_name": "むらやん/村上直樹",
+      "post_created_at": "2026-11-30T09:04:13+09:00",
+      "source_url": "https://x.com/cadillac600/status/2127191934972379434",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
+      "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "cadillac600",
+     "display_name": "むらやん/村上直樹",
+     "post_created_at": "2026-11-30T09:04:13+09:00",
+     "source_url": "https://x.com/cadillac600/status/2127191934972379434",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
+     "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "cadillac600",
+       "display_name": "むらやん/村上直樹",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "cadillac600",
+        "display_name": "むらやん/村上直樹",
+        "post_created_at": "2026-11-30T09:04:13+09:00",
+        "source_url": "https://x.com/cadillac600/status/2127191934972379434",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "本日上場のIPOとして667Aジャパンホームシールドを紹介し、気配についてコメント。",
+        "summary_en": "Introduced 667A Japan Home Shield as today's IPO and commented on the quotes."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-11-30T09:04:13+09:00"
+  },
+  {
    "ticker": "6701",
    "company": "NEC",
    "company_en": "NEC Corporation",
@@ -45239,11 +45014,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -45776,7 +45551,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     }
    },
    "last_post_at": "2026-10-08T10:14:36+09:00"
@@ -46043,11 +45818,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "バリュエーション",
      "investor_count": 1
     }
    ],
@@ -46533,11 +46308,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -47205,11 +46980,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "優待",
      "investor_count": 1
     },
     {
-     "topic": "優待",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -48148,11 +47923,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -48257,11 +48032,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -48932,7 +48707,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -48940,7 +48715,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -53329,11 +53104,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -54139,40 +53914,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-11-07T10:47:20+09:00",
-        "source_url": "https://x.com/noatake1127/status/2118882963207369005",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "NTTドコモの顧客情報流出と見舞金検討のニュース共有。中立。",
-        "summary_en": "Shared news about NTT Docomo's customer information leak and consideration of condolence money; neutral."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-07T10:47:20+09:00"
@@ -54276,40 +54026,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-11-07T10:30:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2118878602414715231",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "福岡での沖縄セルラー電話とクボタの会社説明会＋自身の講演会を告知した。",
-        "summary_en": "Announced company presentations in Fukuoka for Okinawa Cellular Telephone and Kubota, plus their own lecture."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-07T10:30:00+09:00"
@@ -54439,11 +54164,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -54553,11 +54278,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -54887,11 +54612,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -54981,11 +54706,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -55618,8 +55343,8 @@
   {
    "handle": "noatake1127",
    "display_name": "たけぞう",
-   "post_count": 405,
-   "ticker_count": 182
+   "post_count": 407,
+   "ticker_count": 183
   },
   {
    "handle": "kabu_st0ck",
@@ -55654,7 +55379,7 @@
   {
    "handle": "nagoya_tyouki",
    "display_name": "名古屋の長期投資家（なごちょう）",
-   "post_count": 58,
+   "post_count": 59,
    "ticker_count": 43
   },
   {
@@ -55722,6 +55447,12 @@
    "display_name": "とりでみなみ",
    "post_count": 2,
    "ticker_count": 2
+  },
+  {
+   "handle": "nekonorintan",
+   "display_name": "りんたん",
+   "post_count": 1,
+   "ticker_count": 1
   }
  ],
  "highlights": {
@@ -55731,7 +55462,7 @@
     "company": "キオクシアホールディングス",
     "company_en": "Kioxia Holdings Corporation",
     "window": "7d",
-    "mention_count": 7,
+    "mention_count": 8,
     "prev_mention_count": 4,
     "bullish_count": 2,
     "bearish_count": 0
@@ -55773,7 +55504,7 @@
     "company": "キオクシアホールディングス",
     "company_en": "Kioxia Holdings Corporation",
     "window": "7d",
-    "mention_count": 7,
+    "mention_count": 8,
     "prev_mention_count": 4,
     "bullish_count": 2,
     "bearish_count": 0
@@ -55797,16 +55528,6 @@
     "prev_mention_count": 1,
     "bullish_count": 0,
     "bearish_count": 0
-   },
-   {
-    "ticker": "7134",
-    "company": "アップガレージグループ",
-    "company_en": "UP GARAGE GROUP Co., Ltd.",
-    "window": "24h",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 0,
-    "bearish_count": 0
    }
   ],
   "split": []
@@ -55815,26 +55536,11 @@
   "24h": [
    {
     "topic": "その他",
-    "ticker_count": 18,
+    "ticker_count": 3,
     "tickers": [
-     "3496",
-     "3697",
-     "3901",
-     "4258",
-     "4374",
-     "4377",
-     "4412",
-     "4443",
-     "5038",
-     "5162",
-     "5532",
-     "5537",
-     "558A",
-     "6072",
-     "6501",
-     "652A",
-     "7134",
-     "7199"
+     "285A",
+     "3350",
+     "5162"
     ]
    },
    {
@@ -55848,16 +55554,17 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 1,
+    "ticker_count": 2,
     "tickers": [
+     "4967",
      "7134"
     ]
    },
    {
-    "topic": "売買",
+    "topic": "業績",
     "ticker_count": 1,
     "tickers": [
-     "5384"
+     "6507"
     ]
    },
    {
@@ -55871,12 +55578,13 @@
   "7d": [
    {
     "topic": "その他",
-    "ticker_count": 32,
+    "ticker_count": 33,
     "tickers": [
      "138A",
      "1892",
      "2183",
      "285A",
+     "3350",
      "3496",
      "3697",
      "3901",
@@ -55909,7 +55617,7 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 16,
+    "ticker_count": 15,
     "tickers": [
      "2120",
      "285A",
@@ -55920,7 +55628,6 @@
      "4476",
      "4502",
      "4967",
-     "667A",
      "7094",
      "7134",
      "7267",
@@ -55962,14 +55669,15 @@
    },
    {
     "topic": "業績",
-    "ticker_count": 6,
+    "ticker_count": 7,
     "tickers": [
      "285A",
      "2998",
      "4169",
      "446A",
      "5588",
-     "6072"
+     "6072",
+     "6507"
     ]
    },
    {
@@ -56003,7 +55711,7 @@
   "30d": [
    {
     "topic": "その他",
-    "ticker_count": 87,
+    "ticker_count": 86,
     "tickers": [
      "138A",
      "1429",
@@ -56021,6 +55729,7 @@
      "286A",
      "2914",
      "3252",
+     "3350",
      "3496",
      "3562",
      "3683",
@@ -56053,7 +55762,6 @@
      "6195",
      "6225",
      "6238",
-     "6326",
      "641A",
      "6488",
      "6501",
@@ -56086,7 +55794,6 @@
      "8698",
      "8894",
      "9212",
-     "9436",
      "9560",
      "9564",
      "9735",
@@ -56096,7 +55803,7 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 54,
+    "ticker_count": 53,
     "tickers": [
      "1419",
      "1878",
@@ -56145,7 +55852,6 @@
      "7974",
      "8306",
      "9211",
-     "9432",
      "9501",
      "9560",
      "9706",
@@ -56262,8 +55968,8 @@
      "6072",
      "6196",
      "6324",
-     "6432",
      "6506",
+     "6507",
      "6857",
      "7131",
      "7267",
@@ -56273,7 +55979,7 @@
    },
    {
     "topic": "決算",
-    "ticker_count": 19,
+    "ticker_count": 18,
     "tickers": [
      "285A",
      "3103",
@@ -56285,7 +55991,6 @@
      "5142",
      "5233",
      "6268",
-     "627A",
      "6502",
      "6857",
      "7059",
