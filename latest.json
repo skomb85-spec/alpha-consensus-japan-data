@@ -1,11 +1,11 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-12T08:13:27+09:00",
+ "generated_at": "2026-12-12T23:34:18+09:00",
  "translation": {
-  "summary_en_count": 1188,
-  "summary_total": 1212,
-  "company_en_count": 472,
-  "company_total": 472,
+  "summary_en_count": 1192,
+  "summary_total": 1216,
+  "company_en_count": 474,
+  "company_total": 474,
   "engine": "gemini-flash-latest",
   "machine_translated": true
  },
@@ -22,8 +22,8 @@
   "判定不能"
  ],
  "data_quality": {
-  "rows_input": 1367,
-  "rows_used": 1212,
+  "rows_input": 1371,
+  "rows_used": 1216,
   "rows_rejected": 155,
   "rejected_reasons": {
    "tickerが日本株コード形式でない/空": 155
@@ -60,15 +60,15 @@
      "investor_count": 6
     },
     {
+     "topic": "配当",
+     "investor_count": 4
+    },
+    {
      "topic": "決算",
      "investor_count": 4
     },
     {
      "topic": "バリュエーション",
-     "investor_count": 4
-    },
-    {
-     "topic": "配当",
      "investor_count": 4
     },
     {
@@ -456,34 +456,34 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 2
+     "prev_mention_count": 0
     },
     "7d": {
-     "mention_count": 5,
-     "post_count": 10,
+     "mention_count": 4,
+     "post_count": 8,
      "bullish_count": 1,
      "bearish_count": 1,
-     "neutral_count": 3,
+     "neutral_count": 2,
      "unknown_count": 0,
      "topics": [
       {
        "topic": "材料",
-       "investor_count": 4
-      },
-      {
-       "topic": "バリュエーション",
-       "investor_count": 1
+       "investor_count": 2
       },
       {
        "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "バリュエーション",
        "investor_count": 1
       },
       {
        "topic": "売買",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -532,10 +532,9 @@
        "handle": "abc87791035",
        "display_name": "ABCトレーダー",
        "stance": "強気",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
-        "バリュエーション",
-        "材料"
+        "バリュエーション"
        ],
        "latest_post": {
         "handle": "abc87791035",
@@ -566,32 +565,13 @@
         "summary": "孤軍奮闘感を指摘",
         "summary_en": "Pointed out a sense of fighting a lone battle."
        }
-      },
-      {
-       "handle": "daiboucho",
-       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "daiboucho",
-        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-        "post_created_at": "2026-12-05T09:50:22+09:00",
-        "source_url": "https://x.com/DAIBOUCHO/status/2129015487225074039",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "キオクシア(285A)の自社株買いについて、枠としての買い支え可能性を指摘。強気/弱気の推奨はなし。",
-        "summary_en": "Points out the possibility of price support within the framework regarding Kioxia's (285A) share buyback, with no bullish or bearish recommendation."
-       }
       }
      ],
-     "prev_mention_count": 6
+     "prev_mention_count": 7
     },
     "30d": {
      "mention_count": 11,
-     "post_count": 61,
+     "post_count": 59,
      "bullish_count": 3,
      "bearish_count": 1,
      "neutral_count": 7,
@@ -655,7 +635,7 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "弱気",
-       "post_count": 33,
+       "post_count": 32,
        "topics": [
         "その他",
         "バリュエーション",
@@ -782,7 +762,7 @@
        "handle": "kabu1000",
        "display_name": "かぶ1000",
        "stance": "強気",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "売買"
        ],
@@ -860,467 +840,6 @@
     }
    },
    "last_post_at": "2026-12-10T11:48:09+09:00"
-  },
-  {
-   "ticker": "6072",
-   "company": "ERTH Group",
-   "company_en": "ERTH Group Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 8,
-   "post_count": 20,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 7,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "材料",
-     "investor_count": 4
-    },
-    {
-     "topic": "需給",
-     "investor_count": 3
-    },
-    {
-     "topic": "その他",
-     "investor_count": 3
-    },
-    {
-     "topic": "優待",
-     "investor_count": 1
-    },
-    {
-     "topic": "業績",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "jammy_bot",
-      "display_name": "JAMMY",
-      "post_created_at": "2026-12-06T07:53:33+09:00",
-      "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-      "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-     }
-    },
-    {
-     "handle": "kenichishimada2",
-     "display_name": "Ken/1UP投資",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "kenichishimada2",
-      "display_name": "Ken/1UP投資",
-      "post_created_at": "2026-12-05T13:12:19+09:00",
-      "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
-      "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
-     }
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEしません",
-     "stance": "中立",
-     "post_count": 6,
-     "topics": [
-      "優待",
-      "材料",
-      "業績",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "kabu_st0ck",
-      "display_name": "ちょる子🐣LINEしません",
-      "post_created_at": "2026-12-02T08:48:29+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
-      "topic": "業績",
-      "stance": "判定不能",
-      "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
-      "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
-     }
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-01T09:24:07+09:00",
-      "source_url": "https://x.com/noatake1127/status/2127559331193442484",
-      "topic": "需給",
-      "stance": "中立",
-      "summary": "地盤（6072）がストップ安になったことを報告",
-      "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
-     }
-    },
-    {
-     "handle": "imuvill",
-     "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
-     "stance": "中立",
-     "post_count": 3,
-     "topics": [
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "imuvill",
-      "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
-      "post_created_at": "2026-11-29T21:24:00+09:00",
-      "source_url": "https://x.com/imuvill/status/2127015912440213798",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
-      "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
-     }
-    },
-    {
-     "handle": "kenmokenmo",
-     "display_name": "kenmo@湘南投資勉強会",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "kenmokenmo",
-      "display_name": "kenmo@湘南投資勉強会",
-      "post_created_at": "2026-11-29T15:06:37+09:00",
-      "source_url": "https://x.com/kenmokenmo/status/2126920750984761362",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "明日のERTH Group (6072) IR説明会開催告知",
-      "summary_en": "Announcement of tomorrow's ERTH Group (6072) IR briefing."
-     }
-    },
-    {
-     "handle": "hiro_tyun",
-     "display_name": "hiro_tyun",
-     "stance": "中立",
-     "post_count": 3,
-     "topics": [
-      "その他",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "hiro_tyun",
-      "display_name": "hiro_tyun",
-      "post_created_at": "2026-11-09T09:20:00+09:00",
-      "source_url": "https://x.com/hiro_tyun/status/2119585822693597222",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "ERTHの取引が雰囲気だけのものだと指摘。",
-      "summary_en": "Pointed out that trading in ERTH is based purely on mood."
-     }
-    },
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "abc87791035",
-      "display_name": "ABCトレーダー",
-      "post_created_at": "2026-10-31T08:58:18+09:00",
-      "source_url": "https://x.com/ABC87791035/status/2116318809619665343",
-      "topic": "需給",
-      "stance": "判定不能",
-      "summary": "ＥＲＴＨ Ｇｒｏｕｐの新株予約権（MSワラント類似）について引用し、分析を予告。",
-      "summary_en": "Quoting about ERTH Group's share acquisition rights (similar to MS warrants) and teasing an upcoming analysis."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "post_created_at": "2026-12-06T07:53:33+09:00",
-     "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-     "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-    },
-    {
-     "handle": "kenichishimada2",
-     "display_name": "Ken/1UP投資",
-     "post_created_at": "2026-12-05T13:12:19+09:00",
-     "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
-     "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEしません",
-     "post_created_at": "2026-12-02T08:48:29+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
-     "topic": "業績",
-     "stance": "判定不能",
-     "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
-     "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-01T09:24:07+09:00",
-     "source_url": "https://x.com/noatake1127/status/2127559331193442484",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "地盤（6072）がストップ安になったことを報告",
-     "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
-    },
-    {
-     "handle": "imuvill",
-     "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
-     "post_created_at": "2026-11-29T21:24:00+09:00",
-     "source_url": "https://x.com/imuvill/status/2127015912440213798",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
-     "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 2,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 2,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 2
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      },
-      {
-       "handle": "kenichishimada2",
-       "display_name": "Ken/1UP投資",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kenichishimada2",
-        "display_name": "Ken/1UP投資",
-        "post_created_at": "2026-12-05T13:12:19+09:00",
-        "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
-        "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
-       }
-      }
-     ],
-     "prev_mention_count": 4
-    },
-    "30d": {
-     "mention_count": 6,
-     "post_count": 11,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 6,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 2
-      },
-      {
-       "topic": "その他",
-       "investor_count": 2
-      },
-      {
-       "topic": "優待",
-       "investor_count": 1
-      },
-      {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
-       "topic": "需給",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-06T07:53:33+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-       }
-      },
-      {
-       "handle": "kenichishimada2",
-       "display_name": "Ken/1UP投資",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kenichishimada2",
-        "display_name": "Ken/1UP投資",
-        "post_created_at": "2026-12-05T13:12:19+09:00",
-        "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
-        "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
-       }
-      },
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子🐣LINEしません",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "優待",
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子🐣LINEしません",
-        "post_created_at": "2026-12-02T08:48:29+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
-        "topic": "業績",
-        "stance": "判定不能",
-        "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
-        "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
-       }
-      },
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-01T09:24:07+09:00",
-        "source_url": "https://x.com/noatake1127/status/2127559331193442484",
-        "topic": "需給",
-        "stance": "中立",
-        "summary": "地盤（6072）がストップ安になったことを報告",
-        "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
-       }
-      },
-      {
-       "handle": "imuvill",
-       "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "imuvill",
-        "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
-        "post_created_at": "2026-11-29T21:24:00+09:00",
-        "source_url": "https://x.com/imuvill/status/2127015912440213798",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
-        "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
-       }
-      },
-      {
-       "handle": "kenmokenmo",
-       "display_name": "kenmo@湘南投資勉強会",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "kenmokenmo",
-        "display_name": "kenmo@湘南投資勉強会",
-        "post_created_at": "2026-11-29T15:06:37+09:00",
-        "source_url": "https://x.com/kenmokenmo/status/2126920750984761362",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "明日のERTH Group (6072) IR説明会開催告知",
-        "summary_en": "Announcement of tomorrow's ERTH Group (6072) IR briefing."
-       }
-      }
-     ],
-     "prev_mention_count": 4
-    }
-   },
-   "last_post_at": "2026-12-06T07:53:33+09:00"
   },
   {
    "ticker": "558A",
@@ -1481,40 +1000,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-11T11:42:00+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2131217943296200828",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "ポートフォリオメモとしてやわらかスクイーズをOUTに。",
-        "summary_en": "Marked Yawaraka Squeeze as OUT as a portfolio note."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 2,
@@ -1805,68 +1299,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 2,
-     "post_count": 3,
-     "bullish_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      },
-      {
-       "topic": "その他",
-       "investor_count": 1
-      },
-      {
-       "topic": "業績",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "cadillac600",
-       "display_name": "むらやん/村上直樹",
-       "stance": "強気",
-       "post_count": 1,
-       "topics": [
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "cadillac600",
-        "display_name": "むらやん/村上直樹",
-        "post_created_at": "2026-12-11T14:19:46+09:00",
-        "source_url": "https://x.com/cadillac600/status/2131257614831178040",
-        "topic": "業績",
-        "stance": "強気",
-        "summary": "タイミーが儲かっているとの肯定的コメント。",
-        "summary_en": "Positive comment that Timee is making a profit."
-       }
-      },
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "その他",
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-11T11:42:00+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2131217943296200828",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "ポートフォリオメモとしてタイミーをINに追加。",
-        "summary_en": "Added Timee as IN as a portfolio note."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 2
     },
     "7d": {
      "mention_count": 2,
@@ -1877,11 +1318,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       },
       {
@@ -1941,11 +1382,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       },
       {
@@ -2016,11 +1457,11 @@
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -2202,11 +1643,11 @@
        "investor_count": 2
       },
       {
-       "topic": "需給",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -2274,15 +1715,15 @@
      "investor_count": 2
     },
     {
+     "topic": "売買",
+     "investor_count": 1
+    },
+    {
      "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -2391,7 +1832,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 2
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -2450,7 +1891,7 @@
     },
     "30d": {
      "mention_count": 2,
-     "post_count": 11,
+     "post_count": 10,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 2,
@@ -2461,15 +1902,11 @@
        "investor_count": 2
       },
       {
-       "topic": "決算",
+       "topic": "売買",
        "investor_count": 1
       },
       {
        "topic": "需給",
-       "investor_count": 1
-      },
-      {
-       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -2497,11 +1934,10 @@
        "handle": "jammy_bot",
        "display_name": "JAMMY",
        "stance": "中立",
-       "post_count": 10,
+       "post_count": 9,
        "topics": [
         "その他",
         "売買",
-        "決算",
         "需給"
        ],
        "latest_post": {
@@ -2516,7 +1952,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-12-10T18:15:40+09:00"
@@ -2645,7 +2081,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 2
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -2781,11 +2217,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -3035,11 +2471,11 @@
      "investor_count": 2
     },
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -3147,7 +2583,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 2
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -3293,7 +2729,7 @@
      "investor_count": 5
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 4
     },
     {
@@ -3301,7 +2737,7 @@
      "investor_count": 4
     },
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 4
     },
     {
@@ -3569,40 +3005,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "需給",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nagoya_tyouki",
-       "display_name": "名古屋の長期投資家（なごちょう）",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "nagoya_tyouki",
-        "display_name": "名古屋の長期投資家（なごちょう）",
-        "post_created_at": "2026-12-11T17:34:00+09:00",
-        "source_url": "https://x.com/Nagoya_Tyouki/status/2131306538677801131",
-        "topic": "需給",
-        "stance": "中立",
-        "summary": "SBGが予想ほど下落しなかったとの観察。",
-        "summary_en": "Observation that SBG did not fall as much as expected."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -3848,7 +3259,7 @@
      "investor_count": 5
     },
     {
-     "topic": "売買",
+     "topic": "業績",
      "investor_count": 3
     },
     {
@@ -3856,11 +3267,11 @@
      "investor_count": 3
     },
     {
-     "topic": "業績",
+     "topic": "配当",
      "investor_count": 3
     },
     {
-     "topic": "配当",
+     "topic": "売買",
      "investor_count": 3
     },
     {
@@ -4141,27 +3552,23 @@
        }
       }
      ],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 6,
-     "post_count": 21,
+     "post_count": 15,
      "bullish_count": 1,
      "bearish_count": 2,
      "neutral_count": 3,
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 3
       },
       {
        "topic": "売買",
-       "investor_count": 3
-      },
-      {
-       "topic": "業績",
-       "investor_count": 3
+       "investor_count": 2
       },
       {
        "topic": "配当",
@@ -4170,6 +3577,10 @@
       {
        "topic": "その他",
        "investor_count": 2
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
       },
       {
        "topic": "バリュエーション",
@@ -4200,10 +3611,9 @@
        "handle": "kabu_st0ck",
        "display_name": "ちょる子🐣LINEないよ",
        "stance": "弱気",
-       "post_count": 5,
+       "post_count": 4,
        "topics": [
         "売買",
-        "材料",
         "業績"
        ],
        "latest_post": {
@@ -4221,7 +3631,7 @@
        "handle": "abc87791035",
        "display_name": "ABCトレーダー",
        "stance": "強気",
-       "post_count": 4,
+       "post_count": 3,
        "topics": [
         "バリュエーション",
         "材料",
@@ -4242,10 +3652,8 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "弱気",
-       "post_count": 8,
+       "post_count": 4,
        "topics": [
-        "売買",
-        "材料",
         "業績",
         "配当"
        ],
@@ -4304,6 +3712,448 @@
     }
    },
    "last_post_at": "2026-12-09T11:32:24+09:00"
+  },
+  {
+   "ticker": "6072",
+   "company": "ERTH Group",
+   "company_en": "ERTH Group Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 8,
+   "post_count": 20,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 7,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 4
+    },
+    {
+     "topic": "需給",
+     "investor_count": 3
+    },
+    {
+     "topic": "その他",
+     "investor_count": 3
+    },
+    {
+     "topic": "業績",
+     "investor_count": 1
+    },
+    {
+     "topic": "優待",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "jammy_bot",
+      "display_name": "JAMMY",
+      "post_created_at": "2026-12-06T07:53:33+09:00",
+      "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "12/4週末のポートフォリオをウエイト順に公開。",
+      "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
+     }
+    },
+    {
+     "handle": "kenichishimada2",
+     "display_name": "Ken/1UP投資",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "kenichishimada2",
+      "display_name": "Ken/1UP投資",
+      "post_created_at": "2026-12-05T13:12:19+09:00",
+      "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
+      "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
+     }
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEしません",
+     "stance": "中立",
+     "post_count": 6,
+     "topics": [
+      "優待",
+      "材料",
+      "業績",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "kabu_st0ck",
+      "display_name": "ちょる子🐣LINEしません",
+      "post_created_at": "2026-12-02T08:48:29+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
+      "topic": "業績",
+      "stance": "判定不能",
+      "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
+      "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-01T09:24:07+09:00",
+      "source_url": "https://x.com/noatake1127/status/2127559331193442484",
+      "topic": "需給",
+      "stance": "中立",
+      "summary": "地盤（6072）がストップ安になったことを報告",
+      "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
+     }
+    },
+    {
+     "handle": "imuvill",
+     "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "imuvill",
+      "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
+      "post_created_at": "2026-11-29T21:24:00+09:00",
+      "source_url": "https://x.com/imuvill/status/2127015912440213798",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
+      "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
+     }
+    },
+    {
+     "handle": "kenmokenmo",
+     "display_name": "kenmo@湘南投資勉強会",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "kenmokenmo",
+      "display_name": "kenmo@湘南投資勉強会",
+      "post_created_at": "2026-11-29T15:06:37+09:00",
+      "source_url": "https://x.com/kenmokenmo/status/2126920750984761362",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "明日のERTH Group (6072) IR説明会開催告知",
+      "summary_en": "Announcement of tomorrow's ERTH Group (6072) IR briefing."
+     }
+    },
+    {
+     "handle": "hiro_tyun",
+     "display_name": "hiro_tyun",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "その他",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "hiro_tyun",
+      "display_name": "hiro_tyun",
+      "post_created_at": "2026-11-09T09:20:00+09:00",
+      "source_url": "https://x.com/hiro_tyun/status/2119585822693597222",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "ERTHの取引が雰囲気だけのものだと指摘。",
+      "summary_en": "Pointed out that trading in ERTH is based purely on mood."
+     }
+    },
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "abc87791035",
+      "display_name": "ABCトレーダー",
+      "post_created_at": "2026-10-31T08:58:18+09:00",
+      "source_url": "https://x.com/ABC87791035/status/2116318809619665343",
+      "topic": "需給",
+      "stance": "判定不能",
+      "summary": "ＥＲＴＨ Ｇｒｏｕｐの新株予約権（MSワラント類似）について引用し、分析を予告。",
+      "summary_en": "Quoting about ERTH Group's share acquisition rights (similar to MS warrants) and teasing an upcoming analysis."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "post_created_at": "2026-12-06T07:53:33+09:00",
+     "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "12/4週末のポートフォリオをウエイト順に公開。",
+     "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
+    },
+    {
+     "handle": "kenichishimada2",
+     "display_name": "Ken/1UP投資",
+     "post_created_at": "2026-12-05T13:12:19+09:00",
+     "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
+     "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEしません",
+     "post_created_at": "2026-12-02T08:48:29+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
+     "topic": "業績",
+     "stance": "判定不能",
+     "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
+     "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-01T09:24:07+09:00",
+     "source_url": "https://x.com/noatake1127/status/2127559331193442484",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "地盤（6072）がストップ安になったことを報告",
+     "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
+    },
+    {
+     "handle": "imuvill",
+     "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
+     "post_created_at": "2026-11-29T21:24:00+09:00",
+     "source_url": "https://x.com/imuvill/status/2127015912440213798",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
+     "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "jammy_bot",
+       "display_name": "JAMMY",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "jammy_bot",
+        "display_name": "JAMMY",
+        "post_created_at": "2026-12-06T07:53:33+09:00",
+        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
+        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
+       }
+      }
+     ],
+     "prev_mention_count": 5
+    },
+    "30d": {
+     "mention_count": 6,
+     "post_count": 11,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 6,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 2
+      },
+      {
+       "topic": "その他",
+       "investor_count": 2
+      },
+      {
+       "topic": "業績",
+       "investor_count": 1
+      },
+      {
+       "topic": "優待",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "jammy_bot",
+       "display_name": "JAMMY",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "jammy_bot",
+        "display_name": "JAMMY",
+        "post_created_at": "2026-12-06T07:53:33+09:00",
+        "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "12/4週末のポートフォリオをウエイト順に公開。",
+        "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
+       }
+      },
+      {
+       "handle": "kenichishimada2",
+       "display_name": "Ken/1UP投資",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "kenichishimada2",
+        "display_name": "Ken/1UP投資",
+        "post_created_at": "2026-12-05T13:12:19+09:00",
+        "source_url": "https://x.com/KenichiShimada2/status/2129066309640126693",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "ERTH Group(6072)の井村氏とのIRライブ配信を告知。",
+        "summary_en": "Announced the IR live stream featuring Mr. Imura of EARTH GROUP (6072)."
+       }
+      },
+      {
+       "handle": "kabu_st0ck",
+       "display_name": "ちょる子🐣LINEしません",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "優待",
+        "業績"
+       ],
+       "latest_post": {
+        "handle": "kabu_st0ck",
+        "display_name": "ちょる子🐣LINEしません",
+        "post_created_at": "2026-12-02T08:48:29+09:00",
+        "source_url": "https://x.com/kabu_st0ck/status/2127912750391464053",
+        "topic": "業績",
+        "stance": "判定不能",
+        "summary": "6072 ERTH Groupの月次業績・KPI関連開示開始のニュースをRT。",
+        "summary_en": "Retweeted the news regarding the start of monthly performance and KPI disclosures by 6072 EARTH Group."
+       }
+      },
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-01T09:24:07+09:00",
+        "source_url": "https://x.com/noatake1127/status/2127559331193442484",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "地盤（6072）がストップ安になったことを報告",
+        "summary_en": "Reporting that Jiban (6072) hit the stop-loss low."
+       }
+      },
+      {
+       "handle": "imuvill",
+       "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "imuvill",
+        "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
+        "post_created_at": "2026-11-29T21:24:00+09:00",
+        "source_url": "https://x.com/imuvill/status/2127015912440213798",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "11/30 19:00 ERTH Group(6072) IR説明会の告知。",
+        "summary_en": "Announcement of ERTH Group (6072) IR briefing on 11/30 at 19:00."
+       }
+      },
+      {
+       "handle": "kenmokenmo",
+       "display_name": "kenmo@湘南投資勉強会",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kenmokenmo",
+        "display_name": "kenmo@湘南投資勉強会",
+        "post_created_at": "2026-11-29T15:06:37+09:00",
+        "source_url": "https://x.com/kenmokenmo/status/2126920750984761362",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "明日のERTH Group (6072) IR説明会開催告知",
+        "summary_en": "Announcement of tomorrow's ERTH Group (6072) IR briefing."
+       }
+      }
+     ],
+     "prev_mention_count": 4
+    }
+   },
+   "last_post_at": "2026-12-06T07:53:33+09:00"
   },
   {
    "ticker": "9449",
@@ -5066,40 +4916,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-11T14:04:28+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2131253762157375684",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "楽天証券の情報漏洩に関する記者会見のニュースを共有。",
-        "summary_en": "Shared news about the press conference regarding Rakuten Securities' information leak."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -5342,40 +5167,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "強気",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-11T09:51:20+09:00",
-        "source_url": "https://x.com/noatake1127/status/2131190058048979116",
-        "topic": "売買",
-        "stance": "強気",
-        "summary": "レーザーテックが含み益に転じた。",
-        "summary_en": "Lasertec turned into an unrealized gain."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -5802,7 +5602,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5813,11 +5613,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -5854,11 +5654,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -6014,11 +5814,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -6055,11 +5855,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -6292,6 +6092,224 @@
    "last_post_at": "2026-12-06T07:53:33+09:00"
   },
   {
+   "ticker": "4004",
+   "company": "レゾナック・ホールディングス",
+   "company_en": "Resonac Holdings Corporation",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "需給",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "daiboucho",
+      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+      "post_created_at": "2026-12-12T15:43:21+09:00",
+      "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+      "topic": "需給",
+      "stance": "中立",
+      "summary": "レゾナックからのクラサスケミカルスピンオフを評価。半導体専業化で投資しやすく、クラサスは高配当魅力だが需給懸念とDOE目標の弱さを指摘。",
+      "summary_en": "Evaluated the spin-off of Kurasasu Chemical from Resonac, noting that specializing in semiconductors makes it easier to invest in, and while Kurasasu has high-dividend appeal, pointed out supply-demand concerns and the weakness of its DOE target."
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "強気",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-04T10:37:00+09:00",
+      "source_url": "https://x.com/noatake1127/status/2128664921504444426",
+      "topic": "材料",
+      "stance": "強気",
+      "summary": "HDD需要回復でレゾナックHD大幅高。",
+      "summary_en": "Resonac HD surged significantly on HDD demand recovery."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "post_created_at": "2026-12-12T15:43:21+09:00",
+     "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "レゾナックからのクラサスケミカルスピンオフを評価。半導体専業化で投資しやすく、クラサスは高配当魅力だが需給懸念とDOE目標の弱さを指摘。",
+     "summary_en": "Evaluated the spin-off of Kurasasu Chemical from Resonac, noting that specializing in semiconductors makes it easier to invest in, and while Kurasasu has high-dividend appeal, pointed out supply-demand concerns and the weakness of its DOE target."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-04T10:37:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2128664921504444426",
+     "topic": "材料",
+     "stance": "強気",
+     "summary": "HDD需要回復でレゾナックHD大幅高。",
+     "summary_en": "Resonac HD surged significantly on HDD demand recovery."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "レゾナックからのクラサスケミカルスピンオフを評価。半導体専業化で投資しやすく、クラサスは高配当魅力だが需給懸念とDOE目標の弱さを指摘。",
+        "summary_en": "Evaluated the spin-off of Kurasasu Chemical from Resonac, noting that specializing in semiconductors makes it easier to invest in, and while Kurasasu has high-dividend appeal, pointed out supply-demand concerns and the weakness of its DOE target."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "レゾナックからのクラサスケミカルスピンオフを評価。半導体専業化で投資しやすく、クラサスは高配当魅力だが需給懸念とDOE目標の弱さを指摘。",
+        "summary_en": "Evaluated the spin-off of Kurasasu Chemical from Resonac, noting that specializing in semiconductors makes it easier to invest in, and while Kurasasu has high-dividend appeal, pointed out supply-demand concerns and the weakness of its DOE target."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 2,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "レゾナックからのクラサスケミカルスピンオフを評価。半導体専業化で投資しやすく、クラサスは高配当魅力だが需給懸念とDOE目標の弱さを指摘。",
+        "summary_en": "Evaluated the spin-off of Kurasasu Chemical from Resonac, noting that specializing in semiconductors makes it easier to invest in, and while Kurasasu has high-dividend appeal, pointed out supply-demand concerns and the weakness of its DOE target."
+       }
+      },
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-04T10:37:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2128664921504444426",
+        "topic": "材料",
+        "stance": "強気",
+        "summary": "HDD需要回復でレゾナックHD大幅高。",
+        "summary_en": "Resonac HD surged significantly on HDD demand recovery."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-12T15:43:21+09:00"
+  },
+  {
    "ticker": "4258",
    "company": "網屋",
    "company_en": "Amiya Corporation",
@@ -6304,11 +6322,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -6466,11 +6484,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -6752,40 +6770,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-11T11:42:00+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2131217943296200828",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "ポートフォリオメモとしてにっとくをOUTに。",
-        "summary_en": "Marked Nittoku as OUT as a portfolio note."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -6898,11 +6891,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -7050,11 +7043,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -7448,206 +7441,6 @@
    "last_post_at": "2026-12-09T06:49:18+09:00"
   },
   {
-   "ticker": "7120",
-   "company": "SHINKO",
-   "company_en": "SHINKO Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 3,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 2
-    },
-    {
-     "topic": "材料",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "その他",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-05T10:44:53+09:00",
-      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "IRセミナーでSHINKOが登壇企業として言及。",
-      "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
-     }
-    },
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "19830128to",
-      "display_name": "某哲也",
-      "post_created_at": "2026-11-19T13:42:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2123275685611622409",
-      "topic": "その他",
-      "stance": "判定不能",
-      "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
-      "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-05T10:44:53+09:00",
-     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "IRセミナーでSHINKOが登壇企業として言及。",
-     "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
-    },
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-11-19T13:42:00+09:00",
-     "source_url": "https://x.com/19830128to/status/2123275685611622409",
-     "topic": "その他",
-     "stance": "判定不能",
-     "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
-     "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-09-26T07:55:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2103619306072523263",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "尾道で開催するSHINKOの会社説明会と自身の講演を知告した。投資判断の記載はない。",
-     "summary_en": "The poster gave notice of SHINKO's company briefing to be held in Onomichi and their own lecture, with no investment judgment stated."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでSHINKOが登壇企業として言及。",
-        "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 2,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 2
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでSHINKOが登壇企業として言及。",
-        "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
-       }
-      },
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-11-19T13:42:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2123275685611622409",
-        "topic": "その他",
-        "stance": "判定不能",
-        "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
-        "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-05T10:44:53+09:00"
-  },
-  {
    "ticker": "7191",
    "company": "株式会社イントラスト",
    "company_en": "Entrust Inc.",
@@ -7746,11 +7539,11 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -7766,7 +7559,7 @@
        "handle": "kenmokenmo",
        "display_name": "kenmo@湘南投資勉強会",
        "stance": "中立",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "その他"
        ],
@@ -7782,7 +7575,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "30d": {
      "mention_count": 2,
@@ -7841,176 +7634,6 @@
     }
    },
    "last_post_at": "2026-12-10T09:30:46+09:00"
-  },
-  {
-   "ticker": "7267",
-   "company": "ホンダ",
-   "company_en": "Honda Motor Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 2,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 2,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "abc87791035",
-      "display_name": "ABCトレーダー",
-      "post_created_at": "2026-12-05T12:18:15+09:00",
-      "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "ホンダの新社長人事に関するニュースを共有。",
-      "summary_en": "Shared news regarding Honda's new president appointment."
-     }
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "業績"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-11-10T16:15:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2120052813959151811",
-      "topic": "業績",
-      "stance": "中立",
-      "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
-      "summary_en": null
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "post_created_at": "2026-12-05T12:18:15+09:00",
-     "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "ホンダの新社長人事に関するニュースを共有。",
-     "summary_en": "Shared news regarding Honda's new president appointment."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-11-10T16:15:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2120052813959151811",
-     "topic": "業績",
-     "stance": "中立",
-     "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
-     "summary_en": null
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "abc87791035",
-       "display_name": "ABCトレーダー",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "abc87791035",
-        "display_name": "ABCトレーダー",
-        "post_created_at": "2026-12-05T12:18:15+09:00",
-        "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "ホンダの新社長人事に関するニュースを共有。",
-        "summary_en": "Shared news regarding Honda's new president appointment."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "abc87791035",
-       "display_name": "ABCトレーダー",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "abc87791035",
-        "display_name": "ABCトレーダー",
-        "post_created_at": "2026-12-05T12:18:15+09:00",
-        "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "ホンダの新社長人事に関するニュースを共有。",
-        "summary_en": "Shared news regarding Honda's new president appointment."
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-05T12:18:15+09:00"
   },
   {
    "ticker": "7974",
@@ -8652,7 +8275,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -8728,143 +8351,6 @@
     }
    },
    "last_post_at": "2026-12-10T13:08:41+09:00"
-  },
-  {
-   "ticker": "2183",
-   "company": "リニカル",
-   "company_en": "Linical Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-05T10:44:53+09:00",
-      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "IRセミナーでリニカルが登壇企業として言及。",
-      "summary_en": "Mentioned Linical as a participating company at the IR seminar."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-05T10:44:53+09:00",
-     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "IRセミナーでリニカルが登壇企業として言及。",
-     "summary_en": "Mentioned Linical as a participating company at the IR seminar."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでリニカルが登壇企業として言及。",
-        "summary_en": "Mentioned Linical as a participating company at the IR seminar."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでリニカルが登壇企業として言及。",
-        "summary_en": "Mentioned Linical as a participating company at the IR seminar."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-05T10:44:53+09:00"
   },
   {
    "ticker": "2354",
@@ -9192,40 +8678,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-11T14:30:10+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2131260230227161211",
-        "topic": "決算",
-        "stance": "中立",
-        "summary": "ランドネットの1Q経常が94%減益という決算ニュースを共有。",
-        "summary_en": "Shared earnings news that Landnet's 1Q ordinary profit decreased by 94%."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -9315,11 +8776,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -9487,11 +8948,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -9659,11 +9120,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -9831,11 +9292,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -10150,11 +9611,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -10320,6 +9781,198 @@
    "last_post_at": "2026-12-06T07:53:33+09:00"
   },
   {
+   "ticker": "4476",
+   "company": "AI CROSS株式会社",
+   "company_en": "AI CROSS Inc.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 3,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "kenmokenmo",
+     "display_name": "kenmo@湘南投資勉強会",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "その他",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "kenmokenmo",
+      "display_name": "kenmo@湘南投資勉強会",
+      "post_created_at": "2026-12-12T15:08:36+09:00",
+      "source_url": "https://x.com/kenmokenmo/status/2131632288572256268",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "AI CROSS(4476)のIR説明会Q&A書き起こしを公開したとの告知。",
+      "summary_en": "An announcement that the transcript of the Q&A session from the IR briefing for AI CROSS (4476) has been published."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "kenmokenmo",
+     "display_name": "kenmo@湘南投資勉強会",
+     "post_created_at": "2026-12-12T15:08:36+09:00",
+     "source_url": "https://x.com/kenmokenmo/status/2131632288572256268",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "AI CROSS(4476)のIR説明会Q&A書き起こしを公開したとの告知。",
+     "summary_en": "An announcement that the transcript of the Q&A session from the IR briefing for AI CROSS (4476) has been published."
+    },
+    {
+     "handle": "kenmokenmo",
+     "display_name": "kenmo@湘南投資勉強会",
+     "post_created_at": "2026-12-02T15:43:00+09:00",
+     "source_url": "https://x.com/kenmokenmo/status/2128017173289550206",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "AI CROSS(4476)のIR説明会開催を告知",
+     "summary_en": "Announced the holding of an IR briefing by AI CROSS (4476)."
+    },
+    {
+     "handle": "kenmokenmo",
+     "display_name": "kenmo@湘南投資勉強会",
+     "post_created_at": "2026-11-28T10:37:03+09:00",
+     "source_url": "https://x.com/kenmokenmo/status/2126490521485160698",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "ログミーIRセミナー後半登壇のお知らせ。個別企業のIRイベント言及。",
+     "summary_en": "Notice regarding speaking in the second half of the Logmi IR seminar; mentions an individual company's IR event."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "kenmokenmo",
+       "display_name": "kenmo@湘南投資勉強会",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kenmokenmo",
+        "display_name": "kenmo@湘南投資勉強会",
+        "post_created_at": "2026-12-12T15:08:36+09:00",
+        "source_url": "https://x.com/kenmokenmo/status/2131632288572256268",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "AI CROSS(4476)のIR説明会Q&A書き起こしを公開したとの告知。",
+        "summary_en": "An announcement that the transcript of the Q&A session from the IR briefing for AI CROSS (4476) has been published."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "kenmokenmo",
+       "display_name": "kenmo@湘南投資勉強会",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kenmokenmo",
+        "display_name": "kenmo@湘南投資勉強会",
+        "post_created_at": "2026-12-12T15:08:36+09:00",
+        "source_url": "https://x.com/kenmokenmo/status/2131632288572256268",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "AI CROSS(4476)のIR説明会Q&A書き起こしを公開したとの告知。",
+        "summary_en": "An announcement that the transcript of the Q&A session from the IR briefing for AI CROSS (4476) has been published."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 3,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "kenmokenmo",
+       "display_name": "kenmo@湘南投資勉強会",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "その他",
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kenmokenmo",
+        "display_name": "kenmo@湘南投資勉強会",
+        "post_created_at": "2026-12-12T15:08:36+09:00",
+        "source_url": "https://x.com/kenmokenmo/status/2131632288572256268",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "AI CROSS(4476)のIR説明会Q&A書き起こしを公開したとの告知。",
+        "summary_en": "An announcement that the transcript of the Q&A session from the IR briefing for AI CROSS (4476) has been published."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-12T15:08:36+09:00"
+  },
+  {
    "ticker": "4498",
    "company": "サイバートラスト",
    "company_en": "Cybertrust Japan Co., Ltd.",
@@ -10371,40 +10024,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-11T11:42:00+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2131217943296200828",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "ポートフォリオメモとしてサイバートラをOUTに。",
-        "summary_en": "Marked Cyber Tra as OUT as a portfolio note."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -10678,7 +10306,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -10807,40 +10435,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-11T16:00:00+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2131282847340343745",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "Waqooの個人投資家向け会社説明会に登壇することを告知。",
-        "summary_en": "Announced an appearance at Waqoo's company briefing for individual investors."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -11136,40 +10739,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "強気",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-11T10:46:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2131203886799372700",
-        "topic": "決算",
-        "stance": "強気",
-        "summary": "ANYCOLORが好決算でストップ高になったことを報告。",
-        "summary_en": "Reported that ANYCOLOR hit the daily upper price limit following strong financial results."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -11259,11 +10837,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -11470,40 +11048,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
-     "bearish_count": 1,
+     "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-11T10:46:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2131203886799372700",
-        "topic": "決算",
-        "stance": "弱気",
-        "summary": "pluszeroが予想下振れでストップ安になったことを報告。",
-        "summary_en": "Reported that pluszero hit the daily lower price limit due to falling short of forecasts."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -12002,6 +11555,168 @@
    "last_post_at": "2026-12-06T07:53:33+09:00"
   },
   {
+   "ticker": "646A",
+   "company": "クラサスケミカル",
+   "company_en": "Kurasasu Chemical Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "配当",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "配当"
+     ],
+     "latest_post": {
+      "handle": "daiboucho",
+      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+      "post_created_at": "2026-12-12T15:43:21+09:00",
+      "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+      "topic": "配当",
+      "stance": "中立",
+      "summary": "スピンオフ後のクラサスケミカルを高配当魅力と評価しつつ、株主売りによる需給悪化とDOE目標の決意不足を指摘。",
+      "summary_en": "While evaluating post-spin-off Kurasasu Chemical as an attractive high-dividend play, pointed out the deterioration in supply and demand from shareholder selling and a lack of determination regarding the DOE target."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "post_created_at": "2026-12-12T15:43:21+09:00",
+     "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+     "topic": "配当",
+     "stance": "中立",
+     "summary": "スピンオフ後のクラサスケミカルを高配当魅力と評価しつつ、株主売りによる需給悪化とDOE目標の決意不足を指摘。",
+     "summary_en": "While evaluating post-spin-off Kurasasu Chemical as an attractive high-dividend play, pointed out the deterioration in supply and demand from shareholder selling and a lack of determination regarding the DOE target."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "配当",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "配当"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "配当",
+        "stance": "中立",
+        "summary": "スピンオフ後のクラサスケミカルを高配当魅力と評価しつつ、株主売りによる需給悪化とDOE目標の決意不足を指摘。",
+        "summary_en": "While evaluating post-spin-off Kurasasu Chemical as an attractive high-dividend play, pointed out the deterioration in supply and demand from shareholder selling and a lack of determination regarding the DOE target."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "配当",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "配当"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "配当",
+        "stance": "中立",
+        "summary": "スピンオフ後のクラサスケミカルを高配当魅力と評価しつつ、株主売りによる需給悪化とDOE目標の決意不足を指摘。",
+        "summary_en": "While evaluating post-spin-off Kurasasu Chemical as an attractive high-dividend play, pointed out the deterioration in supply and demand from shareholder selling and a lack of determination regarding the DOE target."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "配当",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "daiboucho",
+       "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "配当"
+       ],
+       "latest_post": {
+        "handle": "daiboucho",
+        "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+        "post_created_at": "2026-12-12T15:43:21+09:00",
+        "source_url": "https://x.com/DAIBOUCHO/status/2131641036606771280",
+        "topic": "配当",
+        "stance": "中立",
+        "summary": "スピンオフ後のクラサスケミカルを高配当魅力と評価しつつ、株主売りによる需給悪化とDOE目標の決意不足を指摘。",
+        "summary_en": "While evaluating post-spin-off Kurasasu Chemical as an attractive high-dividend play, pointed out the deterioration in supply and demand from shareholder selling and a lack of determination regarding the DOE target."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-12T15:43:21+09:00"
+  },
+  {
    "ticker": "6507",
    "company": "シンフォニアテクノロジー",
    "company_en": "Sinfonia Technology Co., Ltd.",
@@ -12337,6 +12052,17 @@
    ],
    "windows": {
     "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -12370,43 +12096,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kenmokenmo",
-       "display_name": "kenmo@湘南投資勉強会",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kenmokenmo",
-        "display_name": "kenmo@湘南投資勉強会",
-        "post_created_at": "2026-12-11T11:40:00+09:00",
-        "source_url": "https://x.com/kenmokenmo/status/2131217628660400128",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "ハルメクホールディングスのIR説明会を本日20時から開催すると告知。",
-        "summary_en": "Announced that Halmek Holdings' IR briefing will be held today from 20:00."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "30d": {
      "mention_count": 1,
@@ -12859,143 +12549,6 @@
    "last_post_at": "2026-12-09T12:07:29+09:00"
   },
   {
-   "ticker": "7793",
-   "company": "イメージ・マジック",
-   "company_en": "Image Magic Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-05T10:44:53+09:00",
-      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
-      "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-05T10:44:53+09:00",
-     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
-     "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
-        "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-05T10:44:53+09:00",
-        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
-        "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-05T10:44:53+09:00"
-  },
-  {
    "ticker": "7804",
    "company": "ビーアンドピー",
    "company_en": "B&P Co.,Ltd.",
@@ -13055,7 +12608,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -13184,40 +12737,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-12-11T13:33:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2131246022181752943",
-        "topic": "その他",
-        "stance": "判定不能",
-        "summary": "中本パックス(7811)に関するブログ記事を共有。",
-        "summary_en": "Shared a blog post regarding Nakamoto Packs (7811)."
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -13293,6 +12821,168 @@
     }
    },
    "last_post_at": "2026-12-11T13:33:00+09:00"
+  },
+  {
+   "ticker": "7818",
+   "company": "トランザクション",
+   "company_en": "TRANSACTION CO., LTD.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2026-12-12T11:11:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2131572521254502639",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "7818トランザクションの2026年に関するブログ記事を共有。",
+      "summary_en": "Shared a blog post regarding 7818 Transaction for 2026."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-12-12T11:11:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2131572521254502639",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "7818トランザクションの2026年に関するブログ記事を共有。",
+     "summary_en": "Shared a blog post regarding 7818 Transaction for 2026."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2026-12-12T11:11:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2131572521254502639",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "7818トランザクションの2026年に関するブログ記事を共有。",
+        "summary_en": "Shared a blog post regarding 7818 Transaction for 2026."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2026-12-12T11:11:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2131572521254502639",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "7818トランザクションの2026年に関するブログ記事を共有。",
+        "summary_en": "Shared a blog post regarding 7818 Transaction for 2026."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2026-12-12T11:11:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2131572521254502639",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "7818トランザクションの2026年に関するブログ記事を共有。",
+        "summary_en": "Shared a blog post regarding 7818 Transaction for 2026."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-12T11:11:00+09:00"
   },
   {
    "ticker": "8511",
@@ -13657,7 +13347,7 @@
     },
     "7d": {
      "mention_count": 1,
-     "post_count": 3,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -13666,10 +13356,6 @@
       {
        "topic": "材料",
        "investor_count": 1
-      },
-      {
-       "topic": "その他",
-       "investor_count": 1
       }
      ],
      "investors": [
@@ -13677,9 +13363,8 @@
        "handle": "kenmokenmo",
        "display_name": "kenmo@湘南投資勉強会",
        "stance": "中立",
-       "post_count": 3,
+       "post_count": 2,
        "topics": [
-        "その他",
         "材料"
        ],
        "latest_post": {
@@ -13694,7 +13379,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "30d": {
      "mention_count": 1,
@@ -13894,11 +13579,11 @@
      "investor_count": 4
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
@@ -14095,11 +13780,11 @@
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -14160,11 +13845,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -14380,11 +14065,11 @@
      "investor_count": 3
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
@@ -15073,40 +14758,15 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
-     "bearish_count": 1,
+     "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tesuta001",
-       "display_name": "テスタ",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "tesuta001",
-        "display_name": "テスタ",
-        "post_created_at": "2026-11-12T13:36:31+09:00",
-        "source_url": "https://x.com/tesuta001/status/2120737479942955134",
-        "topic": "材料",
-        "stance": "弱気",
-        "summary": "サイバーセキュリティクラウドの個人情報漏えいニュースを引用し、セキュリティ企業自身のセキュリティ問題を指摘。",
-        "summary_en": "Cited news about a personal information leak at Cyber Security Cloud, pointing out the security company's own security issues."
-       }
-      }
-     ],
-     "prev_mention_count": 1
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 2
     }
    },
    "last_post_at": "2026-11-12T13:36:31+09:00"
@@ -15496,7 +15156,7 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -15504,7 +15164,7 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -15826,11 +15486,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
@@ -16355,11 +16015,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -16539,11 +16199,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -17221,11 +16881,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -17642,7 +17302,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 1,
      "neutral_count": 0,
@@ -17651,10 +17311,6 @@
       {
        "topic": "決算",
        "investor_count": 1
-      },
-      {
-       "topic": "売買",
-       "investor_count": 1
       }
      ],
      "investors": [
@@ -17662,9 +17318,8 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "弱気",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
-        "売買",
         "決算"
        ],
        "latest_post": {
@@ -17679,7 +17334,7 @@
        }
       }
      ],
-     "prev_mention_count": 1
+     "prev_mention_count": 2
     }
    },
    "last_post_at": "2026-11-16T10:13:29+09:00"
@@ -18013,7 +17668,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -18021,7 +17676,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -18765,11 +18420,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
@@ -18892,11 +18547,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "バリュエーション",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "バリュエーション",
        "investor_count": 1
       }
      ],
@@ -19095,11 +18750,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 2
     }
    ],
@@ -19251,11 +18906,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -19407,15 +19062,15 @@
      "investor_count": 1
     },
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "材料",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -19671,7 +19326,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     }
    },
    "last_post_at": "2026-10-13T11:00:00+09:00"
@@ -19822,6 +19477,181 @@
    "last_post_at": "2026-12-02T15:37:37+09:00"
   },
   {
+   "ticker": "7120",
+   "company": "SHINKO",
+   "company_en": "SHINKO Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 3,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 2
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "その他",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-05T10:44:53+09:00",
+      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "IRセミナーでSHINKOが登壇企業として言及。",
+      "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
+     }
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2026-11-19T13:42:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2123275685611622409",
+      "topic": "その他",
+      "stance": "判定不能",
+      "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
+      "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-05T10:44:53+09:00",
+     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "IRセミナーでSHINKOが登壇企業として言及。",
+     "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-11-19T13:42:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2123275685611622409",
+     "topic": "その他",
+     "stance": "判定不能",
+     "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
+     "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-09-26T07:55:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2103619306072523263",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "尾道で開催するSHINKOの会社説明会と自身の講演を知告した。投資判断の記載はない。",
+     "summary_en": "The poster gave notice of SHINKO's company briefing to be held in Onomichi and their own lecture, with no investment judgment stated."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 1,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 2
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-05T10:44:53+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "IRセミナーでSHINKOが登壇企業として言及。",
+        "summary_en": "Mentioned SHINKO as a participating company at the IR seminar."
+       }
+      },
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "判定不能",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2026-11-19T13:42:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2123275685611622409",
+        "topic": "その他",
+        "stance": "判定不能",
+        "summary": "7120 SHINKOの2026年関連ブログ記事を共有。",
+        "summary_en": "Sharing a 2026-related blog post on 7120 SHINKO."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-05T10:44:53+09:00"
+  },
+  {
    "ticker": "7133",
    "company": "株式会社HYUGA PRIMARY CARE",
    "company_en": "HYUGA PRIMARY CARE Co., Ltd.",
@@ -19936,6 +19766,151 @@
     }
    },
    "last_post_at": "2026-09-29T10:21:46+09:00"
+  },
+  {
+   "ticker": "7267",
+   "company": "ホンダ",
+   "company_en": "Honda Motor Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 2,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "業績",
+     "investor_count": 1
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "abc87791035",
+      "display_name": "ABCトレーダー",
+      "post_created_at": "2026-12-05T12:18:15+09:00",
+      "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "ホンダの新社長人事に関するニュースを共有。",
+      "summary_en": "Shared news regarding Honda's new president appointment."
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "業績"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-11-10T16:15:00+09:00",
+      "source_url": "https://x.com/noatake1127/status/2120052813959151811",
+      "topic": "業績",
+      "stance": "中立",
+      "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "post_created_at": "2026-12-05T12:18:15+09:00",
+     "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "ホンダの新社長人事に関するニュースを共有。",
+     "summary_en": "Shared news regarding Honda's new president appointment."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-11-10T16:15:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2120052813959151811",
+     "topic": "業績",
+     "stance": "中立",
+     "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "abc87791035",
+       "display_name": "ABCトレーダー",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "abc87791035",
+        "display_name": "ABCトレーダー",
+        "post_created_at": "2026-12-05T12:18:15+09:00",
+        "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "ホンダの新社長人事に関するニュースを共有。",
+        "summary_en": "Shared news regarding Honda's new president appointment."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-05T12:18:15+09:00"
   },
   {
    "ticker": "7522",
@@ -21225,15 +21200,15 @@
      "investor_count": 1
     },
     {
+     "topic": "業績",
+     "investor_count": 1
+    },
+    {
      "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -21483,11 +21458,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -21585,11 +21560,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -21679,11 +21654,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -22401,11 +22376,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -22745,7 +22720,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -23304,11 +23279,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -23812,6 +23787,118 @@
    "last_post_at": "2026-10-21T16:54:00+09:00"
   },
   {
+   "ticker": "2183",
+   "company": "リニカル",
+   "company_en": "Linical Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-05T10:44:53+09:00",
+      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "IRセミナーでリニカルが登壇企業として言及。",
+      "summary_en": "Mentioned Linical as a participating company at the IR seminar."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-05T10:44:53+09:00",
+     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "IRセミナーでリニカルが登壇企業として言及。",
+     "summary_en": "Mentioned Linical as a participating company at the IR seminar."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-05T10:44:53+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "IRセミナーでリニカルが登壇企業として言及。",
+        "summary_en": "Mentioned Linical as a participating company at the IR seminar."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-05T10:44:53+09:00"
+  },
+  {
    "ticker": "218A",
    "company": "株式会社Liberaware",
    "company_en": "Liberaware Co., Ltd.",
@@ -24305,7 +24392,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -24359,7 +24446,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -24367,7 +24454,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -25257,11 +25344,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -25504,7 +25591,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -25558,11 +25645,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -26463,15 +26550,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "優待",
-     "investor_count": 1
-    },
-    {
      "topic": "バリュエーション",
      "investor_count": 1
     },
     {
      "topic": "需給",
+     "investor_count": 1
+    },
+    {
+     "topic": "優待",
      "investor_count": 1
     }
    ],
@@ -29494,7 +29581,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -29976,11 +30063,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -31094,11 +31181,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -31688,118 +31775,6 @@
     }
    },
    "last_post_at": "2026-10-26T10:38:23+09:00"
-  },
-  {
-   "ticker": "4004",
-   "company": "レゾナック・ホールディングス",
-   "company_en": "Resonac Holdings Corporation",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 1,
-   "bearish_count": 0,
-   "neutral_count": 0,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "材料",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "強気",
-     "post_count": 1,
-     "topics": [
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-04T10:37:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2128664921504444426",
-      "topic": "材料",
-      "stance": "強気",
-      "summary": "HDD需要回復でレゾナックHD大幅高。",
-      "summary_en": "Resonac HD surged significantly on HDD demand recovery."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-04T10:37:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2128664921504444426",
-     "topic": "材料",
-     "stance": "強気",
-     "summary": "HDD需要回復でレゾナックHD大幅高。",
-     "summary_en": "Resonac HD surged significantly on HDD demand recovery."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 1,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "強気",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-04T10:37:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2128664921504444426",
-        "topic": "材料",
-        "stance": "強気",
-        "summary": "HDD需要回復でレゾナックHD大幅高。",
-        "summary_en": "Resonac HD surged significantly on HDD demand recovery."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-04T10:37:00+09:00"
   },
   {
    "ticker": "4063",
@@ -33887,7 +33862,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     }
    },
    "last_post_at": "2026-10-13T09:15:31+09:00"
@@ -34092,138 +34067,6 @@
    "last_post_at": "2026-10-22T13:01:38+09:00"
   },
   {
-   "ticker": "4476",
-   "company": "AI CROSS",
-   "company_en": "AI CROSS Inc.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 2,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "材料",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "kenmokenmo",
-     "display_name": "kenmo@湘南投資勉強会",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "その他",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "kenmokenmo",
-      "display_name": "kenmo@湘南投資勉強会",
-      "post_created_at": "2026-12-02T15:43:00+09:00",
-      "source_url": "https://x.com/kenmokenmo/status/2128017173289550206",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "AI CROSS(4476)のIR説明会開催を告知",
-      "summary_en": "Announced the holding of an IR briefing by AI CROSS (4476)."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "kenmokenmo",
-     "display_name": "kenmo@湘南投資勉強会",
-     "post_created_at": "2026-12-02T15:43:00+09:00",
-     "source_url": "https://x.com/kenmokenmo/status/2128017173289550206",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "AI CROSS(4476)のIR説明会開催を告知",
-     "summary_en": "Announced the holding of an IR briefing by AI CROSS (4476)."
-    },
-    {
-     "handle": "kenmokenmo",
-     "display_name": "kenmo@湘南投資勉強会",
-     "post_created_at": "2026-11-28T10:37:03+09:00",
-     "source_url": "https://x.com/kenmokenmo/status/2126490521485160698",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "ログミーIRセミナー後半登壇のお知らせ。個別企業のIRイベント言及。",
-     "summary_en": "Notice regarding speaking in the second half of the Logmi IR seminar; mentions an individual company's IR event."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      },
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kenmokenmo",
-       "display_name": "kenmo@湘南投資勉強会",
-       "stance": "中立",
-       "post_count": 2,
-       "topics": [
-        "その他",
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "kenmokenmo",
-        "display_name": "kenmo@湘南投資勉強会",
-        "post_created_at": "2026-12-02T15:43:00+09:00",
-        "source_url": "https://x.com/kenmokenmo/status/2128017173289550206",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "AI CROSS(4476)のIR説明会開催を告知",
-        "summary_en": "Announced the holding of an IR briefing by AI CROSS (4476)."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-02T15:43:00+09:00"
-  },
-  {
    "ticker": "4478",
    "company": "フリー",
    "company_en": "freee K.K.",
@@ -34333,11 +34176,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -34592,11 +34435,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -36139,7 +35982,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -36147,7 +35990,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -36256,11 +36099,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -39323,11 +39166,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -39417,11 +39260,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       }
      ],
@@ -40016,7 +39859,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
@@ -40024,7 +39867,7 @@
      "investor_count": 1
     },
     {
-     "topic": "バリュエーション",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -42360,7 +42203,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -42368,7 +42211,7 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -42469,11 +42312,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "業績",
        "investor_count": 1
       },
       {
-       "topic": "業績",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -43238,11 +43081,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "配当",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "配当",
      "investor_count": 1
     }
    ],
@@ -43713,11 +43556,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -44024,11 +43867,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -44771,7 +44614,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -45067,7 +44910,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -46315,7 +46158,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 1,
      "bullish_count": 1,
      "bearish_count": 0,
      "neutral_count": 0,
@@ -46331,7 +46174,7 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "強気",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "配当"
        ],
@@ -46347,7 +46190,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     }
    },
    "last_post_at": "2026-11-16T10:13:29+09:00"
@@ -46773,11 +46616,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "配当",
      "investor_count": 1
     },
     {
-     "topic": "配当",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -47275,7 +47118,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     }
    },
    "last_post_at": "2026-10-13T16:08:00+09:00"
@@ -47502,11 +47345,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -48204,11 +48047,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "優待",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "優待",
      "investor_count": 1
     }
    ],
@@ -49234,7 +49077,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -49242,7 +49085,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -49343,11 +49186,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -50515,11 +50358,11 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -51283,6 +51126,118 @@
     }
    },
    "last_post_at": "2026-11-10T15:36:00+09:00"
+  },
+  {
+   "ticker": "7793",
+   "company": "イメージ・マジック",
+   "company_en": "Image Magic Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-05T10:44:53+09:00",
+      "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
+      "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-05T10:44:53+09:00",
+     "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
+     "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-05T10:44:53+09:00",
+        "source_url": "https://x.com/noatake1127/status/2129029209779814692",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "IRセミナーでイメージ・マジックが登壇企業として言及。",
+        "summary_en": "Mentioned Image Magic as a participating company at the IR seminar."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-05T10:44:53+09:00"
   },
   {
    "ticker": "7803",
@@ -55246,11 +55201,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -55955,11 +55910,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -57351,7 +57306,7 @@
   {
    "handle": "kenmokenmo",
    "display_name": "kenmo@湘南投資勉強会",
-   "post_count": 88,
+   "post_count": 89,
    "ticker_count": 50
   },
   {
@@ -57375,14 +57330,14 @@
   {
    "handle": "19830128to",
    "display_name": "某哲也",
-   "post_count": 54,
-   "ticker_count": 53
+   "post_count": 55,
+   "ticker_count": 54
   },
   {
    "handle": "daiboucho",
    "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-   "post_count": 44,
-   "ticker_count": 29
+   "post_count": 46,
+   "ticker_count": 31
   },
   {
    "handle": "hiro_tyun",
@@ -57452,8 +57407,8 @@
     "company": "キオクシアホールディングス",
     "company_en": "Kioxia Holdings Corporation",
     "window": "7d",
-    "mention_count": 5,
-    "prev_mention_count": 6,
+    "mention_count": 4,
+    "prev_mention_count": 7,
     "bullish_count": 1,
     "bearish_count": 1
    },
@@ -57508,16 +57463,6 @@
     "bearish_count": 0
    },
    {
-    "ticker": "6072",
-    "company": "ERTH Group",
-    "company_en": "ERTH Group Co., Ltd.",
-    "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 4,
-    "bullish_count": 0,
-    "bearish_count": 0
-   },
-   {
     "ticker": "7134",
     "company": "アップガレージグループ",
     "company_en": "UP GARAGE GROUP Co., Ltd.",
@@ -57544,16 +57489,6 @@
     "company": "タイミー",
     "company_en": "Timee, Inc.",
     "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 1,
-    "bearish_count": 0
-   },
-   {
-    "ticker": "215A",
-    "company": "タイミー",
-    "company_en": "Timee, Inc.",
-    "window": "24h",
     "mention_count": 2,
     "prev_mention_count": 0,
     "bullish_count": 1,
@@ -57626,8 +57561,8 @@
     "company": "キオクシアホールディングス",
     "company_en": "Kioxia Holdings Corporation",
     "window": "7d",
-    "mention_count": 5,
-    "prev_mention_count": 6,
+    "mention_count": 4,
+    "prev_mention_count": 7,
     "bullish_count": 1,
     "bearish_count": 1
    }
@@ -57636,65 +57571,41 @@
  "topics_by_window": {
   "24h": [
    {
-    "topic": "売買",
-    "ticker_count": 5,
-    "tickers": [
-     "215A",
-     "4498",
-     "558A",
-     "6145",
-     "6920"
-    ]
-   },
-   {
-    "topic": "その他",
-    "ticker_count": 4,
-    "tickers": [
-     "215A",
-     "4937",
-     "7119",
-     "7811"
-    ]
-   },
-   {
-    "topic": "決算",
-    "ticker_count": 3,
-    "tickers": [
-     "2991",
-     "5032",
-     "5132"
-    ]
-   },
-   {
-    "topic": "業績",
-    "ticker_count": 1,
-    "tickers": [
-     "215A"
-    ]
-   },
-   {
     "topic": "需給",
     "ticker_count": 1,
     "tickers": [
-     "9984"
+     "4004"
     ]
    },
    {
     "topic": "材料",
     "ticker_count": 1,
     "tickers": [
-     "4755"
+     "4476"
+    ]
+   },
+   {
+    "topic": "配当",
+    "ticker_count": 1,
+    "tickers": [
+     "646A"
+    ]
+   },
+   {
+    "topic": "その他",
+    "ticker_count": 1,
+    "tickers": [
+     "7818"
     ]
    }
   ],
   "7d": [
    {
     "topic": "その他",
-    "ticker_count": 35,
+    "ticker_count": 32,
     "tickers": [
      "2120",
      "215A",
-     "2183",
      "285A",
      "2882",
      "2914",
@@ -57717,16 +57628,14 @@
      "6501",
      "652A",
      "7119",
-     "7120",
      "7134",
      "7191",
      "7199",
      "7781",
      "7792",
-     "7793",
      "7811",
-     "9449",
-     "9564"
+     "7818",
+     "9449"
     ]
    },
    {
@@ -57737,6 +57646,7 @@
      "2120",
      "285A",
      "3350",
+     "4476",
      "4587",
      "4755",
      "4967",
@@ -57744,7 +57654,6 @@
      "673A",
      "6954",
      "7134",
-     "7267",
      "9501",
      "9564",
      "9621"
@@ -57780,11 +57689,12 @@
    },
    {
     "topic": "需給",
-    "ticker_count": 4,
+    "ticker_count": 5,
     "tickers": [
      "176A",
      "2160",
      "285A",
+     "4004",
      "9984"
     ]
    },
@@ -57816,8 +57726,9 @@
    },
    {
     "topic": "配当",
-    "ticker_count": 1,
+    "ticker_count": 2,
     "tickers": [
+     "646A",
      "7177"
     ]
    }
@@ -57825,7 +57736,7 @@
   "30d": [
    {
     "topic": "その他",
-    "ticker_count": 85,
+    "ticker_count": 86,
     "tickers": [
      "138A",
      "1429",
@@ -57902,6 +57813,7 @@
      "7792",
      "7793",
      "7811",
+     "7818",
      "8031",
      "8628",
      "8894",
@@ -57916,7 +57828,7 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 55,
+    "ticker_count": 54,
     "tickers": [
      "1419",
      "142A",
@@ -57937,7 +57849,6 @@
      "4174",
      "4260",
      "4476",
-     "4493",
      "4502",
      "4528",
      "4575",
@@ -57977,14 +57888,13 @@
    },
    {
     "topic": "売買",
-    "ticker_count": 29,
+    "ticker_count": 28,
     "tickers": [
      "138A",
      "215A",
      "2160",
      "285A",
      "2914",
-     "341A",
      "3496",
      "3672",
      "4258",
@@ -58012,7 +57922,7 @@
    },
    {
     "topic": "需給",
-    "ticker_count": 21,
+    "ticker_count": 22,
     "tickers": [
      "176A",
      "1960",
@@ -58020,6 +57930,7 @@
      "285A",
      "3350",
      "3496",
+     "4004",
      "4062",
      "5706",
      "5711",
@@ -58111,12 +58022,11 @@
    },
    {
     "topic": "決算",
-    "ticker_count": 14,
+    "ticker_count": 13,
     "tickers": [
      "285A",
      "2991",
      "341A",
-     "3496",
      "5032",
      "5132",
      "5142",
@@ -58131,12 +58041,13 @@
    },
    {
     "topic": "配当",
-    "ticker_count": 8,
+    "ticker_count": 9,
     "tickers": [
      "285A",
      "2914",
      "4452",
      "641A",
+     "646A",
      "6794",
      "6890",
      "7177",
