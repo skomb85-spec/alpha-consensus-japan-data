@@ -1,11 +1,11 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-23T14:44:28+09:00",
+ "generated_at": "2026-12-23T22:31:09+09:00",
  "translation": {
   "summary_en_count": 1211,
-  "summary_total": 1346,
+  "summary_total": 1352,
   "company_en_count": 475,
-  "company_total": 514,
+  "company_total": 515,
   "engine": "gemini-flash-latest",
   "machine_translated": true
  },
@@ -22,8 +22,8 @@
   "判定不能"
  ],
  "data_quality": {
-  "rows_input": 1514,
-  "rows_used": 1346,
+  "rows_input": 1520,
+  "rows_used": 1352,
   "rows_rejected": 168,
   "rejected_reasons": {
    "tickerが日本株コード形式でない/空": 168
@@ -60,15 +60,15 @@
      "investor_count": 7
     },
     {
-     "topic": "配当",
-     "investor_count": 4
-    },
-    {
      "topic": "バリュエーション",
      "investor_count": 4
     },
     {
      "topic": "決算",
+     "investor_count": 4
+    },
+    {
+     "topic": "配当",
      "investor_count": 4
     },
     {
@@ -478,11 +478,11 @@
        "investor_count": 2
       },
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -762,335 +762,6 @@
     }
    },
    "last_post_at": "2026-12-22T09:20:04+09:00"
-  },
-  {
-   "ticker": "6594",
-   "company": "ニデック",
-   "company_en": "NIDEC CORPORATION",
-   "company_en_source": "machine",
-   "mention_count": 5,
-   "post_count": 20,
-   "bullish_count": 1,
-   "bearish_count": 0,
-   "neutral_count": 2,
-   "unknown_count": 2,
-   "topics": [
-    {
-     "topic": "材料",
-     "investor_count": 3
-    },
-    {
-     "topic": "売買",
-     "investor_count": 2
-    },
-    {
-     "topic": "その他",
-     "investor_count": 2
-    },
-    {
-     "topic": "優待",
-     "investor_count": 1
-    },
-    {
-     "topic": "決算",
-     "investor_count": 1
-    },
-    {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
-     "topic": "需給",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "stance": "中立",
-     "post_count": 7,
-     "topics": [
-      "売買",
-      "材料",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "abc87791035",
-      "display_name": "ABCトレーダー",
-      "post_created_at": "2026-12-22T12:48:07+09:00",
-      "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
-      "topic": "需給",
-      "stance": "中立",
-      "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 7,
-     "topics": [
-      "材料",
-      "業績",
-      "決算"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-16T16:46:32+09:00",
-      "source_url": "https://x.com/noatake1127/status/2133106486503202919",
-      "topic": "決算",
-      "stance": "中立",
-      "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "stance": "強気",
-     "post_count": 4,
-     "topics": [
-      "優待",
-      "売買",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "yuutaihiroto",
-      "display_name": "桐谷広人・桐谷さん【公式】",
-      "post_created_at": "2026-10-28T14:04:00+09:00",
-      "source_url": "https://x.com/yuutaihiroto/status/2115308615318004180",
-      "topic": "売買",
-      "stance": "強気",
-      "summary": "ニデックの安値更新に対し、1800円台・1700円台でナンピン買いを実施。安く買えることを喜んでいる。",
-      "summary_en": "Implemented averaging down in the ¥1,800 range and ¥1,700 range against Nidec setting new lows, pleased at being able to buy cheaply."
-     }
-    },
-    {
-     "handle": "daiboucho",
-     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "daiboucho",
-      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-      "post_created_at": "2026-10-01T11:02:00+09:00",
-      "source_url": "https://x.com/DAIBOUCHO/status/2105478322016883179",
-      "topic": "その他",
-      "stance": "判定不能",
-      "summary": "さわかみ投信の運用質問としてニデックの今後方針を挙げている。本人の強弱見通しは示していない。",
-      "summary_en": "The post cites Nidec's future policy as an investment management question for Sawakami Asset Management, without showing the poster's own bullish or bearish outlook."
-     }
-    },
-    {
-     "handle": "cadillac600",
-     "display_name": "むらやん/村上直樹",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "cadillac600",
-      "display_name": "むらやん/村上直樹",
-      "post_created_at": "2026-09-28T16:11:00+09:00",
-      "source_url": "https://x.com/cadillac600/status/2104469115343982735",
-      "topic": "その他",
-      "stance": "判定不能",
-      "summary": "ニデック（電産）の永守氏をAAに例えた投稿で、投資判断や業績見通しは示されていない。",
-      "summary_en": "A post comparing Mr. Nagamori of Nidec (Densan) to ASCII art, with no investment judgment or earnings outlook provided."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "post_created_at": "2026-12-22T12:48:07+09:00",
-     "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-16T16:46:32+09:00",
-     "source_url": "https://x.com/noatake1127/status/2133106486503202919",
-     "topic": "決算",
-     "stance": "中立",
-     "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
-     "summary_en": null
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "post_created_at": "2026-10-28T14:04:00+09:00",
-     "source_url": "https://x.com/yuutaihiroto/status/2115308615318004180",
-     "topic": "売買",
-     "stance": "強気",
-     "summary": "ニデックの安値更新に対し、1800円台・1700円台でナンピン買いを実施。安く買えることを喜んでいる。",
-     "summary_en": "Implemented averaging down in the ¥1,800 range and ¥1,700 range against Nidec setting new lows, pleased at being able to buy cheaply."
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "post_created_at": "2026-10-26T07:26:08+09:00",
-     "source_url": "https://x.com/yuutaihiroto/status/2114483675773739219",
-     "topic": "売買",
-     "stance": "強気",
-     "summary": "ニデックの株価上昇を望む発言。蒲郡訪問に絡めて言及。",
-     "summary_en": "Statement hoping for a rise in Nidec's stock price, mentioned in connection with a visit to Gamagori."
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "post_created_at": "2026-10-14T14:30:27+09:00",
-     "source_url": "https://x.com/yuutaihiroto/status/2110241804436353393",
-     "topic": "優待",
-     "stance": "中立",
-     "summary": "ニデックを株主優待目的で保有していることを言及。",
-     "summary_en": "Mentions holding Nidec for the purpose of shareholder benefits."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
-     "mention_count": 2,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 2,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      },
-      {
-       "topic": "需給",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "abc87791035",
-       "display_name": "ABCトレーダー",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "abc87791035",
-        "display_name": "ABCトレーダー",
-        "post_created_at": "2026-12-22T12:48:07+09:00",
-        "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
-        "topic": "需給",
-        "stance": "中立",
-        "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
-        "summary_en": null
-       }
-      },
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-16T16:46:32+09:00",
-        "source_url": "https://x.com/noatake1127/status/2133106486503202919",
-        "topic": "決算",
-        "stance": "中立",
-        "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 2,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 2,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "決算",
-       "investor_count": 1
-      },
-      {
-       "topic": "需給",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "abc87791035",
-       "display_name": "ABCトレーダー",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "abc87791035",
-        "display_name": "ABCトレーダー",
-        "post_created_at": "2026-12-22T12:48:07+09:00",
-        "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
-        "topic": "需給",
-        "stance": "中立",
-        "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
-        "summary_en": null
-       }
-      },
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "決算"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-16T16:46:32+09:00",
-        "source_url": "https://x.com/noatake1127/status/2133106486503202919",
-        "topic": "決算",
-        "stance": "中立",
-        "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-22T12:48:07+09:00"
   },
   {
    "ticker": "2160",
@@ -1451,39 +1122,14 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-22T17:08:00+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2135286242317377658",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "スカパーJSAT（9412）のオンライン会社説明会登壇を告知",
-        "summary_en": null
-       }
-      }
-     ],
+     "topics": [],
+     "investors": [],
      "prev_mention_count": 2
     },
     "7d": {
@@ -1626,7 +1272,7 @@
      "investor_count": 5
     },
     {
-     "topic": "配当",
+     "topic": "その他",
      "investor_count": 3
     },
     {
@@ -1638,7 +1284,7 @@
      "investor_count": 3
     },
     {
-     "topic": "その他",
+     "topic": "配当",
      "investor_count": 3
     },
     {
@@ -1883,7 +1529,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -1938,11 +1584,11 @@
        "investor_count": 1
       },
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       },
       {
@@ -2033,6 +1679,312 @@
     }
    },
    "last_post_at": "2026-12-21T17:16:48+09:00"
+  },
+  {
+   "ticker": "6594",
+   "company": "ニデック",
+   "company_en": "NIDEC CORPORATION",
+   "company_en_source": "machine",
+   "mention_count": 5,
+   "post_count": 20,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 2,
+   "unknown_count": 2,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 3
+    },
+    {
+     "topic": "売買",
+     "investor_count": 2
+    },
+    {
+     "topic": "その他",
+     "investor_count": 2
+    },
+    {
+     "topic": "優待",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
+     "investor_count": 1
+    },
+    {
+     "topic": "決算",
+     "investor_count": 1
+    },
+    {
+     "topic": "需給",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "stance": "中立",
+     "post_count": 7,
+     "topics": [
+      "売買",
+      "材料",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "abc87791035",
+      "display_name": "ABCトレーダー",
+      "post_created_at": "2026-12-22T12:48:07+09:00",
+      "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
+      "topic": "需給",
+      "stance": "中立",
+      "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 7,
+     "topics": [
+      "材料",
+      "業績",
+      "決算"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-16T16:46:32+09:00",
+      "source_url": "https://x.com/noatake1127/status/2133106486503202919",
+      "topic": "決算",
+      "stance": "中立",
+      "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "stance": "強気",
+     "post_count": 4,
+     "topics": [
+      "優待",
+      "売買",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "yuutaihiroto",
+      "display_name": "桐谷広人・桐谷さん【公式】",
+      "post_created_at": "2026-10-28T14:04:00+09:00",
+      "source_url": "https://x.com/yuutaihiroto/status/2115308615318004180",
+      "topic": "売買",
+      "stance": "強気",
+      "summary": "ニデックの安値更新に対し、1800円台・1700円台でナンピン買いを実施。安く買えることを喜んでいる。",
+      "summary_en": "Implemented averaging down in the ¥1,800 range and ¥1,700 range against Nidec setting new lows, pleased at being able to buy cheaply."
+     }
+    },
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "daiboucho",
+      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+      "post_created_at": "2026-10-01T11:02:00+09:00",
+      "source_url": "https://x.com/DAIBOUCHO/status/2105478322016883179",
+      "topic": "その他",
+      "stance": "判定不能",
+      "summary": "さわかみ投信の運用質問としてニデックの今後方針を挙げている。本人の強弱見通しは示していない。",
+      "summary_en": "The post cites Nidec's future policy as an investment management question for Sawakami Asset Management, without showing the poster's own bullish or bearish outlook."
+     }
+    },
+    {
+     "handle": "cadillac600",
+     "display_name": "むらやん/村上直樹",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "cadillac600",
+      "display_name": "むらやん/村上直樹",
+      "post_created_at": "2026-09-28T16:11:00+09:00",
+      "source_url": "https://x.com/cadillac600/status/2104469115343982735",
+      "topic": "その他",
+      "stance": "判定不能",
+      "summary": "ニデック（電産）の永守氏をAAに例えた投稿で、投資判断や業績見通しは示されていない。",
+      "summary_en": "A post comparing Mr. Nagamori of Nidec (Densan) to ASCII art, with no investment judgment or earnings outlook provided."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "post_created_at": "2026-12-22T12:48:07+09:00",
+     "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-16T16:46:32+09:00",
+     "source_url": "https://x.com/noatake1127/status/2133106486503202919",
+     "topic": "決算",
+     "stance": "中立",
+     "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
+     "summary_en": null
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "post_created_at": "2026-10-28T14:04:00+09:00",
+     "source_url": "https://x.com/yuutaihiroto/status/2115308615318004180",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "ニデックの安値更新に対し、1800円台・1700円台でナンピン買いを実施。安く買えることを喜んでいる。",
+     "summary_en": "Implemented averaging down in the ¥1,800 range and ¥1,700 range against Nidec setting new lows, pleased at being able to buy cheaply."
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "post_created_at": "2026-10-26T07:26:08+09:00",
+     "source_url": "https://x.com/yuutaihiroto/status/2114483675773739219",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "ニデックの株価上昇を望む発言。蒲郡訪問に絡めて言及。",
+     "summary_en": "Statement hoping for a rise in Nidec's stock price, mentioned in connection with a visit to Gamagori."
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "post_created_at": "2026-10-14T14:30:27+09:00",
+     "source_url": "https://x.com/yuutaihiroto/status/2110241804436353393",
+     "topic": "優待",
+     "stance": "中立",
+     "summary": "ニデックを株主優待目的で保有していることを言及。",
+     "summary_en": "Mentions holding Nidec for the purpose of shareholder benefits."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "abc87791035",
+       "display_name": "ABCトレーダー",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "abc87791035",
+        "display_name": "ABCトレーダー",
+        "post_created_at": "2026-12-22T12:48:07+09:00",
+        "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 2,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "決算",
+       "investor_count": 1
+      },
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "abc87791035",
+       "display_name": "ABCトレーダー",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "abc87791035",
+        "display_name": "ABCトレーダー",
+        "post_created_at": "2026-12-22T12:48:07+09:00",
+        "source_url": "https://x.com/ABC87791035/status/2135220815650341082",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "ニデックのジリ高を報告し、機関投資家よりアクティビスト中心の動きと指摘。",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "決算"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-16T16:46:32+09:00",
+        "source_url": "https://x.com/noatake1127/status/2133106486503202919",
+        "topic": "決算",
+        "stance": "中立",
+        "summary": "監査法人が中間連結財務諸表の適正性について判断を示さなかったと報告。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-22T12:48:07+09:00"
   },
   {
    "ticker": "558A",
@@ -2568,11 +2520,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       },
       {
@@ -2867,11 +2819,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
@@ -4057,7 +4009,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -4065,7 +4017,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -4178,11 +4130,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
+       "topic": "バリュエーション",
        "investor_count": 1
       },
       {
-       "topic": "バリュエーション",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -4223,11 +4175,11 @@
        "investor_count": 1
       },
       {
-       "topic": "業績",
+       "topic": "バリュエーション",
        "investor_count": 1
       },
       {
-       "topic": "バリュエーション",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -4458,12 +4410,501 @@
    "last_post_at": "2026-12-20T14:07:25+09:00"
   },
   {
+   "ticker": "7203",
+   "company": "トヨタ自動車",
+   "company_en": "Toyota Motor Corporation",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 5,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 2
+    },
+    {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "売買",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-23T17:24:33+09:00",
+      "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEないよ",
+     "stance": "強気",
+     "post_count": 4,
+     "topics": [
+      "その他",
+      "売買",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "kabu_st0ck",
+      "display_name": "ちょる子🐣LINEないよ",
+      "post_created_at": "2026-11-25T09:23:00+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
+      "topic": "その他",
+      "stance": "強気",
+      "summary": "トヨタをすごいとコメント",
+      "summary_en": "Comments that Toyota is amazing."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-23T17:24:33+09:00",
+     "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+     "summary_en": null
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEないよ",
+     "post_created_at": "2026-11-25T09:23:00+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
+     "topic": "その他",
+     "stance": "強気",
+     "summary": "トヨタをすごいとコメント",
+     "summary_en": "Comments that Toyota is amazing."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEないよ",
+     "post_created_at": "2026-11-14T14:02:00+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2121468691162574964",
+     "topic": "材料",
+     "stance": "判定不能",
+     "summary": "トヨタの減産情報が出て損失したとの過去の体験談。",
+     "summary_en": "A past personal account of incurring losses when news of Toyota's production cuts came out."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEやっていません",
+     "post_created_at": "2026-10-11T08:23:01+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2109062172395671850",
+     "topic": "売買",
+     "stance": "判定不能",
+     "summary": "コモンズ投信・渋澤健会長のトヨタ株売却理由に関するインタビューを共有",
+     "summary_en": "Shared an interview regarding Chairman Ken Shibusawa of Commons Asset Management's reasons for selling Toyota shares."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子",
+     "post_created_at": "2026-10-09T08:17:51+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2108336097147375906",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "第三者の購入例としてトヨタを優良銘柄と列挙。本人の売買見通しではないため中立。",
+     "summary_en": "Listed Toyota as a blue-chip stock example of a third party's purchase; neutral because it is not their own trading outlook."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 2,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "kabu_st0ck",
+       "display_name": "ちょる子🐣LINEないよ",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "その他"
+       ],
+       "latest_post": {
+        "handle": "kabu_st0ck",
+        "display_name": "ちょる子🐣LINEないよ",
+        "post_created_at": "2026-11-25T09:23:00+09:00",
+        "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
+        "topic": "その他",
+        "stance": "強気",
+        "summary": "トヨタをすごいとコメント",
+        "summary_en": "Comments that Toyota is amazing."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-23T17:24:33+09:00"
+  },
+  {
+   "ticker": "7267",
+   "company": "ホンダ",
+   "company_en": "Honda Motor Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 4,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 2,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 2
+    },
+    {
+     "topic": "業績",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "材料",
+      "業績"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-23T17:24:33+09:00",
+      "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "abc87791035",
+      "display_name": "ABCトレーダー",
+      "post_created_at": "2026-12-05T12:18:15+09:00",
+      "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "ホンダの新社長人事に関するニュースを共有。",
+      "summary_en": "Shared news regarding Honda's new president appointment."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-23T17:24:33+09:00",
+     "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-15T15:42:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2132727879142379879",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "ホンダが防衛装備品としてのホンダジェット納入を辞退。中国の反発によるレアアース調達懸念が理由。",
+     "summary_en": null
+    },
+    {
+     "handle": "abc87791035",
+     "display_name": "ABCトレーダー",
+     "post_created_at": "2026-12-05T12:18:15+09:00",
+     "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "ホンダの新社長人事に関するニュースを共有。",
+     "summary_en": "Shared news regarding Honda's new president appointment."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-11-10T16:15:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2120052813959151811",
+     "topic": "業績",
+     "stance": "中立",
+     "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 3,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 2,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 2
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "abc87791035",
+       "display_name": "ABCトレーダー",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "abc87791035",
+        "display_name": "ABCトレーダー",
+        "post_created_at": "2026-12-05T12:18:15+09:00",
+        "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "ホンダの新社長人事に関するニュースを共有。",
+        "summary_en": "Shared news regarding Honda's new president appointment."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-23T17:24:33+09:00"
+  },
+  {
    "ticker": "7793",
    "company": "イメージ・マジック",
    "company_en": "Image Magic Co., Ltd.",
    "company_en_source": "machine",
    "mention_count": 2,
-   "post_count": 2,
+   "post_count": 3,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 2,
@@ -4471,7 +4912,7 @@
    "topics": [
     {
      "topic": "その他",
-     "investor_count": 1
+     "investor_count": 2
     },
     {
      "topic": "材料",
@@ -4483,18 +4924,19 @@
      "handle": "kabu_st0ck",
      "display_name": "ちょる子（冬休み）🐣LINEしません",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
+      "その他",
       "材料"
      ],
      "latest_post": {
       "handle": "kabu_st0ck",
       "display_name": "ちょる子（冬休み）🐣LINEしません",
-      "post_created_at": "2026-12-23T07:40:25+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2135505768778756550",
-      "topic": "材料",
+      "post_created_at": "2026-12-23T17:35:44+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2135655582724178279",
+      "topic": "その他",
       "stance": "中立",
-      "summary": "マネックス証券でのオンライン会社説明会参加を告知",
+      "summary": "イメージ・マジックの個人投資家向けオンライン会社説明会参加告知",
       "summary_en": null
      }
     },
@@ -4522,6 +4964,16 @@
     {
      "handle": "kabu_st0ck",
      "display_name": "ちょる子（冬休み）🐣LINEしません",
+     "post_created_at": "2026-12-23T17:35:44+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2135655582724178279",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "イメージ・マジックの個人投資家向けオンライン会社説明会参加告知",
+     "summary_en": null
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子（冬休み）🐣LINEしません",
      "post_created_at": "2026-12-23T07:40:25+09:00",
      "source_url": "https://x.com/kabu_st0ck/status/2135505768778756550",
      "topic": "材料",
@@ -4543,82 +4995,10 @@
    "windows": {
     "24h": {
      "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-23T07:40:25+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2135505768778756550",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "マネックス証券でのオンライン会社説明会参加を告知",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子（冬休み）🐣LINEしません",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-23T07:40:25+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2135505768778756550",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "マネックス証券でのオンライン会社説明会参加を告知",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 2,
      "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 2,
+     "neutral_count": 1,
      "unknown_count": 0,
      "topics": [
       {
@@ -4635,18 +5015,101 @@
        "handle": "kabu_st0ck",
        "display_name": "ちょる子（冬休み）🐣LINEしません",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
+        "その他",
         "材料"
        ],
        "latest_post": {
         "handle": "kabu_st0ck",
         "display_name": "ちょる子（冬休み）🐣LINEしません",
-        "post_created_at": "2026-12-23T07:40:25+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2135505768778756550",
-        "topic": "材料",
+        "post_created_at": "2026-12-23T17:35:44+09:00",
+        "source_url": "https://x.com/kabu_st0ck/status/2135655582724178279",
+        "topic": "その他",
         "stance": "中立",
-        "summary": "マネックス証券でのオンライン会社説明会参加を告知",
+        "summary": "イメージ・マジックの個人投資家向けオンライン会社説明会参加告知",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 1
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "kabu_st0ck",
+       "display_name": "ちょる子（冬休み）🐣LINEしません",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "その他",
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kabu_st0ck",
+        "display_name": "ちょる子（冬休み）🐣LINEしません",
+        "post_created_at": "2026-12-23T17:35:44+09:00",
+        "source_url": "https://x.com/kabu_st0ck/status/2135655582724178279",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "イメージ・マジックの個人投資家向けオンライン会社説明会参加告知",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 3,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 2,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "その他",
+       "investor_count": 2
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "kabu_st0ck",
+       "display_name": "ちょる子（冬休み）🐣LINEしません",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "その他",
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "kabu_st0ck",
+        "display_name": "ちょる子（冬休み）🐣LINEしません",
+        "post_created_at": "2026-12-23T17:35:44+09:00",
+        "source_url": "https://x.com/kabu_st0ck/status/2135655582724178279",
+        "topic": "その他",
+        "stance": "中立",
+        "summary": "イメージ・マジックの個人投資家向けオンライン会社説明会参加告知",
         "summary_en": null
        }
       },
@@ -4673,7 +5136,7 @@
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2026-12-23T07:40:25+09:00"
+   "last_post_at": "2026-12-23T17:35:44+09:00"
   },
   {
    "ticker": "8031",
@@ -5016,6 +5479,201 @@
    "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
+   "ticker": "8411",
+   "company": "みずほフィナンシャルグループ",
+   "company_en": "Mizuho Financial Group, Inc.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 2,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-23T17:13:22+09:00",
+      "source_url": "https://x.com/noatake1127/status/2135649954903593467",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "みずほFGが企業買収資金向けファンド立ち上げのニュース共有",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEやっていません",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "kabu_st0ck",
+      "display_name": "ちょる子🐣LINEやっていません",
+      "post_created_at": "2026-10-09T15:10:00+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2108439940426256858",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "みずほFGに関する日経記事の共有。本人の売買見通しは示していない。",
+      "summary_en": "Shared a Nikkei article regarding Mizuho FG; does not indicate personal trading outlook."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-23T17:13:22+09:00",
+     "source_url": "https://x.com/noatake1127/status/2135649954903593467",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "みずほFGが企業買収資金向けファンド立ち上げのニュース共有",
+     "summary_en": null
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEやっていません",
+     "post_created_at": "2026-10-09T15:10:00+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2108439940426256858",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "みずほFGに関する日経記事の共有。本人の売買見通しは示していない。",
+     "summary_en": "Shared a Nikkei article regarding Mizuho FG; does not indicate personal trading outlook."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:13:22+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135649954903593467",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "みずほFGが企業買収資金向けファンド立ち上げのニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:13:22+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135649954903593467",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "みずほFGが企業買収資金向けファンド立ち上げのニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:13:22+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135649954903593467",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "みずほFGが企業買収資金向けファンド立ち上げのニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-23T17:13:22+09:00"
+  },
+  {
    "ticker": "1301",
    "company": "極洋",
    "company_en": "Kyokuyo Co., Ltd.",
@@ -5028,11 +5686,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "バリュエーション",
      "investor_count": 1
     }
    ],
@@ -5424,7 +6082,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5808,15 +6466,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -5905,15 +6563,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "売買",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -5951,15 +6609,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "売買",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -5997,15 +6655,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "売買",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -6264,7 +6922,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6403,39 +7061,14 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
-     "bearish_count": 1,
+     "bearish_count": 0,
      "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-22T15:30:15+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2135261615381684387",
-        "topic": "売買",
-        "stance": "弱気",
-        "summary": "菊池を売却（OUT）したと報告",
-        "summary_en": null
-       }
-      }
-     ],
+     "topics": [],
+     "investors": [],
      "prev_mention_count": 1
     },
     "7d": {
@@ -7577,7 +8210,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -7667,15 +8300,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -7806,15 +8439,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "その他",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -7845,6 +8478,168 @@
     }
    },
    "last_post_at": "2026-12-19T14:44:40+09:00"
+  },
+  {
+   "ticker": "5957",
+   "company": "日東精工",
+   "company_en": null,
+   "company_en_source": null,
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "nekonorintan",
+      "display_name": "りんたん",
+      "post_created_at": "2026-12-23T15:31:00+09:00",
+      "source_url": "https://x.com/nekonorintan/status/2135624334056329219",
+      "topic": "売買",
+      "stance": "中立",
+      "summary": "大引け後に日東精工を売却したことを報告。INなし。投資論点のある売買記録。",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "post_created_at": "2026-12-23T15:31:00+09:00",
+     "source_url": "https://x.com/nekonorintan/status/2135624334056329219",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "大引け後に日東精工を売却したことを報告。INなし。投資論点のある売買記録。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-23T15:31:00+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2135624334056329219",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "大引け後に日東精工を売却したことを報告。INなし。投資論点のある売買記録。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-23T15:31:00+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2135624334056329219",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "大引け後に日東精工を売却したことを報告。INなし。投資論点のある売買記録。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-23T15:31:00+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2135624334056329219",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "大引け後に日東精工を売却したことを報告。INなし。投資論点のある売買記録。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-23T15:31:00+09:00"
   },
   {
    "ticker": "6159",
@@ -8309,40 +9104,15 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "優待",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "yuutaihiroto",
-       "display_name": "桐谷広人・桐谷さん【公式】",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "優待"
-       ],
-       "latest_post": {
-        "handle": "yuutaihiroto",
-        "display_name": "桐谷広人・桐谷さん【公式】",
-        "post_created_at": "2026-12-22T17:57:00+09:00",
-        "source_url": "https://x.com/yuutaihiroto/status/2135298784498532503",
-        "topic": "優待",
-        "stance": "中立",
-        "summary": "共和コーポレーションの記念優待を受領。過去に1500円で購入し株価低迷後2分割、4960円まで暴騰した経験を共有。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 1,
@@ -8764,6 +9534,183 @@
    "last_post_at": "2026-12-18T16:09:36+09:00"
   },
   {
+   "ticker": "7201",
+   "company": "日産自動車",
+   "company_en": "Nissan Motor Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 2,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "需給",
+     "investor_count": 1
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "材料",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-23T17:24:33+09:00",
+      "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-23T17:24:33+09:00",
+     "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-11-12T07:16:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2120641743272149301",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "MSCI11月入替で日本株は採用なし、ANAHD・大東建託・阪急阪神HD・日本ビルファンド・日産が除外。ほぼ予定通りとの報告。",
+     "summary_en": "Report that in the November MSCI rebalance, no Japanese stocks were added, and ANA HD, Daito Trust Construction, Hankyu Hanshin HD, Nippon Building Fund, and Nissan were excluded, which was almost as expected."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-23T17:24:33+09:00",
+        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-23T17:24:33+09:00"
+  },
+  {
    "ticker": "7218",
    "company": "田中精密工業",
    "company_en": null,
@@ -8974,7 +9921,7 @@
     },
     "7d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 1,
      "neutral_count": 0,
@@ -8990,7 +9937,7 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "弱気",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "材料"
        ],
@@ -9006,7 +9953,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "30d": {
      "mention_count": 1,
@@ -10206,15 +11153,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -10329,7 +11276,7 @@
        }
       }
      ],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -10340,15 +11287,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "その他",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -10379,143 +11326,6 @@
     }
    },
    "last_post_at": "2026-12-21T11:26:00+09:00"
-  },
-  {
-   "ticker": "9640",
-   "company": "セゾンテクノロジー",
-   "company_en": null,
-   "company_en_source": null,
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "売買",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "nekonorintan",
-     "display_name": "りんたん",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "売買"
-     ],
-     "latest_post": {
-      "handle": "nekonorintan",
-      "display_name": "りんたん",
-      "post_created_at": "2026-12-16T15:33:50+09:00",
-      "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
-      "topic": "売買",
-      "stance": "中立",
-      "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
-      "summary_en": null
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "nekonorintan",
-     "display_name": "りんたん",
-     "post_created_at": "2026-12-16T15:33:50+09:00",
-     "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
-     "summary_en": null
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-16T15:33:50+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nekonorintan",
-       "display_name": "りんたん",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "nekonorintan",
-        "display_name": "りんたん",
-        "post_created_at": "2026-12-16T15:33:50+09:00",
-        "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-16T15:33:50+09:00"
   },
   {
    "ticker": "9984",
@@ -11012,11 +11822,11 @@
      "investor_count": 3
     },
     {
-     "topic": "業績",
+     "topic": "優待",
      "investor_count": 1
     },
     {
-     "topic": "優待",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -11255,7 +12065,7 @@
     },
     "30d": {
      "mention_count": 6,
-     "post_count": 10,
+     "post_count": 9,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 6,
@@ -11270,11 +12080,11 @@
        "investor_count": 2
       },
       {
-       "topic": "業績",
+       "topic": "優待",
        "investor_count": 1
       },
       {
-       "topic": "優待",
+       "topic": "業績",
        "investor_count": 1
       },
       {
@@ -11364,7 +12174,7 @@
        "handle": "imuvill",
        "display_name": "井村俊哉 | ERTH Group | 🇯🇵和製バークシャー宣言",
        "stance": "中立",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "材料"
        ],
@@ -11721,11 +12531,11 @@
      "investor_count": 4
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
@@ -11922,11 +12732,11 @@
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "需給",
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -11979,11 +12789,11 @@
      "investor_count": 3
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
@@ -12202,11 +13012,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "材料",
      "investor_count": 3
     },
     {
-     "topic": "材料",
+     "topic": "売買",
      "investor_count": 3
     },
     {
@@ -13870,15 +14680,15 @@
      "investor_count": 2
     },
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "業績",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -14824,11 +15634,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -15350,11 +16160,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -16005,7 +16815,7 @@
      "investor_count": 2
     },
     {
-     "topic": "決算",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -16013,7 +16823,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -16148,11 +16958,11 @@
        "investor_count": 2
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -16851,7 +17661,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -16859,7 +17669,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -17036,11 +17846,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -17173,11 +17983,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -17763,11 +18573,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
@@ -18379,10 +19189,6 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
@@ -18392,6 +19198,10 @@
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
@@ -18569,11 +19379,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 2
     }
    ],
@@ -18725,11 +19535,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -18885,11 +19695,11 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -19163,11 +19973,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -19300,11 +20110,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -19789,11 +20599,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -20401,11 +21211,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -20776,11 +21586,11 @@
      "investor_count": 2
     },
     {
-     "topic": "決算",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -20963,181 +21773,6 @@
     }
    },
    "last_post_at": "2026-12-13T09:54:00+09:00"
-  },
-  {
-   "ticker": "7267",
-   "company": "ホンダ",
-   "company_en": "Honda Motor Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 3,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 2,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "材料",
-     "investor_count": 2
-    },
-    {
-     "topic": "業績",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "材料",
-      "業績"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-15T15:42:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2132727879142379879",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "ホンダが防衛装備品としてのホンダジェット納入を辞退。中国の反発によるレアアース調達懸念が理由。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "abc87791035",
-      "display_name": "ABCトレーダー",
-      "post_created_at": "2026-12-05T12:18:15+09:00",
-      "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "ホンダの新社長人事に関するニュースを共有。",
-      "summary_en": "Shared news regarding Honda's new president appointment."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-15T15:42:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2132727879142379879",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "ホンダが防衛装備品としてのホンダジェット納入を辞退。中国の反発によるレアアース調達懸念が理由。",
-     "summary_en": null
-    },
-    {
-     "handle": "abc87791035",
-     "display_name": "ABCトレーダー",
-     "post_created_at": "2026-12-05T12:18:15+09:00",
-     "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "ホンダの新社長人事に関するニュースを共有。",
-     "summary_en": "Shared news regarding Honda's new president appointment."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-11-10T16:15:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2120052813959151811",
-     "topic": "業績",
-     "stance": "中立",
-     "summary": "2027/3期最終損益を5000億円黒字へ上方修正とのニュース共有。",
-     "summary_en": null
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "30d": {
-     "mention_count": 2,
-     "post_count": 2,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 2,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "材料",
-       "investor_count": 2
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-15T15:42:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2132727879142379879",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "ホンダが防衛装備品としてのホンダジェット納入を辞退。中国の反発によるレアアース調達懸念が理由。",
-        "summary_en": null
-       }
-      },
-      {
-       "handle": "abc87791035",
-       "display_name": "ABCトレーダー",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "abc87791035",
-        "display_name": "ABCトレーダー",
-        "post_created_at": "2026-12-05T12:18:15+09:00",
-        "source_url": "https://x.com/ABC87791035/status/2129052704521810281",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "ホンダの新社長人事に関するニュースを共有。",
-        "summary_en": "Shared news regarding Honda's new president appointment."
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-15T15:42:00+09:00"
   },
   {
    "ticker": "7522",
@@ -21547,11 +22182,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -22664,7 +23299,7 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -22672,7 +23307,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -22810,11 +23445,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -22912,11 +23547,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -23291,7 +23926,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -23810,11 +24445,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -24698,11 +25333,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -25805,7 +26440,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -25813,7 +26448,7 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -25922,11 +26557,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -26765,11 +27400,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -27066,11 +27701,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -28087,11 +28722,11 @@
      "investor_count": 1
     },
     {
-     "topic": "優待",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "優待",
      "investor_count": 1
     }
    ],
@@ -31638,11 +32273,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -32727,11 +33362,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -32884,15 +33519,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -34923,11 +35558,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -35080,11 +35715,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -35672,11 +36307,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -35984,7 +36619,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -36125,11 +36760,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -36929,15 +37564,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -38598,15 +39233,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -40389,11 +41024,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -42486,11 +43121,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -43207,11 +43842,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -45037,11 +45672,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -45226,7 +45861,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -45234,7 +45869,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -45614,11 +46249,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -46074,11 +46709,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "配当",
      "investor_count": 1
     },
     {
-     "topic": "配当",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -46636,11 +47271,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -48882,11 +49517,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -49449,11 +50084,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "配当",
      "investor_count": 1
     },
     {
-     "topic": "配当",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -49857,11 +50492,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -49984,11 +50619,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -50086,11 +50721,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -51828,245 +52463,6 @@
    "last_post_at": "2026-11-25T15:21:45+09:00"
   },
   {
-   "ticker": "7201",
-   "company": "日産自動車",
-   "company_en": "Nissan Motor Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "需給",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-11-12T07:16:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2120641743272149301",
-      "topic": "需給",
-      "stance": "中立",
-      "summary": "MSCI11月入替で日本株は採用なし、ANAHD・大東建託・阪急阪神HD・日本ビルファンド・日産が除外。ほぼ予定通りとの報告。",
-      "summary_en": "Report that in the November MSCI rebalance, no Japanese stocks were added, and ANA HD, Daito Trust Construction, Hankyu Hanshin HD, Nippon Building Fund, and Nissan were excluded, which was almost as expected."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-11-12T07:16:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2120641743272149301",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "MSCI11月入替で日本株は採用なし、ANAHD・大東建託・阪急阪神HD・日本ビルファンド・日産が除外。ほぼ予定通りとの報告。",
-     "summary_en": "Report that in the November MSCI rebalance, no Japanese stocks were added, and ANA HD, Daito Trust Construction, Hankyu Hanshin HD, Nippon Building Fund, and Nissan were excluded, which was almost as expected."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-11-12T07:16:00+09:00"
-  },
-  {
-   "ticker": "7203",
-   "company": "トヨタ自動車",
-   "company_en": "Toyota Motor Corporation",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 4,
-   "bullish_count": 1,
-   "bearish_count": 0,
-   "neutral_count": 0,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEないよ",
-     "stance": "強気",
-     "post_count": 4,
-     "topics": [
-      "その他",
-      "売買",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "kabu_st0ck",
-      "display_name": "ちょる子🐣LINEないよ",
-      "post_created_at": "2026-11-25T09:23:00+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
-      "topic": "その他",
-      "stance": "強気",
-      "summary": "トヨタをすごいとコメント",
-      "summary_en": "Comments that Toyota is amazing."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEないよ",
-     "post_created_at": "2026-11-25T09:23:00+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
-     "topic": "その他",
-     "stance": "強気",
-     "summary": "トヨタをすごいとコメント",
-     "summary_en": "Comments that Toyota is amazing."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEないよ",
-     "post_created_at": "2026-11-14T14:02:00+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2121468691162574964",
-     "topic": "材料",
-     "stance": "判定不能",
-     "summary": "トヨタの減産情報が出て損失したとの過去の体験談。",
-     "summary_en": "A past personal account of incurring losses when news of Toyota's production cuts came out."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEやっていません",
-     "post_created_at": "2026-10-11T08:23:01+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2109062172395671850",
-     "topic": "売買",
-     "stance": "判定不能",
-     "summary": "コモンズ投信・渋澤健会長のトヨタ株売却理由に関するインタビューを共有",
-     "summary_en": "Shared an interview regarding Chairman Ken Shibusawa of Commons Asset Management's reasons for selling Toyota shares."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子",
-     "post_created_at": "2026-10-09T08:17:51+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2108336097147375906",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "第三者の購入例としてトヨタを優良銘柄と列挙。本人の売買見通しではないため中立。",
-     "summary_en": "Listed Toyota as a blue-chip stock example of a third party's purchase; neutral because it is not their own trading outlook."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 1,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "kabu_st0ck",
-       "display_name": "ちょる子🐣LINEないよ",
-       "stance": "強気",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "kabu_st0ck",
-        "display_name": "ちょる子🐣LINEないよ",
-        "post_created_at": "2026-11-25T09:23:00+09:00",
-        "source_url": "https://x.com/kabu_st0ck/status/2125384893786181777",
-        "topic": "その他",
-        "stance": "強気",
-        "summary": "トヨタをすごいとコメント",
-        "summary_en": "Comments that Toyota is amazing."
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-11-25T09:23:00+09:00"
-  },
-  {
    "ticker": "7240",
    "company": "ＮＯＫ",
    "company_en": "NOK CORPORATION",
@@ -53149,15 +53545,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -56445,93 +56841,6 @@
    "last_post_at": "2026-09-25T15:39:02+09:00"
   },
   {
-   "ticker": "8411",
-   "company": "みずほフィナンシャルグループ",
-   "company_en": "Mizuho Financial Group, Inc.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEやっていません",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "kabu_st0ck",
-      "display_name": "ちょる子🐣LINEやっていません",
-      "post_created_at": "2026-10-09T15:10:00+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2108439940426256858",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "みずほFGに関する日経記事の共有。本人の売買見通しは示していない。",
-      "summary_en": "Shared a Nikkei article regarding Mizuho FG; does not indicate personal trading outlook."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEやっていません",
-     "post_created_at": "2026-10-09T15:10:00+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2108439940426256858",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "みずほFGに関する日経記事の共有。本人の売買見通しは示していない。",
-     "summary_en": "Shared a Nikkei article regarding Mizuho FG; does not indicate personal trading outlook."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-10-09T15:10:00+09:00"
-  },
-  {
    "ticker": "8424",
    "company": "芙蓉総合リース",
    "company_en": "Fuyo General Lease Co., Ltd.",
@@ -58730,11 +59039,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -60069,6 +60378,118 @@
    "last_post_at": "2026-12-09T10:34:00+09:00"
   },
   {
+   "ticker": "9640",
+   "company": "セゾンテクノロジー",
+   "company_en": null,
+   "company_en_source": null,
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "nekonorintan",
+      "display_name": "りんたん",
+      "post_created_at": "2026-12-16T15:33:50+09:00",
+      "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
+      "topic": "売買",
+      "stance": "中立",
+      "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "nekonorintan",
+     "display_name": "りんたん",
+     "post_created_at": "2026-12-16T15:33:50+09:00",
+     "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "nekonorintan",
+       "display_name": "りんたん",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "nekonorintan",
+        "display_name": "りんたん",
+        "post_created_at": "2026-12-16T15:33:50+09:00",
+        "source_url": "https://x.com/nekonorintan/status/2133088193541251343",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "セゾンテクノロジーを売却（OUT）したことを報告。新規買いはなし。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-16T15:33:50+09:00"
+  },
+  {
    "ticker": "9644",
    "company": "株式会社タナベコンサルティンググループ",
    "company_en": "Tanabe Consulting Group Co., Ltd.",
@@ -61043,13 +61464,13 @@
   {
    "handle": "noatake1127",
    "display_name": "たけぞう",
-   "post_count": 456,
-   "ticker_count": 202
+   "post_count": 460,
+   "ticker_count": 204
   },
   {
    "handle": "kabu_st0ck",
    "display_name": "ちょる子（冬休み）🐣LINEしません",
-   "post_count": 150,
+   "post_count": 151,
    "ticker_count": 56
   },
   {
@@ -61103,8 +61524,8 @@
   {
    "handle": "nekonorintan",
    "display_name": "りんたん",
-   "post_count": 23,
-   "ticker_count": 15
+   "post_count": 24,
+   "ticker_count": 16
   },
   {
    "handle": "kabu1000",
@@ -61178,16 +61599,6 @@
     "bearish_count": 0
    },
    {
-    "ticker": "6594",
-    "company": "ニデック",
-    "company_en": "NIDEC CORPORATION",
-    "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 0,
-    "bearish_count": 0
-   },
-   {
     "ticker": "9412",
     "company": "スカパーJSAT",
     "company_en": null,
@@ -61208,16 +61619,6 @@
     "prev_mention_count": 0,
     "bullish_count": 1,
     "bearish_count": 1
-   },
-   {
-    "ticker": "6594",
-    "company": "ニデック",
-    "company_en": "NIDEC CORPORATION",
-    "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 0,
-    "bearish_count": 0
    },
    {
     "ticker": "9412",
@@ -61247,22 +61648,26 @@
   "24h": [
    {
     "topic": "材料",
-    "ticker_count": 6,
+    "ticker_count": 10,
     "tickers": [
      "2986",
      "4587",
      "558A",
      "6675",
+     "7201",
+     "7203",
+     "7267",
      "7740",
-     "7793"
+     "7793",
+     "8411"
     ]
    },
    {
     "topic": "その他",
     "ticker_count": 2,
     "tickers": [
-     "8098",
-     "9412"
+     "7793",
+     "8098"
     ]
    },
    {
@@ -61270,7 +61675,7 @@
     "ticker_count": 2,
     "tickers": [
      "2986",
-     "3444"
+     "5957"
     ]
    },
    {
@@ -61279,19 +61684,12 @@
     "tickers": [
      "2986"
     ]
-   },
-   {
-    "topic": "優待",
-    "ticker_count": 1,
-    "tickers": [
-     "6570"
-    ]
    }
   ],
   "7d": [
    {
     "topic": "材料",
-    "ticker_count": 23,
+    "ticker_count": 27,
     "tickers": [
      "1431",
      "218A",
@@ -61311,16 +61709,20 @@
      "6190",
      "6675",
      "6723",
+     "7201",
+     "7203",
      "7238",
+     "7267",
      "7740",
      "7793",
+     "8411",
      "9274",
      "9412"
     ]
    },
    {
     "topic": "その他",
-    "ticker_count": 18,
+    "ticker_count": 19,
     "tickers": [
      "1301",
      "1431",
@@ -61334,6 +61736,7 @@
      "5588",
      "6533",
      "6675",
+     "7793",
      "7994",
      "8043",
      "8056",
@@ -61351,8 +61754,8 @@
      "2986",
      "3444",
      "5572",
-     "8031",
-     "9640"
+     "5957",
+     "8031"
     ]
    },
    {
@@ -61394,13 +61797,6 @@
      "3320",
      "6570",
      "7446"
-    ]
-   },
-   {
-    "topic": "決算",
-    "ticker_count": 1,
-    "tickers": [
-     "6594"
     ]
    },
    {
@@ -61501,7 +61897,7 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 61,
+    "ticker_count": 64,
     "tickers": [
      "142A",
      "1431",
@@ -61547,6 +61943,8 @@
      "6954",
      "7094",
      "7134",
+     "7201",
+     "7203",
      "7238",
      "7267",
      "7361",
@@ -61555,6 +61953,7 @@
      "7741",
      "7793",
      "7974",
+     "8411",
      "9211",
      "9274",
      "9412",
@@ -61568,7 +61967,7 @@
    },
    {
     "topic": "売買",
-    "ticker_count": 25,
+    "ticker_count": 26,
     "tickers": [
      "215A",
      "2160",
@@ -61588,6 +61987,7 @@
      "5572",
      "558A",
      "593A",
+     "5957",
      "6145",
      "6501",
      "6920",
