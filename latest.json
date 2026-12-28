@@ -1,11 +1,11 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-28T04:34:08+09:00",
+ "generated_at": "2026-12-28T09:51:43+09:00",
  "translation": {
   "summary_en_count": 1212,
-  "summary_total": 1418,
+  "summary_total": 1422,
   "company_en_count": 475,
-  "company_total": 528,
+  "company_total": 529,
   "engine": "gemini-flash-latest",
   "machine_translated": true
  },
@@ -22,8 +22,8 @@
   "判定不能"
  ],
  "data_quality": {
-  "rows_input": 1591,
-  "rows_used": 1418,
+  "rows_input": 1595,
+  "rows_used": 1422,
   "rows_rejected": 173,
   "rejected_reasons": {
    "tickerが日本株コード形式でない/空": 173
@@ -31,6 +31,337 @@
   "missing_company_tickers": []
  },
  "tickers": [
+  {
+   "ticker": "4588",
+   "company": "オンコリスバイオファーマ",
+   "company_en": "Oncolys BioPharma Inc.",
+   "company_en_source": "machine",
+   "mention_count": 3,
+   "post_count": 7,
+   "bullish_count": 0,
+   "bearish_count": 1,
+   "neutral_count": 2,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "需給",
+     "investor_count": 3
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "hiro_tyun",
+     "display_name": "hiro_tyun",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "hiro_tyun",
+      "display_name": "hiro_tyun",
+      "post_created_at": "2026-12-28T08:56:00+09:00",
+      "source_url": "https://x.com/hiro_tyun/status/2137336737890459653",
+      "topic": "需給",
+      "stance": "中立",
+      "summary": "オンコリスの株価気配を確認しながら朝の茶を飲む日常投稿。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 5,
+     "topics": [
+      "材料",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-25T16:03:37+09:00",
+      "source_url": "https://x.com/noatake1127/status/2136357179179544978",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "cadillac600",
+     "display_name": "むらやん/村上直樹",
+     "stance": "弱気",
+     "post_count": 1,
+     "topics": [
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "cadillac600",
+      "display_name": "むらやん/村上直樹",
+      "post_created_at": "2026-12-25T15:04:00+09:00",
+      "source_url": "https://x.com/cadillac600/status/2136342278168060281",
+      "topic": "需給",
+      "stance": "弱気",
+      "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "hiro_tyun",
+     "display_name": "hiro_tyun",
+     "post_created_at": "2026-12-28T08:56:00+09:00",
+     "source_url": "https://x.com/hiro_tyun/status/2137336737890459653",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "オンコリスの株価気配を確認しながら朝の茶を飲む日常投稿。",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-25T16:03:37+09:00",
+     "source_url": "https://x.com/noatake1127/status/2136357179179544978",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-25T15:56:37+09:00",
+     "source_url": "https://x.com/noatake1127/status/2136355416242258166",
+     "topic": "材料",
+     "stance": "弱気",
+     "summary": "テロメライシンの販売提携が2026年内に締結しない見込みで、失望を表明。",
+     "summary_en": null
+    },
+    {
+     "handle": "cadillac600",
+     "display_name": "むらやん/村上直樹",
+     "post_created_at": "2026-12-25T15:04:00+09:00",
+     "source_url": "https://x.com/cadillac600/status/2136342278168060281",
+     "topic": "需給",
+     "stance": "弱気",
+     "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-25T08:22:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2136241095462056305",
+     "topic": "需給",
+     "stance": "弱気",
+     "summary": "オンコリスが今日もストップ安の可能性を指摘。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "hiro_tyun",
+       "display_name": "hiro_tyun",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "hiro_tyun",
+        "display_name": "hiro_tyun",
+        "post_created_at": "2026-12-28T08:56:00+09:00",
+        "source_url": "https://x.com/hiro_tyun/status/2137336737890459653",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "オンコリスの株価気配を確認しながら朝の茶を飲む日常投稿。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 3,
+     "post_count": 5,
+     "bullish_count": 0,
+     "bearish_count": 1,
+     "neutral_count": 2,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 3
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "hiro_tyun",
+       "display_name": "hiro_tyun",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "hiro_tyun",
+        "display_name": "hiro_tyun",
+        "post_created_at": "2026-12-28T08:56:00+09:00",
+        "source_url": "https://x.com/hiro_tyun/status/2137336737890459653",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "オンコリスの株価気配を確認しながら朝の茶を飲む日常投稿。",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "材料",
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-25T16:03:37+09:00",
+        "source_url": "https://x.com/noatake1127/status/2136357179179544978",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "cadillac600",
+       "display_name": "むらやん/村上直樹",
+       "stance": "弱気",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "cadillac600",
+        "display_name": "むらやん/村上直樹",
+        "post_created_at": "2026-12-25T15:04:00+09:00",
+        "source_url": "https://x.com/cadillac600/status/2136342278168060281",
+        "topic": "需給",
+        "stance": "弱気",
+        "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 3,
+     "post_count": 5,
+     "bullish_count": 0,
+     "bearish_count": 1,
+     "neutral_count": 2,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "需給",
+       "investor_count": 3
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "hiro_tyun",
+       "display_name": "hiro_tyun",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "hiro_tyun",
+        "display_name": "hiro_tyun",
+        "post_created_at": "2026-12-28T08:56:00+09:00",
+        "source_url": "https://x.com/hiro_tyun/status/2137336737890459653",
+        "topic": "需給",
+        "stance": "中立",
+        "summary": "オンコリスの株価気配を確認しながら朝の茶を飲む日常投稿。",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "材料",
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-25T16:03:37+09:00",
+        "source_url": "https://x.com/noatake1127/status/2136357179179544978",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
+        "summary_en": null
+       }
+      },
+      {
+       "handle": "cadillac600",
+       "display_name": "むらやん/村上直樹",
+       "stance": "弱気",
+       "post_count": 1,
+       "topics": [
+        "需給"
+       ],
+       "latest_post": {
+        "handle": "cadillac600",
+        "display_name": "むらやん/村上直樹",
+        "post_created_at": "2026-12-25T15:04:00+09:00",
+        "source_url": "https://x.com/cadillac600/status/2136342278168060281",
+        "topic": "需給",
+        "stance": "弱気",
+        "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-28T08:56:00+09:00"
+  },
   {
    "ticker": "285A",
    "company": "キオクシアホールディングス",
@@ -60,11 +391,11 @@
      "investor_count": 7
     },
     {
-     "topic": "決算",
+     "topic": "配当",
      "investor_count": 4
     },
     {
-     "topic": "配当",
+     "topic": "決算",
      "investor_count": 4
     },
     {
@@ -463,7 +794,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 2
+     "prev_mention_count": 1
     },
     "7d": {
      "mention_count": 2,
@@ -1040,7 +1371,7 @@
        }
       }
      ],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -1421,7 +1752,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -1604,11 +1935,11 @@
      "investor_count": 2
     },
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -1721,7 +2052,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -1791,7 +2122,7 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
@@ -1799,7 +2130,7 @@
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       },
       {
@@ -1978,7 +2309,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 2,
@@ -2101,255 +2432,6 @@
     }
    },
    "last_post_at": "2026-12-26T08:53:00+09:00"
-  },
-  {
-   "ticker": "4588",
-   "company": "オンコリスバイオファーマ",
-   "company_en": "Oncolys BioPharma Inc.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 6,
-   "bullish_count": 0,
-   "bearish_count": 1,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "需給",
-     "investor_count": 2
-    },
-    {
-     "topic": "材料",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 5,
-     "topics": [
-      "材料",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-25T16:03:37+09:00",
-      "source_url": "https://x.com/noatake1127/status/2136357179179544978",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "cadillac600",
-     "display_name": "むらやん/村上直樹",
-     "stance": "弱気",
-     "post_count": 1,
-     "topics": [
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "cadillac600",
-      "display_name": "むらやん/村上直樹",
-      "post_created_at": "2026-12-25T15:04:00+09:00",
-      "source_url": "https://x.com/cadillac600/status/2136342278168060281",
-      "topic": "需給",
-      "stance": "弱気",
-      "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
-      "summary_en": null
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-25T16:03:37+09:00",
-     "source_url": "https://x.com/noatake1127/status/2136357179179544978",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-25T15:56:37+09:00",
-     "source_url": "https://x.com/noatake1127/status/2136355416242258166",
-     "topic": "材料",
-     "stance": "弱気",
-     "summary": "テロメライシンの販売提携が2026年内に締結しない見込みで、失望を表明。",
-     "summary_en": null
-    },
-    {
-     "handle": "cadillac600",
-     "display_name": "むらやん/村上直樹",
-     "post_created_at": "2026-12-25T15:04:00+09:00",
-     "source_url": "https://x.com/cadillac600/status/2136342278168060281",
-     "topic": "需給",
-     "stance": "弱気",
-     "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-25T08:22:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2136241095462056305",
-     "topic": "需給",
-     "stance": "弱気",
-     "summary": "オンコリスが今日もストップ安の可能性を指摘。",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-10-07T16:17:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2107731990481178826",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "次期TOPIX新規採用一覧の画像でオンコリスバイオファーマ（4588）を共有し「ほぼ予想通り」とコメント。個別の見通しは示していない。",
-     "summary_en": "Shared Oncolys BioPharma (4588) via an image of the list of upcoming TOPIX additions, commenting \"almost as expected\"; does not provide an individual outlook."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 2,
-     "post_count": 4,
-     "bullish_count": 0,
-     "bearish_count": 1,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "需給",
-       "investor_count": 2
-      },
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 3,
-       "topics": [
-        "材料",
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-25T16:03:37+09:00",
-        "source_url": "https://x.com/noatake1127/status/2136357179179544978",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
-        "summary_en": null
-       }
-      },
-      {
-       "handle": "cadillac600",
-       "display_name": "むらやん/村上直樹",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "cadillac600",
-        "display_name": "むらやん/村上直樹",
-        "post_created_at": "2026-12-25T15:04:00+09:00",
-        "source_url": "https://x.com/cadillac600/status/2136342278168060281",
-        "topic": "需給",
-        "stance": "弱気",
-        "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 2,
-     "post_count": 4,
-     "bullish_count": 0,
-     "bearish_count": 1,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "需給",
-       "investor_count": 2
-      },
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 3,
-       "topics": [
-        "材料",
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-25T16:03:37+09:00",
-        "source_url": "https://x.com/noatake1127/status/2136357179179544978",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "テロメライシンの販売提携が2027年にずれ込む見込みとの会社回答を共有。",
-        "summary_en": null
-       }
-      },
-      {
-       "handle": "cadillac600",
-       "display_name": "むらやん/村上直樹",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "需給"
-       ],
-       "latest_post": {
-        "handle": "cadillac600",
-        "display_name": "むらやん/村上直樹",
-        "post_created_at": "2026-12-25T15:04:00+09:00",
-        "source_url": "https://x.com/cadillac600/status/2136342278168060281",
-        "topic": "需給",
-        "stance": "弱気",
-        "summary": "オンコリスの下落に納得できないと不満。バイオ株のクラッシュを指摘。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-25T16:03:37+09:00"
   },
   {
    "ticker": "8098",
@@ -3046,7 +3128,7 @@
      "investor_count": 5
     },
     {
-     "topic": "売買",
+     "topic": "材料",
      "investor_count": 4
     },
     {
@@ -3054,7 +3136,7 @@
      "investor_count": 4
     },
     {
-     "topic": "材料",
+     "topic": "売買",
      "investor_count": 4
     },
     {
@@ -3538,15 +3620,15 @@
      "investor_count": 5
     },
     {
+     "topic": "配当",
+     "investor_count": 3
+    },
+    {
      "topic": "業績",
      "investor_count": 3
     },
     {
      "topic": "売買",
-     "investor_count": 3
-    },
-    {
-     "topic": "配当",
      "investor_count": 3
     },
     {
@@ -4295,11 +4377,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -4573,465 +4655,6 @@
    "last_post_at": "2026-12-22T12:48:07+09:00"
   },
   {
-   "ticker": "2702",
-   "company": "日本マクドナルドホールディングス",
-   "company_en": "McDonald's Holdings Company (Japan), Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 3,
-   "post_count": 6,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 2,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
-     "investor_count": 1
-    },
-    {
-     "topic": "優待",
-     "investor_count": 1
-    },
-    {
-     "topic": "マクロ",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "マクロ"
-     ],
-     "latest_post": {
-      "handle": "tarouyuuki0322",
-      "display_name": "結喜たろう",
-      "post_created_at": "2026-12-21T09:48:24+09:00",
-      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-      "topic": "マクロ",
-      "stance": "判定不能",
-      "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 3,
-     "topics": [
-      "その他",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-11-19T09:29:33+09:00",
-      "source_url": "https://x.com/noatake1127/status/2123212045055398095",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "マクドナルドの株価が1万円を超えていると報告。",
-      "summary_en": "Reports that McDonald's stock price has exceeded ¥10,000."
-     }
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "優待"
-     ],
-     "latest_post": {
-      "handle": "yuutaihiroto",
-      "display_name": "桐谷広人・桐谷さん【公式】",
-      "post_created_at": "2026-09-25T08:09:37+09:00",
-      "source_url": "https://x.com/yuutaihiroto/status/2103260597051936840",
-      "topic": "優待",
-      "stance": "中立",
-      "summary": "マクドナルドを300株保有し優待券18セットが届いたと報告した。今後の株価見通しには言及していない。",
-      "summary_en": "Reported holding 300 shares of McDonald's and receiving 18 sets of shareholder benefit coupons, with no mention of the future stock price outlook."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "post_created_at": "2026-12-21T09:48:24+09:00",
-     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-     "topic": "マクロ",
-     "stance": "判定不能",
-     "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-11-19T09:29:33+09:00",
-     "source_url": "https://x.com/noatake1127/status/2123212045055398095",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "マクドナルドの株価が1万円を超えていると報告。",
-     "summary_en": "Reports that McDonald's stock price has exceeded ¥10,000."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-10-07T16:17:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2107731990481178826",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "次期TOPIX新規採用一覧の画像で日本マクドナルドホールディングス（2702）を共有し「ほぼ予想通り」とコメント。個別の見通しは示していない。",
-     "summary_en": "Shared McDonald's Holdings Company (Japan) (2702) in an image of the list of new additions for the upcoming TOPIX and commented, \"Almost as expected\"; did not provide individual outlooks."
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-10-07T16:14:29+09:00",
-     "source_url": "https://x.com/noatake1127/status/2107731269543248002",
-     "topic": "需給",
-     "stance": "中立",
-     "summary": "TOPIX新規採用一覧の画像に記載。個別の見通しは述べていない。",
-     "summary_en": "Listed in an image of newly added TOPIX constituents; does not state individual outlooks."
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "post_created_at": "2026-09-25T08:09:37+09:00",
-     "source_url": "https://x.com/yuutaihiroto/status/2103260597051936840",
-     "topic": "優待",
-     "stance": "中立",
-     "summary": "マクドナルドを300株保有し優待券18セットが届いたと報告した。今後の株価見通しには言及していない。",
-     "summary_en": "Reported holding 300 shares of McDonald's and receiving 18 sets of shareholder benefit coupons, with no mention of the future stock price outlook."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-21T09:48:24+09:00"
-  },
-  {
-   "ticker": "8035",
-   "company": "東京エレクトロン",
-   "company_en": "Tokyo Electron Limited",
-   "company_en_source": "machine",
-   "mention_count": 3,
-   "post_count": 8,
-   "bullish_count": 0,
-   "bearish_count": 1,
-   "neutral_count": 2,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "売買",
-     "investor_count": 2
-    },
-    {
-     "topic": "需給",
-     "investor_count": 2
-    },
-    {
-     "topic": "決算",
-     "investor_count": 2
-    },
-    {
-     "topic": "マクロ",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "弱気",
-     "post_count": 4,
-     "topics": [
-      "マクロ",
-      "売買",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-21T09:06:15+09:00",
-      "source_url": "https://x.com/noatake1127/status/2134802591423115355",
-      "topic": "マクロ",
-      "stance": "弱気",
-      "summary": "半導体規制関連で東京エレクの弱気を懸念。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "daiboucho",
-     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "決算"
-     ],
-     "latest_post": {
-      "handle": "daiboucho",
-      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-      "post_created_at": "2026-11-13T07:15:59+09:00",
-      "source_url": "https://x.com/DAIBOUCHO/status/2121004104680120827",
-      "topic": "決算",
-      "stance": "中立",
-      "summary": "キオクシア等半導体株の記事を引用共有。",
-      "summary_en": "Quoted and shared an article on semiconductor stocks such as Kioxia."
-     }
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子",
-     "stance": "中立",
-     "post_count": 3,
-     "topics": [
-      "売買",
-      "決算",
-      "需給"
-     ],
-     "latest_post": {
-      "handle": "kabu_st0ck",
-      "display_name": "ちょる子",
-      "post_created_at": "2026-11-06T13:37:32+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2118563411458150839",
-      "topic": "売買",
-      "stance": "中立",
-      "summary": "東京エレクトロンとアドバンテストの損切りルールと買い場について",
-      "summary_en": "Regarding stop-loss rules and buying opportunities for Tokyo Electron and Advantest."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-21T09:06:15+09:00",
-     "source_url": "https://x.com/noatake1127/status/2134802591423115355",
-     "topic": "マクロ",
-     "stance": "弱気",
-     "summary": "半導体規制関連で東京エレクの弱気を懸念。",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-11-17T09:11:00+09:00",
-     "source_url": "https://x.com/noatake1127/status/2122482604083683378",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "プラ転",
-     "summary_en": "Turned positive"
-    },
-    {
-     "handle": "daiboucho",
-     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
-     "post_created_at": "2026-11-13T07:15:59+09:00",
-     "source_url": "https://x.com/DAIBOUCHO/status/2121004104680120827",
-     "topic": "決算",
-     "stance": "中立",
-     "summary": "キオクシア等半導体株の記事を引用共有。",
-     "summary_en": "Quoted and shared an article on semiconductor stocks such as Kioxia."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子",
-     "post_created_at": "2026-11-06T13:37:32+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2118563411458150839",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "東京エレクトロンとアドバンテストの損切りルールと買い場について",
-     "summary_en": "Regarding stop-loss rules and buying opportunities for Tokyo Electron and Advantest."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEやっていません",
-     "post_created_at": "2026-10-30T15:37:37+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2116056913519771653",
-     "topic": "決算",
-     "stance": "判定不能",
-     "summary": "東京エレクトロンの2027年3月期中間決算短信を共有。",
-     "summary_en": "Shared Tokyo Electron's interim financial results summary for the fiscal year ending March 2027."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 1,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-21T09:06:15+09:00",
-        "source_url": "https://x.com/noatake1127/status/2134802591423115355",
-        "topic": "マクロ",
-        "stance": "弱気",
-        "summary": "半導体規制関連で東京エレクの弱気を懸念。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 1,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "弱気",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-21T09:06:15+09:00",
-        "source_url": "https://x.com/noatake1127/status/2134802591423115355",
-        "topic": "マクロ",
-        "stance": "弱気",
-        "summary": "半導体規制関連で東京エレクの弱気を懸念。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 3
-    }
-   },
-   "last_post_at": "2026-12-21T09:06:15+09:00"
-  },
-  {
    "ticker": "2484",
    "company": "出前館",
    "company_en": null,
@@ -5255,11 +4878,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -5368,7 +4991,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5419,11 +5042,11 @@
        "investor_count": 2
       },
       {
-       "topic": "売買",
+       "topic": "需給",
        "investor_count": 1
       },
       {
-       "topic": "需給",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -5598,7 +5221,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5645,11 +5268,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -5693,11 +5316,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -5808,7 +5431,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5855,11 +5478,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -6014,7 +5637,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6128,11 +5751,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -6243,7 +5866,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6290,11 +5913,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -6439,7 +6062,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6486,11 +6109,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -6655,7 +6278,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -6702,11 +6325,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       },
       {
@@ -7255,7 +6878,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -7362,7 +6985,7 @@
    "company_en": "Toyota Motor Corporation",
    "company_en_source": "machine",
    "mention_count": 2,
-   "post_count": 6,
+   "post_count": 7,
    "bullish_count": 1,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -7373,11 +6996,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -7386,18 +7009,18 @@
      "handle": "noatake1127",
      "display_name": "たけぞう",
      "stance": "中立",
-     "post_count": 2,
+     "post_count": 3,
      "topics": [
       "材料"
      ],
      "latest_post": {
       "handle": "noatake1127",
       "display_name": "たけぞう",
-      "post_created_at": "2026-12-25T09:52:00+09:00",
-      "source_url": "https://x.com/noatake1127/status/2136263890166227138",
+      "post_created_at": "2026-12-28T05:54:00+09:00",
+      "source_url": "https://x.com/noatake1127/status/2137290988095975686",
       "topic": "材料",
       "stance": "中立",
-      "summary": "トヨタとの提携交渉報道が日産の大幅高の要因とのニュース共有。",
+      "summary": "米自動車市場におけるトヨタの攻勢に関するニュース共有。",
       "summary_en": null
      }
     },
@@ -7424,6 +7047,16 @@
     }
    ],
    "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-28T05:54:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2137290988095975686",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "米自動車市場におけるトヨタの攻勢に関するニュース共有。",
+     "summary_en": null
+    },
     {
      "handle": "noatake1127",
      "display_name": "たけぞう",
@@ -7463,33 +7096,12 @@
      "stance": "判定不能",
      "summary": "トヨタの減産情報が出て損失したとの過去の体験談。",
      "summary_en": "A past personal account of incurring losses when news of Toyota's production cuts came out."
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEやっていません",
-     "post_created_at": "2026-10-11T08:23:01+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2109062172395671850",
-     "topic": "売買",
-     "stance": "判定不能",
-     "summary": "コモンズ投信・渋澤健会長のトヨタ株売却理由に関するインタビューを共有",
-     "summary_en": "Shared an interview regarding Chairman Ken Shibusawa of Commons Asset Management's reasons for selling Toyota shares."
     }
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 1,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -7505,18 +7117,54 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "中立",
-       "post_count": 2,
+       "post_count": 1,
        "topics": [
         "材料"
        ],
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-25T09:52:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2136263890166227138",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
         "topic": "材料",
         "stance": "中立",
-        "summary": "トヨタとの提携交渉報道が日産の大幅高の要因とのニュース共有。",
+        "summary": "米自動車市場におけるトヨタの攻勢に関するニュース共有。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 3,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "米自動車市場におけるトヨタの攻勢に関するニュース共有。",
         "summary_en": null
        }
       }
@@ -7525,7 +7173,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 2,
+     "post_count": 3,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -7541,18 +7189,18 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "中立",
-       "post_count": 2,
+       "post_count": 3,
        "topics": [
         "材料"
        ],
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-25T09:52:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2136263890166227138",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
         "topic": "材料",
         "stance": "中立",
-        "summary": "トヨタとの提携交渉報道が日産の大幅高の要因とのニュース共有。",
+        "summary": "米自動車市場におけるトヨタの攻勢に関するニュース共有。",
         "summary_en": null
        }
       }
@@ -7560,7 +7208,7 @@
      "prev_mention_count": 1
     }
    },
-   "last_post_at": "2026-12-25T09:52:00+09:00"
+   "last_post_at": "2026-12-28T05:54:00+09:00"
   },
   {
    "ticker": "7267",
@@ -7568,7 +7216,7 @@
    "company_en": "Honda Motor Co., Ltd.",
    "company_en_source": "machine",
    "mention_count": 2,
-   "post_count": 4,
+   "post_count": 5,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 2,
@@ -7588,7 +7236,7 @@
      "handle": "noatake1127",
      "display_name": "たけぞう",
      "stance": "中立",
-     "post_count": 3,
+     "post_count": 4,
      "topics": [
       "材料",
       "業績"
@@ -7596,11 +7244,11 @@
      "latest_post": {
       "handle": "noatake1127",
       "display_name": "たけぞう",
-      "post_created_at": "2026-12-23T17:24:33+09:00",
-      "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+      "post_created_at": "2026-12-28T05:54:00+09:00",
+      "source_url": "https://x.com/noatake1127/status/2137290988095975686",
       "topic": "材料",
       "stance": "中立",
-      "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+      "summary": "米自動車市場におけるホンダの攻勢に関するニュース共有。",
       "summary_en": null
      }
     },
@@ -7625,6 +7273,16 @@
     }
    ],
    "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-28T05:54:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2137290988095975686",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "米自動車市場におけるホンダの攻勢に関するニュース共有。",
+     "summary_en": null
+    },
     {
      "handle": "noatake1127",
      "display_name": "たけぞう",
@@ -7668,17 +7326,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -7703,11 +7350,47 @@
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-23T17:24:33+09:00",
-        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
         "topic": "材料",
         "stance": "中立",
-        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary": "米自動車市場におけるホンダの攻勢に関するニュース共有。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "米自動車市場におけるホンダの攻勢に関するニュース共有。",
         "summary_en": null
        }
       }
@@ -7716,7 +7399,7 @@
     },
     "30d": {
      "mention_count": 2,
-     "post_count": 3,
+     "post_count": 4,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 2,
@@ -7732,18 +7415,18 @@
        "handle": "noatake1127",
        "display_name": "たけぞう",
        "stance": "中立",
-       "post_count": 2,
+       "post_count": 3,
        "topics": [
         "材料"
        ],
        "latest_post": {
         "handle": "noatake1127",
         "display_name": "たけぞう",
-        "post_created_at": "2026-12-23T17:24:33+09:00",
-        "source_url": "https://x.com/noatake1127/status/2135652769315065883",
+        "post_created_at": "2026-12-28T05:54:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290988095975686",
         "topic": "材料",
         "stance": "中立",
-        "summary": "日産がトヨタ・ホンダとエンジン分野で提携交渉のニュース共有",
+        "summary": "米自動車市場におけるホンダの攻勢に関するニュース共有。",
         "summary_en": null
        }
       },
@@ -7770,7 +7453,7 @@
      "prev_mention_count": 1
     }
    },
-   "last_post_at": "2026-12-23T17:24:33+09:00"
+   "last_post_at": "2026-12-28T05:54:00+09:00"
   },
   {
    "ticker": "7793",
@@ -7887,11 +7570,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -7981,176 +7664,6 @@
     }
    },
    "last_post_at": "2026-12-23T17:35:44+09:00"
-  },
-  {
-   "ticker": "8031",
-   "company": "三井物産",
-   "company_en": "Mitsui & Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 2,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    },
-    {
-     "topic": "売買",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "売買"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-12-21T09:13:06+09:00",
-      "source_url": "https://x.com/noatake1127/status/2134804317526016319",
-      "topic": "売買",
-      "stance": "中立",
-      "summary": "三井物産の早期売却を指摘。",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEないよ",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "kabu_st0ck",
-      "display_name": "ちょる子🐣LINEないよ",
-      "post_created_at": "2026-11-19T13:58:00+09:00",
-      "source_url": "https://x.com/kabu_st0ck/status/2123279803222749523",
-      "topic": "その他",
-      "stance": "判定不能",
-      "summary": "三井物産の個人向け社債について検討中。目論見書を読んで決めるとのこと。",
-      "summary_en": "Considering retail bonds of Mitsui & Co.; will decide after reading the prospectus."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-12-21T09:13:06+09:00",
-     "source_url": "https://x.com/noatake1127/status/2134804317526016319",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "三井物産の早期売却を指摘。",
-     "summary_en": null
-    },
-    {
-     "handle": "kabu_st0ck",
-     "display_name": "ちょる子🐣LINEないよ",
-     "post_created_at": "2026-11-19T13:58:00+09:00",
-     "source_url": "https://x.com/kabu_st0ck/status/2123279803222749523",
-     "topic": "その他",
-     "stance": "判定不能",
-     "summary": "三井物産の個人向け社債について検討中。目論見書を読んで決めるとのこと。",
-     "summary_en": "Considering retail bonds of Mitsui & Co.; will decide after reading the prospectus."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-21T09:13:06+09:00",
-        "source_url": "https://x.com/noatake1127/status/2134804317526016319",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "三井物産の早期売却を指摘。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-12-21T09:13:06+09:00",
-        "source_url": "https://x.com/noatake1127/status/2134804317526016319",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "三井物産の早期売却を指摘。",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-21T09:13:06+09:00"
   },
   {
    "ticker": "8058",
@@ -8501,176 +8014,6 @@
     }
    },
    "last_post_at": "2026-12-24T11:11:00+09:00"
-  },
-  {
-   "ticker": "8267",
-   "company": "イオン",
-   "company_en": "AEON CO., LTD.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 2,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
-     "topic": "マクロ",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "マクロ"
-     ],
-     "latest_post": {
-      "handle": "tarouyuuki0322",
-      "display_name": "結喜たろう",
-      "post_created_at": "2026-12-21T09:48:24+09:00",
-      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-      "topic": "マクロ",
-      "stance": "判定不能",
-      "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
-      "summary_en": null
-     }
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "業績"
-     ],
-     "latest_post": {
-      "handle": "noatake1127",
-      "display_name": "たけぞう",
-      "post_created_at": "2026-10-15T11:07:05+09:00",
-      "source_url": "https://x.com/noatake1127/status/2110553013110894619",
-      "topic": "業績",
-      "stance": "中立",
-      "summary": "イオンは利益減で下落とのニュース共有。",
-      "summary_en": "Sharing news that Aeon fell due to a decrease in profits."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "post_created_at": "2026-12-21T09:48:24+09:00",
-     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-     "topic": "マクロ",
-     "stance": "判定不能",
-     "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
-     "summary_en": null
-    },
-    {
-     "handle": "noatake1127",
-     "display_name": "たけぞう",
-     "post_created_at": "2026-10-15T11:07:05+09:00",
-     "source_url": "https://x.com/noatake1127/status/2110553013110894619",
-     "topic": "業績",
-     "stance": "中立",
-     "summary": "イオンは利益減で下落とのニュース共有。",
-     "summary_en": "Sharing news that Aeon fell due to a decrease in profits."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
    "ticker": "8411",
@@ -9025,11 +8368,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -9154,11 +8497,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -9476,11 +8819,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -9562,18 +8905,18 @@
     },
     "7d": {
      "mention_count": 1,
-     "post_count": 3,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -9582,7 +8925,7 @@
        "handle": "kenmokenmo",
        "display_name": "kenmo@湘南投資勉強会",
        "stance": "中立",
-       "post_count": 3,
+       "post_count": 2,
        "topics": [
         "その他",
         "材料"
@@ -9599,7 +8942,7 @@
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     },
     "30d": {
      "mention_count": 1,
@@ -9610,11 +8953,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -10079,15 +9422,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "業績",
      "investor_count": 1
     },
     {
      "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -10187,15 +9530,15 @@
      "unknown_count": 0,
      "topics": [
       {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
        "topic": "業績",
        "investor_count": 1
       },
       {
        "topic": "売買",
-       "investor_count": 1
-      },
-      {
-       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -10233,15 +9576,15 @@
      "unknown_count": 0,
      "topics": [
       {
+       "topic": "材料",
+       "investor_count": 1
+      },
+      {
        "topic": "業績",
        "investor_count": 1
       },
       {
        "topic": "売買",
-       "investor_count": 1
-      },
-      {
-       "topic": "材料",
        "investor_count": 1
       }
      ],
@@ -10272,143 +9615,6 @@
     }
    },
    "last_post_at": "2026-12-23T09:50:29+09:00"
-  },
-  {
-   "ticker": "3197",
-   "company": "すかいらーくホールディングス",
-   "company_en": null,
-   "company_en_source": null,
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 0,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "マクロ",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "マクロ"
-     ],
-     "latest_post": {
-      "handle": "tarouyuuki0322",
-      "display_name": "結喜たろう",
-      "post_created_at": "2026-12-21T09:48:24+09:00",
-      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-      "topic": "マクロ",
-      "stance": "判定不能",
-      "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
-      "summary_en": null
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "tarouyuuki0322",
-     "display_name": "結喜たろう",
-     "post_created_at": "2026-12-21T09:48:24+09:00",
-     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-     "topic": "マクロ",
-     "stance": "判定不能",
-     "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
-     "summary_en": null
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "マクロ",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "tarouyuuki0322",
-       "display_name": "結喜たろう",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "マクロ"
-       ],
-       "latest_post": {
-        "handle": "tarouyuuki0322",
-        "display_name": "結喜たろう",
-        "post_created_at": "2026-12-21T09:48:24+09:00",
-        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
-        "topic": "マクロ",
-        "stance": "判定不能",
-        "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
-        "summary_en": null
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
    "ticker": "3320",
@@ -10590,11 +9796,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -11173,11 +10379,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -11265,7 +10471,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -11312,11 +10518,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -11360,11 +10566,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -11452,7 +10658,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -11499,11 +10705,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -11547,11 +10753,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -11639,7 +10845,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -11686,11 +10892,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -11734,11 +10940,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -11826,7 +11032,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -11873,11 +11079,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -12392,11 +11598,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -12484,7 +11690,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -12531,11 +11737,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       }
      ],
@@ -13152,15 +12358,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -13466,11 +12672,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -13559,11 +12765,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -13600,11 +12806,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -13942,11 +13148,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -15208,6 +14414,168 @@
    "last_post_at": "2026-12-25T12:06:00+09:00"
   },
   {
+   "ticker": "8316",
+   "company": "三井住友フィナンシャルグループ",
+   "company_en": null,
+   "company_en_source": null,
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "材料",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-28T05:52:00+09:00",
+      "source_url": "https://x.com/noatake1127/status/2137290592082436518",
+      "topic": "材料",
+      "stance": "中立",
+      "summary": "三井住友FGがインドのイエス銀行を買収する方針のニュース共有。",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-28T05:52:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2137290592082436518",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "三井住友FGがインドのイエス銀行を買収する方針のニュース共有。",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-28T05:52:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290592082436518",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "三井住友FGがインドのイエス銀行を買収する方針のニュース共有。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-28T05:52:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290592082436518",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "三井住友FGがインドのイエス銀行を買収する方針のニュース共有。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-28T05:52:00+09:00",
+        "source_url": "https://x.com/noatake1127/status/2137290592082436518",
+        "topic": "材料",
+        "stance": "中立",
+        "summary": "三井住友FGがインドのイエス銀行を買収する方針のニュース共有。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-28T05:52:00+09:00"
+  },
+  {
    "ticker": "9533",
    "company": "東邦ガス",
    "company_en": null,
@@ -15357,7 +14725,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -15365,7 +14733,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -15491,7 +14859,7 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
@@ -15499,7 +14867,7 @@
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -15685,11 +15053,11 @@
      "investor_count": 4
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
@@ -15933,11 +15301,11 @@
      "investor_count": 3
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 2
     },
     {
@@ -16138,7 +15506,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 5
+     "prev_mention_count": 4
     }
    },
    "last_post_at": "2026-11-17T09:05:11+09:00"
@@ -16156,11 +15524,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "材料",
      "investor_count": 3
     },
     {
-     "topic": "材料",
+     "topic": "売買",
      "investor_count": 3
     },
     {
@@ -16977,11 +16345,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 1
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 1
       },
       {
@@ -17253,6 +16621,209 @@
     }
    },
    "last_post_at": "2026-12-17T14:32:00+09:00"
+  },
+  {
+   "ticker": "2702",
+   "company": "日本マクドナルドホールディングス",
+   "company_en": "McDonald's Holdings Company (Japan), Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 3,
+   "post_count": 6,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 2,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "需給",
+     "investor_count": 1
+    },
+    {
+     "topic": "優待",
+     "investor_count": 1
+    },
+    {
+     "topic": "マクロ",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "マクロ"
+     ],
+     "latest_post": {
+      "handle": "tarouyuuki0322",
+      "display_name": "結喜たろう",
+      "post_created_at": "2026-12-21T09:48:24+09:00",
+      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+      "topic": "マクロ",
+      "stance": "判定不能",
+      "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "その他",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-11-19T09:29:33+09:00",
+      "source_url": "https://x.com/noatake1127/status/2123212045055398095",
+      "topic": "その他",
+      "stance": "中立",
+      "summary": "マクドナルドの株価が1万円を超えていると報告。",
+      "summary_en": "Reports that McDonald's stock price has exceeded ¥10,000."
+     }
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "stance": "中立",
+     "post_count": 2,
+     "topics": [
+      "優待"
+     ],
+     "latest_post": {
+      "handle": "yuutaihiroto",
+      "display_name": "桐谷広人・桐谷さん【公式】",
+      "post_created_at": "2026-09-25T08:09:37+09:00",
+      "source_url": "https://x.com/yuutaihiroto/status/2103260597051936840",
+      "topic": "優待",
+      "stance": "中立",
+      "summary": "マクドナルドを300株保有し優待券18セットが届いたと報告した。今後の株価見通しには言及していない。",
+      "summary_en": "Reported holding 300 shares of McDonald's and receiving 18 sets of shareholder benefit coupons, with no mention of the future stock price outlook."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "post_created_at": "2026-12-21T09:48:24+09:00",
+     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+     "topic": "マクロ",
+     "stance": "判定不能",
+     "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-11-19T09:29:33+09:00",
+     "source_url": "https://x.com/noatake1127/status/2123212045055398095",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "マクドナルドの株価が1万円を超えていると報告。",
+     "summary_en": "Reports that McDonald's stock price has exceeded ¥10,000."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-10-07T16:17:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2107731990481178826",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "次期TOPIX新規採用一覧の画像で日本マクドナルドホールディングス（2702）を共有し「ほぼ予想通り」とコメント。個別の見通しは示していない。",
+     "summary_en": "Shared McDonald's Holdings Company (Japan) (2702) in an image of the list of new additions for the upcoming TOPIX and commented, \"Almost as expected\"; did not provide individual outlooks."
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-10-07T16:14:29+09:00",
+     "source_url": "https://x.com/noatake1127/status/2107731269543248002",
+     "topic": "需給",
+     "stance": "中立",
+     "summary": "TOPIX新規採用一覧の画像に記載。個別の見通しは述べていない。",
+     "summary_en": "Listed in an image of newly added TOPIX constituents; does not state individual outlooks."
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "post_created_at": "2026-09-25T08:09:37+09:00",
+     "source_url": "https://x.com/yuutaihiroto/status/2103260597051936840",
+     "topic": "優待",
+     "stance": "中立",
+     "summary": "マクドナルドを300株保有し優待券18セットが届いたと報告した。今後の株価見通しには言及していない。",
+     "summary_en": "Reported holding 300 shares of McDonald's and receiving 18 sets of shareholder benefit coupons, with no mention of the future stock price outlook."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 1,
+     "topics": [
+      {
+       "topic": "マクロ",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "tarouyuuki0322",
+       "display_name": "結喜たろう",
+       "stance": "判定不能",
+       "post_count": 1,
+       "topics": [
+        "マクロ"
+       ],
+       "latest_post": {
+        "handle": "tarouyuuki0322",
+        "display_name": "結喜たろう",
+        "post_created_at": "2026-12-21T09:48:24+09:00",
+        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+        "topic": "マクロ",
+        "stance": "判定不能",
+        "summary": "食料品消費税減税成立を受け外食株（マクドナルド）への影響を考察",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
    "ticker": "4493",
@@ -18515,6 +18086,212 @@
    "last_post_at": "2026-10-24T06:48:00+09:00"
   },
   {
+   "ticker": "8035",
+   "company": "東京エレクトロン",
+   "company_en": "Tokyo Electron Limited",
+   "company_en_source": "machine",
+   "mention_count": 3,
+   "post_count": 8,
+   "bullish_count": 0,
+   "bearish_count": 1,
+   "neutral_count": 2,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "需給",
+     "investor_count": 2
+    },
+    {
+     "topic": "売買",
+     "investor_count": 2
+    },
+    {
+     "topic": "決算",
+     "investor_count": 2
+    },
+    {
+     "topic": "マクロ",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "弱気",
+     "post_count": 4,
+     "topics": [
+      "マクロ",
+      "売買",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-21T09:06:15+09:00",
+      "source_url": "https://x.com/noatake1127/status/2134802591423115355",
+      "topic": "マクロ",
+      "stance": "弱気",
+      "summary": "半導体規制関連で東京エレクの弱気を懸念。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "決算"
+     ],
+     "latest_post": {
+      "handle": "daiboucho",
+      "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+      "post_created_at": "2026-11-13T07:15:59+09:00",
+      "source_url": "https://x.com/DAIBOUCHO/status/2121004104680120827",
+      "topic": "決算",
+      "stance": "中立",
+      "summary": "キオクシア等半導体株の記事を引用共有。",
+      "summary_en": "Quoted and shared an article on semiconductor stocks such as Kioxia."
+     }
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子",
+     "stance": "中立",
+     "post_count": 3,
+     "topics": [
+      "売買",
+      "決算",
+      "需給"
+     ],
+     "latest_post": {
+      "handle": "kabu_st0ck",
+      "display_name": "ちょる子",
+      "post_created_at": "2026-11-06T13:37:32+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2118563411458150839",
+      "topic": "売買",
+      "stance": "中立",
+      "summary": "東京エレクトロンとアドバンテストの損切りルールと買い場について",
+      "summary_en": "Regarding stop-loss rules and buying opportunities for Tokyo Electron and Advantest."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-21T09:06:15+09:00",
+     "source_url": "https://x.com/noatake1127/status/2134802591423115355",
+     "topic": "マクロ",
+     "stance": "弱気",
+     "summary": "半導体規制関連で東京エレクの弱気を懸念。",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-11-17T09:11:00+09:00",
+     "source_url": "https://x.com/noatake1127/status/2122482604083683378",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "プラ転",
+     "summary_en": "Turned positive"
+    },
+    {
+     "handle": "daiboucho",
+     "display_name": "DAIBOUCHOU（LINE誘導は投資詐欺）",
+     "post_created_at": "2026-11-13T07:15:59+09:00",
+     "source_url": "https://x.com/DAIBOUCHO/status/2121004104680120827",
+     "topic": "決算",
+     "stance": "中立",
+     "summary": "キオクシア等半導体株の記事を引用共有。",
+     "summary_en": "Quoted and shared an article on semiconductor stocks such as Kioxia."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子",
+     "post_created_at": "2026-11-06T13:37:32+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2118563411458150839",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "東京エレクトロンとアドバンテストの損切りルールと買い場について",
+     "summary_en": "Regarding stop-loss rules and buying opportunities for Tokyo Electron and Advantest."
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEやっていません",
+     "post_created_at": "2026-10-30T15:37:37+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2116056913519771653",
+     "topic": "決算",
+     "stance": "判定不能",
+     "summary": "東京エレクトロンの2027年3月期中間決算短信を共有。",
+     "summary_en": "Shared Tokyo Electron's interim financial results summary for the fiscal year ending March 2027."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 1,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "マクロ",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "弱気",
+       "post_count": 1,
+       "topics": [
+        "マクロ"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-21T09:06:15+09:00",
+        "source_url": "https://x.com/noatake1127/status/2134802591423115355",
+        "topic": "マクロ",
+        "stance": "弱気",
+        "summary": "半導体規制関連で東京エレクの弱気を懸念。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 3
+    }
+   },
+   "last_post_at": "2026-12-21T09:06:15+09:00"
+  },
+  {
    "ticker": "8306",
    "company": "三菱UFJフィナンシャル・グループ",
    "company_en": "Mitsubishi UFJ Financial Group, Inc.",
@@ -18954,11 +18731,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -19126,11 +18903,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -19652,11 +19429,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
@@ -19946,11 +19723,11 @@
      "investor_count": 2
     },
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -20548,39 +20325,14 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "業績",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "noatake1127",
-       "display_name": "たけぞう",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "noatake1127",
-        "display_name": "たけぞう",
-        "post_created_at": "2026-11-28T06:23:00+09:00",
-        "source_url": "https://x.com/noatake1127/status/2126426744299405740",
-        "topic": "業績",
-        "stance": "中立",
-        "summary": "リネットジャパングループ（3556）の成長戦略、配当開始、資本業務提携・60億円調達についてのYouTube動画を共有。",
-        "summary_en": "Shared a YouTube video about RenetJapan Group (3556)'s growth strategy, initiation of dividends, and capital and business alliance/¥6,000,000,000 fundraising."
-       }
-      }
-     ],
+     "topics": [],
+     "investors": [],
      "prev_mention_count": 2
     }
    },
@@ -21071,15 +20823,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -22380,11 +22132,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "バリュエーション",
-     "investor_count": 1
-    },
-    {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -22392,7 +22140,11 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
+     "investor_count": 1
+    },
+    {
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
@@ -22929,11 +22681,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -23085,7 +22837,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -23093,7 +22845,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -23812,11 +23564,11 @@
      "investor_count": 2
     },
     {
-     "topic": "売買",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -24786,11 +24538,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -24980,6 +24732,296 @@
     }
    },
    "last_post_at": "2026-12-06T13:52:00+09:00"
+  },
+  {
+   "ticker": "8031",
+   "company": "三井物産",
+   "company_en": "Mitsui & Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "売買",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-12-21T09:13:06+09:00",
+      "source_url": "https://x.com/noatake1127/status/2134804317526016319",
+      "topic": "売買",
+      "stance": "中立",
+      "summary": "三井物産の早期売却を指摘。",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEないよ",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "その他"
+     ],
+     "latest_post": {
+      "handle": "kabu_st0ck",
+      "display_name": "ちょる子🐣LINEないよ",
+      "post_created_at": "2026-11-19T13:58:00+09:00",
+      "source_url": "https://x.com/kabu_st0ck/status/2123279803222749523",
+      "topic": "その他",
+      "stance": "判定不能",
+      "summary": "三井物産の個人向け社債について検討中。目論見書を読んで決めるとのこと。",
+      "summary_en": "Considering retail bonds of Mitsui & Co.; will decide after reading the prospectus."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-12-21T09:13:06+09:00",
+     "source_url": "https://x.com/noatake1127/status/2134804317526016319",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "三井物産の早期売却を指摘。",
+     "summary_en": null
+    },
+    {
+     "handle": "kabu_st0ck",
+     "display_name": "ちょる子🐣LINEないよ",
+     "post_created_at": "2026-11-19T13:58:00+09:00",
+     "source_url": "https://x.com/kabu_st0ck/status/2123279803222749523",
+     "topic": "その他",
+     "stance": "判定不能",
+     "summary": "三井物産の個人向け社債について検討中。目論見書を読んで決めるとのこと。",
+     "summary_en": "Considering retail bonds of Mitsui & Co.; will decide after reading the prospectus."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "noatake1127",
+       "display_name": "たけぞう",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "noatake1127",
+        "display_name": "たけぞう",
+        "post_created_at": "2026-12-21T09:13:06+09:00",
+        "source_url": "https://x.com/noatake1127/status/2134804317526016319",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "三井物産の早期売却を指摘。",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    }
+   },
+   "last_post_at": "2026-12-21T09:13:06+09:00"
+  },
+  {
+   "ticker": "8267",
+   "company": "イオン",
+   "company_en": "AEON CO., LTD.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "業績",
+     "investor_count": 1
+    },
+    {
+     "topic": "マクロ",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "マクロ"
+     ],
+     "latest_post": {
+      "handle": "tarouyuuki0322",
+      "display_name": "結喜たろう",
+      "post_created_at": "2026-12-21T09:48:24+09:00",
+      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+      "topic": "マクロ",
+      "stance": "判定不能",
+      "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
+      "summary_en": null
+     }
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "業績"
+     ],
+     "latest_post": {
+      "handle": "noatake1127",
+      "display_name": "たけぞう",
+      "post_created_at": "2026-10-15T11:07:05+09:00",
+      "source_url": "https://x.com/noatake1127/status/2110553013110894619",
+      "topic": "業績",
+      "stance": "中立",
+      "summary": "イオンは利益減で下落とのニュース共有。",
+      "summary_en": "Sharing news that Aeon fell due to a decrease in profits."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "post_created_at": "2026-12-21T09:48:24+09:00",
+     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+     "topic": "マクロ",
+     "stance": "判定不能",
+     "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
+     "summary_en": null
+    },
+    {
+     "handle": "noatake1127",
+     "display_name": "たけぞう",
+     "post_created_at": "2026-10-15T11:07:05+09:00",
+     "source_url": "https://x.com/noatake1127/status/2110553013110894619",
+     "topic": "業績",
+     "stance": "中立",
+     "summary": "イオンは利益減で下落とのニュース共有。",
+     "summary_en": "Sharing news that Aeon fell due to a decrease in profits."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 1,
+     "topics": [
+      {
+       "topic": "マクロ",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "tarouyuuki0322",
+       "display_name": "結喜たろう",
+       "stance": "判定不能",
+       "post_count": 1,
+       "topics": [
+        "マクロ"
+       ],
+       "latest_post": {
+        "handle": "tarouyuuki0322",
+        "display_name": "結喜たろう",
+        "post_created_at": "2026-12-21T09:48:24+09:00",
+        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+        "topic": "マクロ",
+        "stance": "判定不能",
+        "summary": "食料品消費税減税成立を受けイオンへの影響を考察",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
    "ticker": "8628",
@@ -25903,11 +25945,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     },
     {
@@ -26176,11 +26218,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -26278,11 +26320,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -27176,11 +27218,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -28064,11 +28106,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -28166,11 +28208,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -29146,15 +29188,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "決算",
      "investor_count": 1
     },
     {
      "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -29263,11 +29305,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -30106,11 +30148,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -30407,11 +30449,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -31424,15 +31466,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "優待",
+     "investor_count": 1
+    },
+    {
      "topic": "需給",
      "investor_count": 1
     },
     {
      "topic": "バリュエーション",
-     "investor_count": 1
-    },
-    {
-     "topic": "優待",
      "investor_count": 1
     }
    ],
@@ -32972,6 +33014,118 @@
     }
    },
    "last_post_at": "2026-12-15T10:13:17+09:00"
+  },
+  {
+   "ticker": "3197",
+   "company": "すかいらーくホールディングス",
+   "company_en": null,
+   "company_en_source": null,
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 0,
+   "bearish_count": 0,
+   "neutral_count": 0,
+   "unknown_count": 1,
+   "topics": [
+    {
+     "topic": "マクロ",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "stance": "判定不能",
+     "post_count": 1,
+     "topics": [
+      "マクロ"
+     ],
+     "latest_post": {
+      "handle": "tarouyuuki0322",
+      "display_name": "結喜たろう",
+      "post_created_at": "2026-12-21T09:48:24+09:00",
+      "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+      "topic": "マクロ",
+      "stance": "判定不能",
+      "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
+      "summary_en": null
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "tarouyuuki0322",
+     "display_name": "結喜たろう",
+     "post_created_at": "2026-12-21T09:48:24+09:00",
+     "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+     "topic": "マクロ",
+     "stance": "判定不能",
+     "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
+     "summary_en": null
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 1,
+     "topics": [
+      {
+       "topic": "マクロ",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "tarouyuuki0322",
+       "display_name": "結喜たろう",
+       "stance": "判定不能",
+       "post_count": 1,
+       "topics": [
+        "マクロ"
+       ],
+       "latest_post": {
+        "handle": "tarouyuuki0322",
+        "display_name": "結喜たろう",
+        "post_created_at": "2026-12-21T09:48:24+09:00",
+        "source_url": "https://x.com/tarouyuuki0322/status/2134813201745506746",
+        "topic": "マクロ",
+        "stance": "判定不能",
+        "summary": "食料品消費税減税成立を受け外食株（ガスト等）への影響を考察",
+        "summary_en": null
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-21T09:48:24+09:00"
   },
   {
    "ticker": "3223",
@@ -34742,11 +34896,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -35831,15 +35985,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "業績",
      "investor_count": 1
     },
     {
      "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     }
    ],
@@ -38912,11 +39066,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -39006,11 +39160,11 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "その他",
+       "topic": "材料",
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "その他",
        "investor_count": 1
       }
      ],
@@ -39360,7 +39514,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -39368,7 +39522,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -41243,15 +41397,15 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "その他",
+     "investor_count": 1
+    },
+    {
      "topic": "業績",
      "investor_count": 1
     },
     {
      "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -41360,11 +41514,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -44608,7 +44762,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -44616,7 +44770,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -44717,7 +44871,7 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
+       "topic": "材料",
        "investor_count": 1
       },
       {
@@ -44725,7 +44879,7 @@
        "investor_count": 1
       },
       {
-       "topic": "材料",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -44944,11 +45098,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -45665,11 +45819,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -47719,11 +47873,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -47912,11 +48066,11 @@
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -48296,11 +48450,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -49492,11 +49646,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -51564,11 +51718,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -52243,11 +52397,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "バリュエーション",
      "investor_count": 1
     },
     {
-     "topic": "バリュエーション",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -52539,11 +52693,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -52666,11 +52820,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -52768,11 +52922,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -53238,11 +53392,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -53365,11 +53519,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "優待",
      "investor_count": 1
     },
     {
-     "topic": "優待",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -55039,11 +55193,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -55415,7 +55569,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -55423,7 +55577,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -60710,11 +60864,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -60899,11 +61053,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     }
    ],
@@ -61782,11 +61936,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "その他",
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -61981,11 +62135,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -62735,11 +62889,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -63361,8 +63515,8 @@
   {
    "handle": "noatake1127",
    "display_name": "たけぞう",
-   "post_count": 481,
-   "ticker_count": 208
+   "post_count": 484,
+   "ticker_count": 209
   },
   {
    "handle": "jammy_bot",
@@ -63415,8 +63569,8 @@
   {
    "handle": "hiro_tyun",
    "display_name": "hiro_tyun",
-   "post_count": 25,
-   "ticker_count": 7
+   "post_count": 26,
+   "ticker_count": 8
   },
   {
    "handle": "nekonorintan",
@@ -63476,6 +63630,16 @@
  "highlights": {
   "multi_investor": [
    {
+    "ticker": "4588",
+    "company": "オンコリスバイオファーマ",
+    "company_en": "Oncolys BioPharma Inc.",
+    "window": "7d",
+    "mention_count": 3,
+    "prev_mention_count": 0,
+    "bullish_count": 0,
+    "bearish_count": 1
+   },
+   {
     "ticker": "285A",
     "company": "キオクシアホールディングス",
     "company_en": "Kioxia Holdings Corporation",
@@ -63504,16 +63668,6 @@
     "prev_mention_count": 0,
     "bullish_count": 0,
     "bearish_count": 0
-   },
-   {
-    "ticker": "4588",
-    "company": "オンコリスバイオファーマ",
-    "company_en": "Oncolys BioPharma Inc.",
-    "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 0,
-    "bearish_count": 1
    },
    {
     "ticker": "558A",
@@ -63568,6 +63722,16 @@
   ],
   "rising": [
    {
+    "ticker": "4588",
+    "company": "オンコリスバイオファーマ",
+    "company_en": "Oncolys BioPharma Inc.",
+    "window": "7d",
+    "mention_count": 3,
+    "prev_mention_count": 0,
+    "bullish_count": 0,
+    "bearish_count": 1
+   },
+   {
     "ticker": "286A",
     "company": "ユカリア",
     "company_en": "Eucalia Inc.",
@@ -63586,16 +63750,6 @@
     "prev_mention_count": 0,
     "bullish_count": 0,
     "bearish_count": 0
-   },
-   {
-    "ticker": "4588",
-    "company": "オンコリスバイオファーマ",
-    "company_en": "Oncolys BioPharma Inc.",
-    "window": "7d",
-    "mention_count": 2,
-    "prev_mention_count": 0,
-    "bullish_count": 0,
-    "bearish_count": 1
    },
    {
     "ticker": "558A",
@@ -63653,17 +63807,27 @@
  "topics_by_window": {
   "24h": [
    {
+    "topic": "材料",
+    "ticker_count": 4,
+    "tickers": [
+     "7203",
+     "7267",
+     "8316",
+     "9366"
+    ]
+   },
+   {
+    "topic": "需給",
+    "ticker_count": 1,
+    "tickers": [
+     "4588"
+    ]
+   },
+   {
     "topic": "その他",
     "ticker_count": 1,
     "tickers": [
      "6072"
-    ]
-   },
-   {
-    "topic": "材料",
-    "ticker_count": 1,
-    "tickers": [
-     "9366"
     ]
    },
    {
@@ -63677,7 +63841,7 @@
   "7d": [
    {
     "topic": "材料",
-    "ticker_count": 28,
+    "ticker_count": 29,
     "tickers": [
      "1812",
      "1813",
@@ -63701,6 +63865,7 @@
      "7793",
      "8001",
      "8058",
+     "8316",
      "8411",
      "9366",
      "9412",
@@ -63711,7 +63876,7 @@
    },
    {
     "topic": "売買",
-    "ticker_count": 24,
+    "ticker_count": 23,
     "tickers": [
      "2484",
      "286A",
@@ -63735,8 +63900,7 @@
      "6501",
      "652A",
      "7134",
-     "7199",
-     "8031"
+     "7199"
     ]
    },
    {
@@ -63787,16 +63951,6 @@
      "6502",
      "6594",
      "7218"
-    ]
-   },
-   {
-    "topic": "マクロ",
-    "ticker_count": 4,
-    "tickers": [
-     "2702",
-     "3197",
-     "8035",
-     "8267"
     ]
    },
    {
@@ -63896,7 +64050,7 @@
    },
    {
     "topic": "材料",
-    "ticker_count": 65,
+    "ticker_count": 66,
     "tickers": [
      "142A",
      "1431",
@@ -63952,6 +64106,7 @@
      "7974",
      "8001",
      "8058",
+     "8316",
      "8411",
      "9274",
      "9366",
@@ -64010,7 +64165,7 @@
    },
    {
     "topic": "業績",
-    "ticker_count": 26,
+    "ticker_count": 25,
     "tickers": [
      "215A",
      "2354",
@@ -64021,7 +64176,6 @@
      "2998",
      "3193",
      "338A",
-     "3556",
      "3760",
      "4169",
      "446A",
