@@ -1,11 +1,11 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-02T14:48:11+09:00",
+ "generated_at": "2027-01-02T22:26:33+09:00",
  "translation": {
-  "summary_en_count": 1445,
-  "summary_total": 1480,
-  "company_en_count": 550,
-  "company_total": 553,
+  "summary_en_count": 1457,
+  "summary_total": 1492,
+  "company_en_count": 554,
+  "company_total": 554,
   "engine": "gemini-flash-latest",
   "machine_translated": true
  },
@@ -22,8 +22,8 @@
   "判定不能"
  ],
  "data_quality": {
-  "rows_input": 1658,
-  "rows_used": 1480,
+  "rows_input": 1670,
+  "rows_used": 1492,
   "rows_rejected": 178,
   "rejected_reasons": {
    "tickerが日本株コード形式でない/空": 178
@@ -380,11 +380,11 @@
      "investor_count": 7
     },
     {
-     "topic": "決算",
+     "topic": "配当",
      "investor_count": 4
     },
     {
-     "topic": "配当",
+     "topic": "決算",
      "investor_count": 4
     },
     {
@@ -861,11 +861,11 @@
        "investor_count": 3
       },
       {
-       "topic": "その他",
+       "topic": "売買",
        "investor_count": 2
       },
       {
-       "topic": "売買",
+       "topic": "その他",
        "investor_count": 2
       },
       {
@@ -2837,7 +2837,7 @@
    "company_en": "Sekisui House, Ltd.",
    "company_en_source": "machine",
    "mention_count": 2,
-   "post_count": 2,
+   "post_count": 3,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 2,
@@ -2853,19 +2853,19 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（微妙に損切り）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (a slight stop-loss)."
      }
     },
     {
@@ -2892,6 +2892,16 @@
     {
      "handle": "19830128to",
      "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（微妙に損切り）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (a slight stop-loss)."
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
      "post_created_at": "2027-01-01T14:27:00+09:00",
      "source_url": "https://x.com/19830128to/status/2138869699123478940",
      "topic": "売買",
@@ -2912,17 +2922,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -2947,12 +2946,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（微妙に損切り）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (a slight stop-loss)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（微妙に損切り）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (a slight stop-loss)."
        }
       }
      ],
@@ -2960,7 +2995,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -2976,26 +3011,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（微妙に損切り）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (a slight stop-loss)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "3482",
@@ -3211,11 +3246,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -3364,7 +3399,7 @@
     },
     "30d": {
      "mention_count": 2,
-     "post_count": 9,
+     "post_count": 8,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 2,
@@ -3384,7 +3419,7 @@
        "handle": "jammy_bot",
        "display_name": "JAMMY",
        "stance": "中立",
-       "post_count": 8,
+       "post_count": 7,
        "topics": [
         "その他",
         "売買"
@@ -3663,15 +3698,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "バリュエーション",
      "investor_count": 1
     },
     {
      "topic": "需給",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -3834,11 +3869,11 @@
        "investor_count": 1
       },
       {
-       "topic": "業績",
+       "topic": "バリュエーション",
        "investor_count": 1
       },
       {
-       "topic": "バリュエーション",
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -3887,6 +3922,272 @@
     }
    },
    "last_post_at": "2026-12-30T16:05:00+09:00"
+  },
+  {
+   "ticker": "7134",
+   "company": "アップガレージ",
+   "company_en": "UP GARAGE GROUP Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 10,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 2
+    },
+    {
+     "topic": "その他",
+     "investor_count": 2
+    },
+    {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "決算",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "強気",
+     "post_count": 3,
+     "topics": [
+      "その他",
+      "売買",
+      "材料"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2027-01-02T14:48:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
+      "topic": "売買",
+      "stance": "強気",
+      "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+      "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+     }
+    },
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "stance": "中立",
+     "post_count": 7,
+     "topics": [
+      "その他",
+      "売買",
+      "決算"
+     ],
+     "latest_post": {
+      "handle": "jammy_bot",
+      "display_name": "JAMMY",
+      "post_created_at": "2026-12-26T08:53:00+09:00",
+      "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
+      "topic": "売買",
+      "stance": "中立",
+      "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
+      "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+     "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+    },
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "post_created_at": "2026-12-26T08:53:00+09:00",
+     "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
+     "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
+    },
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "post_created_at": "2026-12-13T09:54:30+09:00",
+     "source_url": "https://x.com/jammy_bot/status/2131915631218020361",
+     "topic": "その他",
+     "stance": "判定不能",
+     "summary": "週末ポートフォリオを銘柄リストで公開",
+     "summary_en": "Disclosed the weekend portfolio as a list of stocks."
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-12-06T14:27:23+09:00",
+     "source_url": "https://x.com/19830128to/status/2129447592761360770",
+     "topic": "材料",
+     "stance": "中立",
+     "summary": "アップガレージのIRを拝聴し、専務の話が面白かったと報告。",
+     "summary_en": "Reported listening to Up Garage's IR and finding the Senior Managing Director's talk interesting."
+    },
+    {
+     "handle": "jammy_bot",
+     "display_name": "JAMMY",
+     "post_created_at": "2026-12-06T07:53:33+09:00",
+     "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "12/4週末のポートフォリオをウエイト順に公開。",
+     "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 2,
+     "post_count": 5,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 2
+      },
+      {
+       "topic": "その他",
+       "investor_count": 1
+      },
+      {
+       "topic": "材料",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 2,
+       "topics": [
+        "売買",
+        "材料"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      },
+      {
+       "handle": "jammy_bot",
+       "display_name": "JAMMY",
+       "stance": "中立",
+       "post_count": 3,
+       "topics": [
+        "その他",
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "jammy_bot",
+        "display_name": "JAMMY",
+        "post_created_at": "2026-12-26T08:53:00+09:00",
+        "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
+        "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
+       }
+      }
+     ],
+     "prev_mention_count": 2
+    }
+   },
+   "last_post_at": "2027-01-02T14:48:00+09:00"
   },
   {
    "ticker": "7199",
@@ -4135,11 +4436,11 @@
      "investor_count": 2
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -4740,176 +5041,6 @@
    "last_post_at": "2027-01-02T10:05:00+09:00"
   },
   {
-   "ticker": "8424",
-   "company": "芙蓉総合リース",
-   "company_en": "Fuyo General Lease Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 2,
-   "bullish_count": 1,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "配当",
-     "investor_count": 1
-    },
-    {
-     "topic": "業績",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "業績"
-     ],
-     "latest_post": {
-      "handle": "19830128to",
-      "display_name": "某哲也",
-      "post_created_at": "2026-12-26T15:24:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2136709803422712308",
-      "topic": "業績",
-      "stance": "中立",
-      "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
-      "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
-     }
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "stance": "強気",
-     "post_count": 1,
-     "topics": [
-      "配当"
-     ],
-     "latest_post": {
-      "handle": "yuutaihiroto",
-      "display_name": "桐谷広人・桐谷さん【公式】",
-      "post_created_at": "2026-10-09T08:45:57+09:00",
-      "source_url": "https://x.com/yuutaihiroto/status/2108343168475582826",
-      "topic": "配当",
-      "stance": "強気",
-      "summary": "図書券優待の受領に加え、300株・配当利回り4.12%に触れて芙蓉総合リースをお勧めと明記。",
-      "summary_en": "Explicitly stated a recommendation for Fuyo General Lease, mentioning receipt of a book voucher shareholder benefit, along with 300 shares and a dividend yield of 4.12%."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-12-26T15:24:00+09:00",
-     "source_url": "https://x.com/19830128to/status/2136709803422712308",
-     "topic": "業績",
-     "stance": "中立",
-     "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
-     "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
-    },
-    {
-     "handle": "yuutaihiroto",
-     "display_name": "桐谷広人・桐谷さん【公式】",
-     "post_created_at": "2026-10-09T08:45:57+09:00",
-     "source_url": "https://x.com/yuutaihiroto/status/2108343168475582826",
-     "topic": "配当",
-     "stance": "強気",
-     "summary": "図書券優待の受領に加え、300株・配当利回り4.12%に触れて芙蓉総合リースをお勧めと明記。",
-     "summary_en": "Explicitly stated a recommendation for Fuyo General Lease, mentioning receipt of a book voucher shareholder benefit, along with 300 shares and a dividend yield of 4.12%."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "業績",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-12-26T15:24:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2136709803422712308",
-        "topic": "業績",
-        "stance": "中立",
-        "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
-        "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "業績",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "業績"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-12-26T15:24:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2136709803422712308",
-        "topic": "業績",
-        "stance": "中立",
-        "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
-        "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-26T15:24:00+09:00"
-  },
-  {
    "ticker": "9366",
    "company": "サンリツ",
    "company_en": "SANRITSU CORPORATION",
@@ -5107,11 +5238,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -5453,7 +5584,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -5531,12 +5662,174 @@
    "last_post_at": "2026-12-31T15:20:00+09:00"
   },
   {
+   "ticker": "262A",
+   "company": "インターメスティック",
+   "company_en": "Intermestic Inc.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 1,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 0,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "強気",
+     "post_count": 1,
+     "topics": [
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2027-01-02T14:48:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
+      "topic": "売買",
+      "stance": "強気",
+      "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+      "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+     "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2027-01-02T14:48:00+09:00"
+  },
+  {
    "ticker": "2730",
    "company": "エディオン",
    "company_en": "EDION Corporation",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -5552,23 +5845,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -5582,17 +5885,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -5617,12 +5909,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -5630,7 +5958,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -5646,26 +5974,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "2788",
@@ -5947,7 +6275,7 @@
    "company_en": "RASA CORPORATION",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -5963,23 +6291,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -5993,17 +6331,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -6028,12 +6355,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -6041,7 +6404,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -6057,26 +6420,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "3077",
@@ -6221,7 +6584,7 @@
    "company_en": "Good Com Asset Co.,Ltd.",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -6237,23 +6600,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -6267,17 +6640,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -6302,12 +6664,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -6315,7 +6713,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -6331,26 +6729,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "4192",
@@ -7504,7 +7902,7 @@
    "company_en": "RIKEN NPR Corporation",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -7520,23 +7918,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -7550,17 +7958,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -7585,12 +7982,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -7598,7 +8031,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -7614,26 +8047,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "6778",
@@ -8059,11 +8492,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -8234,7 +8667,7 @@
    "company_en": "PRESS KOGYO CO., LTD.",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -8250,23 +8683,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -8280,17 +8723,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -8315,12 +8747,225 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2027-01-02T14:48:17+09:00"
+  },
+  {
+   "ticker": "7358",
+   "company": "株式会社ポピンズ",
+   "company_en": "Poppins Corporation",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 2,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 0,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 1
+    },
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "強気",
+     "post_count": 2,
+     "topics": [
+      "その他",
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2027-01-02T14:48:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
+      "topic": "売買",
+      "stance": "強気",
+      "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+      "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+     "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-12-02T16:29:49+09:00",
+     "source_url": "https://x.com/19830128to/status/2128028852396118487",
+     "topic": "その他",
+     "stance": "判定不能",
+     "summary": "2025年のブログ記事へのリンク。詳細な投資意見なし。",
+     "summary_en": "Link to a 2025 blog post; no detailed investment opinion."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
        }
       }
      ],
@@ -8329,9 +8974,9 @@
     "30d": {
      "mention_count": 1,
      "post_count": 1,
-     "bullish_count": 0,
+     "bullish_count": 1,
      "bearish_count": 0,
-     "neutral_count": 1,
+     "neutral_count": 0,
      "unknown_count": 0,
      "topics": [
       {
@@ -8343,7 +8988,7 @@
       {
        "handle": "19830128to",
        "display_name": "某哲也",
-       "stance": "中立",
+       "stance": "強気",
        "post_count": 1,
        "topics": [
         "売買"
@@ -8351,19 +8996,19 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
-        "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
        }
       }
      ],
-     "prev_mention_count": 0
+     "prev_mention_count": 1
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:00+09:00"
   },
   {
    "ticker": "7740",
@@ -8511,6 +9156,188 @@
     }
    },
    "last_post_at": "2026-12-28T11:17:58+09:00"
+  },
+  {
+   "ticker": "7792",
+   "company": "コラントッテ",
+   "company_en": "Colantotte Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 1,
+   "post_count": 2,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 0,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "売買",
+     "investor_count": 1
+    },
+    {
+     "topic": "その他",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "強気",
+     "post_count": 2,
+     "topics": [
+      "その他",
+      "売買"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2027-01-02T14:48:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
+      "topic": "売買",
+      "stance": "強気",
+      "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+      "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "強気",
+     "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+     "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+    },
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-12-09T12:07:29+09:00",
+     "source_url": "https://x.com/19830128to/status/2130499549143986581",
+     "topic": "その他",
+     "stance": "中立",
+     "summary": "コラントッテの2026年関連ブログ投稿を共有",
+     "summary_en": "Shared a blog post related to 2026 regarding Colantotte."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 1,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 1,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      },
+      {
+       "topic": "その他",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "強気",
+       "post_count": 2,
+       "topics": [
+        "その他",
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "強気",
+        "summary": "2027年の新規ポートフォリオとしてインターメスティック、アップガレージ、ポピンズ、コラントッテを指定割合で購入するとの報告。",
+        "summary_en": "Report stating that Intermestic, Up Garage, Poppins, and Colantotte will be purchased at specified ratios as a new portfolio for 2027."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2027-01-02T14:48:00+09:00"
   },
   {
    "ticker": "8016",
@@ -8719,7 +9546,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "7d": {
      "mention_count": 1,
@@ -8939,7 +9766,7 @@
    "company_en": "AEON Financial Service Co., Ltd.",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -8955,23 +9782,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -8985,17 +9822,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -9020,12 +9846,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -9033,7 +9895,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -9049,26 +9911,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "8591",
@@ -9213,7 +10075,7 @@
    "company_en": "Grandy House Corporation",
    "company_en_source": "machine",
    "mention_count": 1,
-   "post_count": 1,
+   "post_count": 2,
    "bullish_count": 0,
    "bearish_count": 0,
    "neutral_count": 1,
@@ -9229,23 +10091,33 @@
      "handle": "19830128to",
      "display_name": "某哲也",
      "stance": "中立",
-     "post_count": 1,
+     "post_count": 2,
      "topics": [
       "売買"
      ],
      "latest_post": {
       "handle": "19830128to",
       "display_name": "某哲也",
-      "post_created_at": "2027-01-01T14:27:00+09:00",
-      "source_url": "https://x.com/19830128to/status/2138869699123478940",
+      "post_created_at": "2027-01-02T14:48:17+09:00",
+      "source_url": "https://x.com/19830128to/status/2139237322961109239",
       "topic": "売買",
       "stance": "中立",
-      "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-      "summary_en": null
+      "summary": "監視銘柄から売却処理したと述べた（利確）。",
+      "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
      }
     }
    ],
    "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2027-01-02T14:48:17+09:00",
+     "source_url": "https://x.com/19830128to/status/2139237322961109239",
+     "topic": "売買",
+     "stance": "中立",
+     "summary": "監視銘柄から売却処理したと述べた（利確）。",
+     "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+    },
     {
      "handle": "19830128to",
      "display_name": "某哲也",
@@ -9259,17 +10131,6 @@
    ],
    "windows": {
     "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "7d": {
      "mention_count": 1,
      "post_count": 1,
      "bullish_count": 0,
@@ -9294,12 +10155,48 @@
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
+       }
+      }
+     ],
+     "prev_mention_count": 1
+    },
+    "7d": {
+     "mention_count": 1,
+     "post_count": 2,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "売買",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 2,
+       "topics": [
+        "売買"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
+        "topic": "売買",
+        "stance": "中立",
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
@@ -9307,7 +10204,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 1,
+     "post_count": 2,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -9323,26 +10220,26 @@
        "handle": "19830128to",
        "display_name": "某哲也",
        "stance": "中立",
-       "post_count": 1,
+       "post_count": 2,
        "topics": [
         "売買"
        ],
        "latest_post": {
         "handle": "19830128to",
         "display_name": "某哲也",
-        "post_created_at": "2027-01-01T14:27:00+09:00",
-        "source_url": "https://x.com/19830128to/status/2138869699123478940",
+        "post_created_at": "2027-01-02T14:48:17+09:00",
+        "source_url": "https://x.com/19830128to/status/2139237322961109239",
         "topic": "売買",
         "stance": "中立",
-        "summary": "監視銘柄を厳しく絞り、積水ハウスなど8社を売却。積水ハウスは損切り気味、他は利確。新たな銘柄を検討中。",
-        "summary_en": null
+        "summary": "監視銘柄から売却処理したと述べた（利確）。",
+        "summary_en": "Stated that a sale was processed from the watchlist (profit-taking)."
        }
       }
      ],
      "prev_mention_count": 0
     }
    },
-   "last_post_at": "2027-01-01T14:27:00+09:00"
+   "last_post_at": "2027-01-02T14:48:17+09:00"
   },
   {
    "ticker": "9242",
@@ -9649,11 +10546,11 @@
      "investor_count": 5
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 4
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 4
     },
     {
@@ -10093,19 +10990,19 @@
      "investor_count": 5
     },
     {
-     "topic": "業績",
-     "investor_count": 3
-    },
-    {
-     "topic": "その他",
-     "investor_count": 3
-    },
-    {
      "topic": "配当",
      "investor_count": 3
     },
     {
+     "topic": "業績",
+     "investor_count": 3
+    },
+    {
      "topic": "売買",
+     "investor_count": 3
+    },
+    {
+     "topic": "その他",
      "investor_count": 3
     },
     {
@@ -10996,11 +11893,11 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -13584,11 +14481,11 @@
      "investor_count": 1
     },
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -14980,11 +15877,11 @@
      "investor_count": 2
     },
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     },
     {
@@ -15119,15 +16016,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "その他",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       },
       {
@@ -15435,11 +16332,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -16282,7 +17179,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 2,
@@ -17134,7 +18031,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 4,
+     "post_count": 3,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -17154,7 +18051,7 @@
        "handle": "jammy_bot",
        "display_name": "JAMMY",
        "stance": "中立",
-       "post_count": 4,
+       "post_count": 3,
        "topics": [
         "その他",
         "売買"
@@ -18488,6 +19385,10 @@
    "unknown_count": 0,
    "topics": [
     {
+     "topic": "材料",
+     "investor_count": 1
+    },
+    {
      "topic": "その他",
      "investor_count": 1
     },
@@ -18497,10 +19398,6 @@
     },
     {
      "topic": "需給",
-     "investor_count": 1
-    },
-    {
-     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -18994,11 +19891,11 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -19402,7 +20299,7 @@
     },
     "30d": {
      "mention_count": 1,
-     "post_count": 4,
+     "post_count": 3,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 1,
@@ -19422,7 +20319,7 @@
        "handle": "jammy_bot",
        "display_name": "JAMMY",
        "stance": "中立",
-       "post_count": 4,
+       "post_count": 3,
        "topics": [
         "その他",
         "売買"
@@ -20520,220 +21417,6 @@
    "last_post_at": "2026-09-29T10:21:46+09:00"
   },
   {
-   "ticker": "7134",
-   "company": "アップガレージ",
-   "company_en": "UP GARAGE GROUP Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 2,
-   "post_count": 9,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 2,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 2
-    },
-    {
-     "topic": "材料",
-     "investor_count": 1
-    },
-    {
-     "topic": "売買",
-     "investor_count": 1
-    },
-    {
-     "topic": "決算",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "stance": "中立",
-     "post_count": 7,
-     "topics": [
-      "その他",
-      "売買",
-      "決算"
-     ],
-     "latest_post": {
-      "handle": "jammy_bot",
-      "display_name": "JAMMY",
-      "post_created_at": "2026-12-26T08:53:00+09:00",
-      "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
-      "topic": "売買",
-      "stance": "中立",
-      "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
-      "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
-     }
-    },
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "stance": "中立",
-     "post_count": 2,
-     "topics": [
-      "その他",
-      "材料"
-     ],
-     "latest_post": {
-      "handle": "19830128to",
-      "display_name": "某哲也",
-      "post_created_at": "2026-12-06T14:27:23+09:00",
-      "source_url": "https://x.com/19830128to/status/2129447592761360770",
-      "topic": "材料",
-      "stance": "中立",
-      "summary": "アップガレージのIRを拝聴し、専務の話が面白かったと報告。",
-      "summary_en": "Reported listening to Up Garage's IR and finding the Senior Managing Director's talk interesting."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "post_created_at": "2026-12-26T08:53:00+09:00",
-     "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
-     "topic": "売買",
-     "stance": "中立",
-     "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
-     "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
-    },
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "post_created_at": "2026-12-13T09:54:30+09:00",
-     "source_url": "https://x.com/jammy_bot/status/2131915631218020361",
-     "topic": "その他",
-     "stance": "判定不能",
-     "summary": "週末ポートフォリオを銘柄リストで公開",
-     "summary_en": "Disclosed the weekend portfolio as a list of stocks."
-    },
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-12-06T14:27:23+09:00",
-     "source_url": "https://x.com/19830128to/status/2129447592761360770",
-     "topic": "材料",
-     "stance": "中立",
-     "summary": "アップガレージのIRを拝聴し、専務の話が面白かったと報告。",
-     "summary_en": "Reported listening to Up Garage's IR and finding the Senior Managing Director's talk interesting."
-    },
-    {
-     "handle": "jammy_bot",
-     "display_name": "JAMMY",
-     "post_created_at": "2026-12-06T07:53:33+09:00",
-     "source_url": "https://x.com/jammy_bot/status/2129348478119940129",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "12/4週末のポートフォリオをウエイト順に公開。",
-     "summary_en": "Disclosing the portfolio for the weekend of 12/4 in order of weight."
-    },
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-11-23T12:14:00+09:00",
-     "source_url": "https://x.com/19830128to/status/2124703014636450128",
-     "topic": "その他",
-     "stance": "判定不能",
-     "summary": "アップガレージグループ（7134）の2026年に関するブログ記事を共有。",
-     "summary_en": "Sharing a blog post regarding UP GARAGE GROUP (7134) for 2026."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    },
-    "30d": {
-     "mention_count": 2,
-     "post_count": 4,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 2,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "売買",
-       "investor_count": 1
-      },
-      {
-       "topic": "その他",
-       "investor_count": 1
-      },
-      {
-       "topic": "材料",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "jammy_bot",
-       "display_name": "JAMMY",
-       "stance": "中立",
-       "post_count": 3,
-       "topics": [
-        "その他",
-        "売買"
-       ],
-       "latest_post": {
-        "handle": "jammy_bot",
-        "display_name": "JAMMY",
-        "post_created_at": "2026-12-26T08:53:00+09:00",
-        "source_url": "https://x.com/jammy_bot/status/2136611425074438146",
-        "topic": "売買",
-        "stance": "中立",
-        "summary": "週末ポートフォリオをウエイト順で公開。複数の個別銘柄を保有。",
-        "summary_en": "Disclosing the weekend portfolio by weight, holding multiple individual stocks."
-       }
-      },
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "材料"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-12-06T14:27:23+09:00",
-        "source_url": "https://x.com/19830128to/status/2129447592761360770",
-        "topic": "材料",
-        "stance": "中立",
-        "summary": "アップガレージのIRを拝聴し、専務の話が面白かったと報告。",
-        "summary_en": "Reported listening to Up Garage's IR and finding the Senior Managing Director's talk interesting."
-       }
-      }
-     ],
-     "prev_mention_count": 2
-    }
-   },
-   "last_post_at": "2026-12-26T08:53:00+09:00"
-  },
-  {
    "ticker": "7182",
    "company": "ゆうちょ銀行",
    "company_en": "Japan Post Bank Co., Ltd.",
@@ -21612,11 +22295,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -22686,6 +23369,151 @@
     }
    },
    "last_post_at": "2026-12-23T17:13:22+09:00"
+  },
+  {
+   "ticker": "8424",
+   "company": "芙蓉総合リース",
+   "company_en": "Fuyo General Lease Co., Ltd.",
+   "company_en_source": "machine",
+   "mention_count": 2,
+   "post_count": 2,
+   "bullish_count": 1,
+   "bearish_count": 0,
+   "neutral_count": 1,
+   "unknown_count": 0,
+   "topics": [
+    {
+     "topic": "配当",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
+     "investor_count": 1
+    }
+   ],
+   "investors": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "stance": "中立",
+     "post_count": 1,
+     "topics": [
+      "業績"
+     ],
+     "latest_post": {
+      "handle": "19830128to",
+      "display_name": "某哲也",
+      "post_created_at": "2026-12-26T15:24:00+09:00",
+      "source_url": "https://x.com/19830128to/status/2136709803422712308",
+      "topic": "業績",
+      "stance": "中立",
+      "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
+      "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
+     }
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "stance": "強気",
+     "post_count": 1,
+     "topics": [
+      "配当"
+     ],
+     "latest_post": {
+      "handle": "yuutaihiroto",
+      "display_name": "桐谷広人・桐谷さん【公式】",
+      "post_created_at": "2026-10-09T08:45:57+09:00",
+      "source_url": "https://x.com/yuutaihiroto/status/2108343168475582826",
+      "topic": "配当",
+      "stance": "強気",
+      "summary": "図書券優待の受領に加え、300株・配当利回り4.12%に触れて芙蓉総合リースをお勧めと明記。",
+      "summary_en": "Explicitly stated a recommendation for Fuyo General Lease, mentioning receipt of a book voucher shareholder benefit, along with 300 shares and a dividend yield of 4.12%."
+     }
+    }
+   ],
+   "latest_posts": [
+    {
+     "handle": "19830128to",
+     "display_name": "某哲也",
+     "post_created_at": "2026-12-26T15:24:00+09:00",
+     "source_url": "https://x.com/19830128to/status/2136709803422712308",
+     "topic": "業績",
+     "stance": "中立",
+     "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
+     "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
+    },
+    {
+     "handle": "yuutaihiroto",
+     "display_name": "桐谷広人・桐谷さん【公式】",
+     "post_created_at": "2026-10-09T08:45:57+09:00",
+     "source_url": "https://x.com/yuutaihiroto/status/2108343168475582826",
+     "topic": "配当",
+     "stance": "強気",
+     "summary": "図書券優待の受領に加え、300株・配当利回り4.12%に触れて芙蓉総合リースをお勧めと明記。",
+     "summary_en": "Explicitly stated a recommendation for Fuyo General Lease, mentioning receipt of a book voucher shareholder benefit, along with 300 shares and a dividend yield of 4.12%."
+    }
+   ],
+   "windows": {
+    "24h": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 0
+    },
+    "7d": {
+     "mention_count": 0,
+     "post_count": 0,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 0,
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
+     "prev_mention_count": 1
+    },
+    "30d": {
+     "mention_count": 1,
+     "post_count": 1,
+     "bullish_count": 0,
+     "bearish_count": 0,
+     "neutral_count": 1,
+     "unknown_count": 0,
+     "topics": [
+      {
+       "topic": "業績",
+       "investor_count": 1
+      }
+     ],
+     "investors": [
+      {
+       "handle": "19830128to",
+       "display_name": "某哲也",
+       "stance": "中立",
+       "post_count": 1,
+       "topics": [
+        "業績"
+       ],
+       "latest_post": {
+        "handle": "19830128to",
+        "display_name": "某哲也",
+        "post_created_at": "2026-12-26T15:24:00+09:00",
+        "source_url": "https://x.com/19830128to/status/2136709803422712308",
+        "topic": "業績",
+        "stance": "中立",
+        "summary": "8424芙蓉総合リースの業績推移・株価考察をまとめたブログ記事を共有。",
+        "summary_en": "Shares a blog post summarizing the earnings trends and stock price analysis of 8424 Fuyo General Lease."
+       }
+      }
+     ],
+     "prev_mention_count": 0
+    }
+   },
+   "last_post_at": "2026-12-26T15:24:00+09:00"
   },
   {
    "ticker": "8628",
@@ -23789,7 +24617,7 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "需給",
      "investor_count": 1
     },
     {
@@ -23797,7 +24625,7 @@
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -24008,7 +24836,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -24062,11 +24890,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -24164,11 +24992,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -26214,11 +27042,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -26392,39 +27220,14 @@
      "prev_mention_count": 0
     },
     "30d": {
-     "mention_count": 1,
-     "post_count": 1,
+     "mention_count": 0,
+     "post_count": 0,
      "bullish_count": 0,
      "bearish_count": 0,
      "neutral_count": 0,
-     "unknown_count": 1,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "nagoya_tyouki",
-       "display_name": "名古屋の長期投資家（なごちょう）",
-       "stance": "判定不能",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "nagoya_tyouki",
-        "display_name": "名古屋の長期投資家（なごちょう）",
-        "post_created_at": "2026-12-03T17:20:42+09:00",
-        "source_url": "https://x.com/Nagoya_Tyouki/status/2128404042120610111",
-        "topic": "その他",
-        "stance": "判定不能",
-        "summary": "名証IR EXPOに関する投稿。徳倉建設が出展していないことを残念がる。保有23社が出展。",
-        "summary_en": "A post regarding the Meisho IR EXPO, regretting that Tokura Corporation is not exhibiting; 23 held companies are exhibiting."
-       }
-      }
-     ],
+     "unknown_count": 0,
+     "topics": [],
+     "investors": [],
      "prev_mention_count": 1
     }
    },
@@ -27336,11 +28139,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     },
     {
@@ -27453,11 +28256,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -28408,11 +29211,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -28684,11 +29487,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -30236,15 +31039,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -30355,15 +31158,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "売買",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -32241,11 +33044,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -33838,11 +34641,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -35201,15 +36004,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -39053,11 +39856,11 @@
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -41029,15 +41832,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "売買",
      "investor_count": 1
     },
     {
      "topic": "その他",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -44794,11 +45597,11 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -48120,11 +48923,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -48313,11 +49116,11 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "需給",
      "investor_count": 1
     },
     {
-     "topic": "需給",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -48697,11 +49500,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -49719,7 +50522,7 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "決算",
+     "topic": "材料",
      "investor_count": 1
     },
     {
@@ -49727,7 +50530,7 @@
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "決算",
      "investor_count": 1
     }
    ],
@@ -50045,11 +50848,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "決算",
      "investor_count": 1
     },
     {
-     "topic": "決算",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -52306,11 +53109,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "需給",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "需給",
      "investor_count": 1
     }
    ],
@@ -53281,11 +54084,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -53408,11 +54211,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -53510,11 +54313,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -55913,93 +56716,6 @@
    "last_post_at": "2026-10-20T12:52:00+09:00"
   },
   {
-   "ticker": "7358",
-   "company": "株式会社ポピンズ",
-   "company_en": "Poppins Corporation",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 0,
-   "unknown_count": 1,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "stance": "判定不能",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "19830128to",
-      "display_name": "某哲也",
-      "post_created_at": "2026-12-02T16:29:49+09:00",
-      "source_url": "https://x.com/19830128to/status/2128028852396118487",
-      "topic": "その他",
-      "stance": "判定不能",
-      "summary": "2025年のブログ記事へのリンク。詳細な投資意見なし。",
-      "summary_en": "Link to a 2025 blog post; no detailed investment opinion."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-12-02T16:29:49+09:00",
-     "source_url": "https://x.com/19830128to/status/2128028852396118487",
-     "topic": "その他",
-     "stance": "判定不能",
-     "summary": "2025年のブログ記事へのリンク。詳細な投資意見なし。",
-     "summary_en": "Link to a 2025 blog post; no detailed investment opinion."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 1
-    }
-   },
-   "last_post_at": "2026-12-02T16:29:49+09:00"
-  },
-  {
    "ticker": "7361",
    "company": "ヒューマンクリエイションホールディングス",
    "company_en": "Human Creation Holdings, Inc.",
@@ -56576,11 +57292,11 @@
      "investor_count": 1
     },
     {
-     "topic": "業績",
+     "topic": "材料",
      "investor_count": 1
     },
     {
-     "topic": "材料",
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -57344,118 +58060,6 @@
     }
    },
    "last_post_at": "2026-12-09T05:00:08+09:00"
-  },
-  {
-   "ticker": "7792",
-   "company": "コラントッテ",
-   "company_en": "Colantotte Co., Ltd.",
-   "company_en_source": "machine",
-   "mention_count": 1,
-   "post_count": 1,
-   "bullish_count": 0,
-   "bearish_count": 0,
-   "neutral_count": 1,
-   "unknown_count": 0,
-   "topics": [
-    {
-     "topic": "その他",
-     "investor_count": 1
-    }
-   ],
-   "investors": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "stance": "中立",
-     "post_count": 1,
-     "topics": [
-      "その他"
-     ],
-     "latest_post": {
-      "handle": "19830128to",
-      "display_name": "某哲也",
-      "post_created_at": "2026-12-09T12:07:29+09:00",
-      "source_url": "https://x.com/19830128to/status/2130499549143986581",
-      "topic": "その他",
-      "stance": "中立",
-      "summary": "コラントッテの2026年関連ブログ投稿を共有",
-      "summary_en": "Shared a blog post related to 2026 regarding Colantotte."
-     }
-    }
-   ],
-   "latest_posts": [
-    {
-     "handle": "19830128to",
-     "display_name": "某哲也",
-     "post_created_at": "2026-12-09T12:07:29+09:00",
-     "source_url": "https://x.com/19830128to/status/2130499549143986581",
-     "topic": "その他",
-     "stance": "中立",
-     "summary": "コラントッテの2026年関連ブログ投稿を共有",
-     "summary_en": "Shared a blog post related to 2026 regarding Colantotte."
-    }
-   ],
-   "windows": {
-    "24h": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "7d": {
-     "mention_count": 0,
-     "post_count": 0,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 0,
-     "unknown_count": 0,
-     "topics": [],
-     "investors": [],
-     "prev_mention_count": 0
-    },
-    "30d": {
-     "mention_count": 1,
-     "post_count": 1,
-     "bullish_count": 0,
-     "bearish_count": 0,
-     "neutral_count": 1,
-     "unknown_count": 0,
-     "topics": [
-      {
-       "topic": "その他",
-       "investor_count": 1
-      }
-     ],
-     "investors": [
-      {
-       "handle": "19830128to",
-       "display_name": "某哲也",
-       "stance": "中立",
-       "post_count": 1,
-       "topics": [
-        "その他"
-       ],
-       "latest_post": {
-        "handle": "19830128to",
-        "display_name": "某哲也",
-        "post_created_at": "2026-12-09T12:07:29+09:00",
-        "source_url": "https://x.com/19830128to/status/2130499549143986581",
-        "topic": "その他",
-        "stance": "中立",
-        "summary": "コラントッテの2026年関連ブログ投稿を共有",
-        "summary_en": "Shared a blog post related to 2026 regarding Colantotte."
-       }
-      }
-     ],
-     "prev_mention_count": 0
-    }
-   },
-   "last_post_at": "2026-12-09T12:07:29+09:00"
   },
   {
    "ticker": "7803",
@@ -59078,7 +59682,7 @@
      "unknown_count": 0,
      "topics": [],
      "investors": [],
-     "prev_mention_count": 1
+     "prev_mention_count": 0
     },
     "30d": {
      "mention_count": 1,
@@ -62367,11 +62971,11 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "その他",
+     "topic": "売買",
      "investor_count": 1
     },
     {
-     "topic": "売買",
+     "topic": "その他",
      "investor_count": 1
     }
    ],
@@ -63581,15 +64185,15 @@
    "unknown_count": 0,
    "topics": [
     {
-     "topic": "業績",
-     "investor_count": 1
-    },
-    {
      "topic": "その他",
      "investor_count": 1
     },
     {
      "topic": "材料",
+     "investor_count": 1
+    },
+    {
+     "topic": "業績",
      "investor_count": 1
     }
    ],
@@ -63690,15 +64294,15 @@
      "unknown_count": 0,
      "topics": [
       {
-       "topic": "業績",
-       "investor_count": 1
-      },
-      {
        "topic": "その他",
        "investor_count": 1
       },
       {
        "topic": "材料",
+       "investor_count": 1
+      },
+      {
+       "topic": "業績",
        "investor_count": 1
       }
      ],
@@ -63932,8 +64536,8 @@
   {
    "ticker": "9632",
    "company": "スバル興業",
-   "company_en": null,
-   "company_en_source": null,
+   "company_en": "Subaru Enterprise Co., Ltd.",
+   "company_en_source": "machine",
    "mention_count": 1,
    "post_count": 1,
    "bullish_count": 0,
@@ -64044,8 +64648,8 @@
   {
    "ticker": "9640",
    "company": "セゾンテクノロジー",
-   "company_en": null,
-   "company_en_source": null,
+   "company_en": "Saison Technology Co., Ltd.",
+   "company_en_source": "machine",
    "mention_count": 1,
    "post_count": 1,
    "bullish_count": 0,
@@ -64243,8 +64847,8 @@
   {
    "ticker": "9664",
    "company": "御園座",
-   "company_en": null,
-   "company_en_source": null,
+   "company_en": "Misonoza Theatrical Corporation",
+   "company_en_source": "machine",
    "mention_count": 1,
    "post_count": 1,
    "bullish_count": 0,
@@ -65100,16 +65704,16 @@
    "ticker_count": 61
   },
   {
+   "handle": "19830128to",
+   "display_name": "某哲也",
+   "post_count": 99,
+   "ticker_count": 78
+  },
+  {
    "handle": "yuutaihiroto",
    "display_name": "桐谷広人・桐谷さん【公式】",
    "post_count": 96,
    "ticker_count": 67
-  },
-  {
-   "handle": "19830128to",
-   "display_name": "某哲也",
-   "post_count": 87,
-   "ticker_count": 77
   },
   {
    "handle": "abc87791035",
@@ -65302,10 +65906,22 @@
   "24h": [
    {
     "topic": "売買",
-    "ticker_count": 2,
+    "ticker_count": 14,
     "tickers": [
+     "1928",
+     "262A",
+     "2730",
+     "3023",
+     "3475",
      "4661",
-     "7581"
+     "6209",
+     "7134",
+     "7246",
+     "7358",
+     "7581",
+     "7792",
+     "8570",
+     "8999"
     ]
    },
    {
@@ -65319,9 +65935,10 @@
   "7d": [
    {
     "topic": "売買",
-    "ticker_count": 21,
+    "ticker_count": 25,
     "tickers": [
      "1928",
+     "262A",
      "2730",
      "278A",
      "3023",
@@ -65338,8 +65955,11 @@
      "6145",
      "6209",
      "6778",
+     "7134",
      "7246",
+     "7358",
      "7581",
+     "7792",
      "8570",
      "8999"
     ]
@@ -65383,22 +66003,21 @@
     ]
    },
    {
-    "topic": "業績",
-    "ticker_count": 4,
-    "tickers": [
-     "1980",
-     "3486",
-     "8424",
-     "9340"
-    ]
-   },
-   {
     "topic": "需給",
     "ticker_count": 3,
     "tickers": [
      "285A",
      "4588",
      "5803"
+    ]
+   },
+   {
+    "topic": "業績",
+    "ticker_count": 3,
+    "tickers": [
+     "1980",
+     "3486",
+     "9340"
     ]
    },
    {
@@ -65414,13 +66033,12 @@
   "30d": [
    {
     "topic": "その他",
-    "ticker_count": 75,
+    "ticker_count": 74,
     "tickers": [
      "1301",
      "138A",
      "1431",
      "1438",
-     "1892",
      "2120",
      "215A",
      "2183",
@@ -65562,12 +66180,13 @@
    },
    {
     "topic": "売買",
-    "ticker_count": 53,
+    "ticker_count": 56,
     "tickers": [
      "1928",
      "215A",
      "2160",
      "2484",
+     "262A",
      "2730",
      "278A",
      "285A",
@@ -65611,7 +66230,9 @@
      "7134",
      "7199",
      "7246",
+     "7358",
      "7581",
+     "7792",
      "8031",
      "8570",
      "8999",
